@@ -1049,6 +1049,9 @@ function flushOutbox() {
 var DEF_CLOUD = "https://script.google.com/macros/s/AKfycbxJ8po8n4yEWj5SBhju3ReGZaUfQY8Zn-7XhU3RCXSEOAlGUwILwYVfRgtg3fhz9P23/exec";
 var STATIC = BASE, PKEY = "tarix_pub_v1";
 var PUB = { st: "", next: null, cached: false, block: false, wanted: false, give: false, at: 0, wt: null };   // st: "", "load", "ok", "fail"
+var LEAVING = false;   // səhifə bağlanır/yenilənir: yarımçıq qalan sorğu skriptin xətası sayılmasın
+window.addEventListener("pagehide", function () { LEAVING = true; });
+window.addEventListener("pageshow", function () { LEAVING = false; });
 function pubUrl() { var u = STATIC && STATIC.settings && STATIC.settings.cloud; return gsOk(u) ? u : gsOk(DEF_CLOUD) ? DEF_CLOUD : ""; }
 function bankOk(b) {
   if (!b || typeof b !== "object" || !Array.isArray(b.cats) || !Array.isArray(b.qs)) return false;
@@ -1086,9 +1089,9 @@ function pubSave(url, stamp, bank) {
 function pubApply() { if (PUB.next) { BASE = PUB.next; PUB.next = null; } }
 function pubStart() {
   if (!pubUrl() || !window.fetch) return;
-  var f = lsGet("tarix_pubfail", 0);
-  // ilk dəfə açan cihazda (keş yoxdur) bank gələnə qədər ≤8 san gözlənilir; son vaxtlar alınmayıbsa gözlənilmir
-  PUB.block = !PUB.cached && !(f && Date.now() - f < 600000) && navigator.onLine !== false;
+  var f = lsGet("tarix_pubfail", 0), nn = lsGet("tarix_pubnone", 0);
+  // ilk dəfə açan cihazda (keş yoxdur) bank gələnə qədər ≤8 san gözlənilir; son vaxtlar alınmayıbsa və ya skript «yeni bank yoxdur» cavabı veribsə (2 saat) gözlənilmir
+  PUB.block = !PUB.cached && !(f && Date.now() - f < 600000) && !(nn && Date.now() - nn < 7200000) && navigator.onLine !== false;
   pubFetch();
 }
 function pubFetch() {
@@ -1100,10 +1103,11 @@ function pubFetch() {
   cget(url + "?a=bank&s=" + (+BASE.stamp || 0), 30000).then(function (r) {
     clearTimeout(PUB.wt); PUB.block = false; PUB.give = true;
     PUB.st = r && r.ok ? "ok" : "fail";
+    if (LEAVING && !(r && r.ok)) { if (PUB.wanted) { PUB.wanted = false; go(); } return; }   // səhifə bağlanarkən kəsilən sorğu «xəta» yazılmır (növbəti açılış yenə gözləyə bilər)
     lsSet("tarix_pubfail", r && r.ok ? 0 : Date.now());
-    if (r && r.ok && r.bank && +r.stamp > (+BASE.stamp || 0) && bankOk(r.bank)) {
-      r.bank.stamp = +r.stamp; PUB.next = r.bank; pubSave(url, r.stamp, r.bank);
-    }
+    var fresh = !!(r && r.ok && r.bank && +r.stamp > (+BASE.stamp || 0) && bankOk(r.bank));
+    if (r && r.ok) lsSet("tarix_pubnone", fresh ? 0 : Date.now());   // skript cavab verdi, amma yeni bank yoxdur (köhnə skript, hələ yayım yoxdur) → növbəti açılışda ilk ekran gözləmir
+    if (fresh) { r.bank.stamp = +r.stamp; PUB.next = r.bank; pubSave(url, r.stamp, r.bank); }
     pubDone();
   });
 }
