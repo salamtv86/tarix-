@@ -232,6 +232,112 @@ select.slc{width:100%;min-height:46px;padding:8px 10px;border:1.5px solid var(--
 .qtx td,.qc-q td,.qtx li,.qc-q li{font-weight:400}
 .qtx th,.qc-q th{font-weight:700}
 
+/* ===== RƏNG SXEMİ: şagird səhifələri =====
+   Vurğu rəngi dəyişənlərlə verilir: --ac (ikon, xətt), --acb (düymə fonu, ağ yazı ilə ≥4.5:1), --acs (yumşaq fon), --aci (tünd mətn).
+   .k0–.k5 sinfi və ya #app[data-k] atributu onları təyin edir. Rəngsiz yerdə mavi işləyir. */
+:root{--gold2:#f3cf7a;--ac:#2f6bdc;--acb:#2155c4;--acs:#eaf0fc;--aci:#1a3f94}
+.k0,[data-k="0"]{--ac:#0e8a94;--acb:#0b6e77;--acs:#e2f4f5;--aci:#0a5a62}
+.k1,[data-k="1"]{--ac:#b8720b;--acb:#9a5b0a;--acs:#fdf1d8;--aci:#7a4706}
+.k2,[data-k="2"]{--ac:#2f6bdc;--acb:#2155c4;--acs:#eaf0fc;--aci:#1a3f94}
+.k3,[data-k="3"]{--ac:#d03a53;--acb:#b4233a;--acs:#fdebee;--aci:#8e1b2d}
+.k4,[data-k="4"]{--ac:#7c4fd6;--acb:#6538b8;--acs:#f0eafb;--aci:#52309a}
+.k5,[data-k="5"]{--ac:#2a9d5c;--acb:#1a7a43;--acs:#e6f5ec;--aci:#146035}
+
+body.m-student{background:linear-gradient(180deg,#e7edfa 0,#f4f6fa 360px) no-repeat,#f4f6fa}
+
+/* başlıq: qızılı zolaq */
+.top{box-shadow:0 2px 14px rgba(18,41,74,.28)}
+.top:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#f3cf7a,#c98a1b 40%,#0e8a94)}
+.logo{background:rgba(243,207,122,.14);border-color:rgba(243,207,122,.35)}
+
+/* menyu */
+.nav a.on{color:var(--acb)}
+.nav a.on:before{display:none}
+.nav a.on .ic{box-sizing:content-box;background:var(--acs);border-radius:999px;padding:3px 17px;margin:-3px -17px}
+@media(min-width:820px){
+  .nav a.on{color:#fff;box-shadow:inset 0 -2px 0 var(--gold2)}
+  .nav a.on .ic{background:none;padding:0;margin:0}
+}
+
+/* ana səhifə: giriş lövhəsi */
+.hero{position:relative;overflow:hidden;border-radius:20px;padding:24px 20px 16px;
+  background:radial-gradient(90% 130% at 100% 0%,rgba(243,207,122,.30),transparent 58%),radial-gradient(80% 110% at 0% 100%,rgba(14,138,148,.34),transparent 62%),linear-gradient(135deg,#12294a,#1d4175)}
+.hero:before{content:"";position:absolute;right:-10px;top:-8px;width:120px;height:120px;opacity:.10;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3cf7a' stroke-width='1.1' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 9l9-5 9 5'/%3E%3Cpath d='M5 9v9M9.5 9v9M14.5 9v9M19 9v9'/%3E%3Cpath d='M3 20.5h18'/%3E%3C/svg%3E") center/contain no-repeat}
+.hero>*{position:relative}
+@media(min-width:560px){.hero:before{width:140px;height:140px;opacity:.15;right:6px;top:2px}}
+.hero p{color:#cbd7ec}
+.stat b{color:var(--gold2)}
+.stats{border-top-color:rgba(243,207,122,.28)}
+.stat+.stat{border-left-color:rgba(243,207,122,.22)}
+
+/* bölmə kartları, mövzular, kafellər */
+.card.sec{box-shadow:inset 4px 0 0 var(--ac),var(--shadow)}
+.sec-ic{background:var(--acs);color:var(--ac)}
+.meter i{background:var(--ac)}
+a.card:hover,.topic:hover{border-color:var(--ac)}
+.card.sec:hover{box-shadow:inset 4px 0 0 var(--ac),0 2px 6px rgba(18,41,74,.08),0 6px 18px rgba(18,41,74,.1)}
+.tile{background:linear-gradient(180deg,var(--acs),#fff 66%);border-color:var(--acs)}
+.tile .sec-ic{background:#fff;box-shadow:0 1px 4px rgba(18,41,74,.14)}
+.tile b{color:var(--aci)}
+.chev{color:var(--ac);opacity:.7}
+.num{background:var(--acs);color:var(--aci)}
+.topic .meter i{background:var(--ac)}
+.pill.good{background:var(--ok-bg);color:#0f5c37}
+.chip{color:var(--aci);border-color:var(--acs);background:#fff}
+.chips .chip:first-child{background:var(--acs)}
+
+/* səhifə başlığı (bölmə, testlər, səhvlərim, xronologiya) */
+.phead{display:flex;align-items:center;gap:14px;margin:2px 0 18px;padding:14px 16px;border-radius:16px;border:1px solid var(--acs);background:linear-gradient(135deg,var(--acs),#fff 88%)}
+.phead .sec-ic{background:#fff;box-shadow:0 1px 4px rgba(18,41,74,.14);flex:none}
+.phead h1{margin:0;font-size:22px;color:var(--aci)}
+.phead p{margin:2px 0 0;font-size:14.5px}
+.empty .sec-ic{background:var(--acs);color:var(--ac)}
+
+/* test ekranı */
+.eyebrow{color:var(--aci)}
+.pbar i{background:var(--ac)}
+.qcard{border-top:4px solid var(--ac)}
+.lt{background:var(--acs);border-color:transparent;color:var(--aci)}
+.opt:hover:not(:disabled){border-color:var(--ac);background:var(--acs)}
+.opt.sel{border-color:var(--ac);background:var(--acs)}
+.opt.sel .lt{background:var(--acb);border-color:var(--acb);color:#fff}
+.opt.ok:hover,.opt.bad:hover{background:inherit}
+.inp:focus{border-color:var(--ac);box-shadow:0 0 0 3px var(--acs)}
+.fb.info{background:var(--acs);color:var(--aci)}
+.fbx{border-left-color:var(--ac)}
+.tm{background:var(--acs);color:var(--aci)}
+.btn:hover{border-color:var(--ac)}
+.btn.primary{background:var(--acb);border-color:var(--acb);box-shadow:0 2px 6px rgba(18,41,74,.22)}
+.btn.primary:hover{background:var(--acb);border-color:var(--acb);filter:brightness(.9)}
+.ord .on{background:var(--acs);color:var(--aci)}
+.seg button.on{color:var(--aci)}
+a{color:var(--acb)}
+.back{color:var(--aci)}
+
+/* nəticə */
+.ring:not(.good):not(.low) .rg-fg{stroke:var(--ac)}
+.rs{border-top:3px solid #d6deee}
+.rs.g{border-top-color:var(--ok)}
+.rs.r{border-top-color:var(--bad)}
+.verdict.good{box-shadow:inset 0 0 0 1.5px #b6e0c8}
+.verdict.low{box-shadow:inset 0 0 0 1.5px #f2c3be}
+
+/* xronologiya */
+.dot,.ev:before{background:#0e8a94}
+.dot.world,.ev.world:before{background:#c98a1b}
+.ev .y{color:#0a5a62}
+.ev.world .y{color:#7a4706}
+
+/* yüklənmə */
+.loading{display:flex;flex-direction:column;align-items:center;gap:16px;padding:72px 16px;color:var(--muted);font-weight:600}
+.loading p{margin:0}
+.spin{width:40px;height:40px;border-radius:50%;border:4px solid #d6e0f3;border-top-color:var(--ac);animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spin{animation-duration:2.6s}}
+
+/* tək qalan kafel (3-cü) iki sütunu tutsun */
+@media(max-width:559px){.tiles .tile:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row;align-items:center;gap:14px}.tiles .tile:last-child:nth-child(odd) .meta{display:block}}
+
 /* ===== MÜƏLLİM PANELİ ===== */
 body.m-panel{background:#f5f7fb}
 #panel{min-height:100vh;color:var(--ink)}
@@ -586,10 +692,10 @@ textarea.pin{min-height:70px;resize:vertical}
 .clstat{font-size:14.5px;line-height:1.5;margin:0 0 12px}
 .cl-ok{color:#1d7a50;font-weight:650}.cl-sync,.cl-dirty{color:#a86400;font-weight:650}.cl-err,.cl-conflict{color:#b3261e;font-weight:650}
 .steps{margin:6px 0 14px;border:1px solid var(--line);border-radius:12px;padding:4px 14px;background:#fafcff}
-.steps summary,.cl-more summary{cursor:pointer;font-weight:650;padding:8px 0}
+.steps summary,.cl-more summary,.pub-more summary{cursor:pointer;font-weight:650;padding:8px 0}
 .steps ol{margin:4px 0 8px;padding-left:20px;display:flex;flex-direction:column;gap:9px;font-size:14.5px;line-height:1.5}
 .steps .qa2{margin-top:6px}
-.cl-more{margin-top:8px}
+.cl-more,.pub-more{margin-top:8px}
 .vl{list-style:none;margin:10px 0;padding:0;max-height:52vh;overflow:auto}
 .vl li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
 .vl li small{display:block;color:var(--muted);font-weight:400}
@@ -597,6 +703,39 @@ textarea.pin{min-height:70px;resize:vertical}
 .md-act.col .pbtn{width:100%}
 .sendst{margin:10px 0 14px;font-size:14px;color:var(--muted);text-align:center}
 .sendst.ok{color:#1d7a50;font-weight:650}.sendst.fail{color:#b3261e}
+
+/* ===== RƏNG SXEMİ: müəllim paneli (yüngül toxunuş) ===== */
+.ptop:before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#12294a 0,#2155c4 30%,#0e8a94 62%,#c98a1b 100%)}
+.pbtn.primary{background:linear-gradient(180deg,#2a62d6,#1f4fb5);border-color:#1f4fb5;box-shadow:0 1px 3px rgba(33,85,196,.35)}
+.pbtn.primary:hover{background:linear-gradient(180deg,#2458c4,#1a47a8);border-color:#1a47a8}
+.pbtn.warn{background:linear-gradient(180deg,#ffeec2,#fde5a3);border-color:#e5c26b;color:#6d4300}
+
+/* yan menyu: hər bölmənin öz rəngi */
+.pside>a .ic{color:#8aa0c4}
+.pside>a:nth-child(1) .ic{color:#2f6bdc}
+.pside>a:nth-child(2) .ic{color:#0e8a94}
+.pside>a:nth-child(3) .ic{color:#7c4fd6}
+.pside>a:nth-child(4) .ic{color:#b8720b}
+.pside>a:nth-child(5) .ic{color:#2a9d5c}
+.pside>a:nth-child(6) .ic{color:#d03a53}
+.pside a.on{background:linear-gradient(90deg,#eaf0fc,#f6f9ff);box-shadow:inset 3px 0 0 var(--blue)}
+.pside a.on .ic{color:var(--blue)!important}
+
+/* göstəricilər */
+.kpi{border-top:3px solid #2f6bdc}
+a.kpi:nth-child(1){border-top-color:#0e8a94}a.kpi:nth-child(1) b{color:#0a5a62}
+a.kpi:nth-child(2){border-top-color:#7c4fd6}a.kpi:nth-child(2) b{color:#52309a}
+a.kpi:nth-child(3){border-top-color:#c98a1b}a.kpi:nth-child(3) b{color:#7a4706}
+a.kpi:nth-child(4){border-top-color:#2a9d5c}a.kpi:nth-child(4) b{color:#146035}
+.pcard h3 .ic{color:var(--blue)}
+.pcard.pub.dirty h3 .ic{color:#c07a00}
+.pcard.pub.clean h3 .ic{color:var(--ok)}
+.pcard.cloud h3 .ic{color:#0e8a94}
+.pinfo{background:linear-gradient(135deg,#eaf0fc,#f3f7ff)}
+
+/* sayt ünvanı xəbərdarlığı */
+#sitehint .pwarn,#tlink .pwarn{margin-top:10px;margin-bottom:6px}
+#sitewarn .pbtn{margin-top:8px}
 
 </style>
 </head>
@@ -872,7 +1011,7 @@ function cblind(url, obj) {
 
 /* ----- şagird tərəfi: bitmiş test nəticəsi növbəyə düşür və göndərilir; alınmasa sonra təkrar cəhd olunur ----- */
 var OB = { busy: false, t: null, st: "" };   // st: "", "send", "ok", "fail"
-function cloudUrl() { var u = BK && BK.settings && BK.settings.cloud; return gsOk(u) ? u : ""; }
+function cloudUrl() { var u = BK && BK.settings && BK.settings.cloud; return gsOk(u) ? u : pubUrl(); }
 function outbox() { var a = lsGet("tarix_outbox_v1", []); return Array.isArray(a) ? a : []; }
 function queueResult(r) {
   if (!cloudUrl()) return;
@@ -901,6 +1040,90 @@ function flushOutbox() {
       } else { OB.busy = false; setOB("fail"); OB.t = setTimeout(flushOutbox, 30000); }
     });
   })();
+}
+
+/* ===== şagird tərəfi: yayımlanmış bankı Google skriptindən oxumaq =====
+   Müəllim «Yayımla» basanda bank skriptdə saxlanılır. Sayt onu oradan götürür və cihazda yadda saxlayır (keş):
+   növbəti açılışda dərhal görünür, yenilik arxa planda yoxlanılır. Skript əlçatmazdırsa data.js (və ya daxili nümunə) işləyir. */
+// Müəllimin skriptinin ünvanı. data.js-də başqa ünvan yazılıbsa, o üstünlük təşkil edir.
+var DEF_CLOUD = "https://script.google.com/macros/s/AKfycbxJ8po8n4yEWj5SBhju3ReGZaUfQY8Zn-7XhU3RCXSEOAlGUwILwYVfRgtg3fhz9P23/exec";
+var STATIC = BASE, PKEY = "tarix_pub_v1";
+var PUB = { st: "", next: null, cached: false, block: false, wanted: false, give: false, at: 0, wt: null };   // st: "", "load", "ok", "fail"
+function pubUrl() { var u = STATIC && STATIC.settings && STATIC.settings.cloud; return gsOk(u) ? u : gsOk(DEF_CLOUD) ? DEF_CLOUD : ""; }
+function bankOk(b) {
+  if (!b || typeof b !== "object" || !Array.isArray(b.cats) || !Array.isArray(b.qs)) return false;
+  if (!Array.isArray(b.tests)) b.tests = [];
+  if (!Array.isArray(b.events)) b.events = [];
+  if (!b.settings || typeof b.settings !== "object") b.settings = {};
+  return true;
+}
+function cget(url, ms) {
+  return new Promise(function (resolve) {
+    if (!window.fetch) return resolve({ ok: false, err: "net" });
+    var ctl = window.AbortController ? new AbortController() : null, done = false, to;
+    function fin(v) { if (done) return; done = true; clearTimeout(to); resolve(v); }
+    to = setTimeout(function () { try { if (ctl) ctl.abort(); } catch (e) {} fin({ ok: false, err: "net" }); }, ms || 20000);
+    fetch(url, { method: "GET", redirect: "follow", credentials: "omit", cache: "no-store", signal: ctl ? ctl.signal : undefined })
+      .then(function (r) { return r.text(); })
+      .then(function (t) {
+        var j; try { j = JSON.parse(t); } catch (e) { return fin({ ok: false, err: "html" }); }
+        fin(j && typeof j === "object" ? j : { ok: false, err: "html" });
+      })
+      .catch(function () { fin({ ok: false, err: "net" }); });
+  });
+}
+function pubSave(url, stamp, bank) {
+  try { localStorage.setItem(PKEY, JSON.stringify({ url: url, stamp: +stamp, at: Date.now(), bank: bank })); }
+  catch (e) { try { localStorage.removeItem(PKEY); } catch (e2) {} }   // yer çatmırsa köhnə keş də silinir; bu açılışda yaddaşdakı bank işləyir
+}
+/* açılışda: keşdəki bank data.js-dən yenidirsə, dərhal ondan istifadə olunur */
+(function () {
+  var c = lsGet(PKEY, null), u = pubUrl();
+  if (!u || !c || typeof c !== "object" || c.url !== u || !(+c.stamp > 0) || !bankOk(c.bank)) return;
+  if (+c.stamp > (+STATIC.stamp || 0)) { c.bank.stamp = +c.stamp; BASE = BK = c.bank; PUB.cached = true; }
+  else { try { localStorage.removeItem(PKEY); } catch (e) {} }   // data.js daha yenidir: köhnə keş lazım deyil
+})();
+function pubApply() { if (PUB.next) { BASE = PUB.next; PUB.next = null; } }
+function pubStart() {
+  if (!pubUrl() || !window.fetch) return;
+  var f = lsGet("tarix_pubfail", 0);
+  // ilk dəfə açan cihazda (keş yoxdur) bank gələnə qədər ≤8 san gözlənilir; son vaxtlar alınmayıbsa gözlənilmir
+  PUB.block = !PUB.cached && !(f && Date.now() - f < 600000) && navigator.onLine !== false;
+  pubFetch();
+}
+function pubFetch() {
+  var url = pubUrl();
+  if (!url || PUB.st === "load") return;
+  PUB.st = "load"; PUB.at = Date.now(); PUB.give = false;
+  clearTimeout(PUB.wt);
+  PUB.wt = setTimeout(function () { PUB.give = true; PUB.block = false; if (PUB.wanted) { PUB.wanted = false; go(); } }, 8000);
+  cget(url + "?a=bank&s=" + (+BASE.stamp || 0), 30000).then(function (r) {
+    clearTimeout(PUB.wt); PUB.block = false; PUB.give = true;
+    PUB.st = r && r.ok ? "ok" : "fail";
+    lsSet("tarix_pubfail", r && r.ok ? 0 : Date.now());
+    if (r && r.ok && r.bank && +r.stamp > (+BASE.stamp || 0) && bankOk(r.bank)) {
+      r.bank.stamp = +r.stamp; PUB.next = r.bank; pubSave(url, r.stamp, r.bank);
+    }
+    pubDone();
+  });
+}
+/* yeni bank gələndə: gözləyən ekran varsa göstərilir; yoxsa yalnız təhlükəsizdirsə (test getmir, ad yazılmır) səhifə yenilənir, əks halda növbəti keçidə qədər gözlənilir */
+function pubDone() {
+  if (PUB.wanted) { PUB.wanted = false; go(); return; }
+  if (!PUB.next || S || G || inPanel) return;
+  var ae = document.activeElement;
+  if (ae && /^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName) && ae.value) return;
+  var y = window.pageYOffset; go(); window.scrollTo(0, y); toast("Suallar yeniləndi");
+}
+/* bank gözlənilən vaxt göstərilən yüklənmə ekranı */
+function pubWaiting(a, b) {
+  if (PUB.st !== "load" || PUB.give) return false;
+  var miss = (a === "t" && b && !testById(BK, b)) || ((a === "test" || a === "s") && b && !CI[b]);
+  if (!PUB.block && !miss) return false;
+  PUB.wanted = true;
+  render('<div class="loading" role="status" aria-live="polite"><span class="spin" aria-hidden="true"></span><p id="ldt">Suallar yüklənir…</p></div>');
+  setTimeout(function () { var el = $("ldt"); if (el) el.textContent = "Bir az çəkə bilər, gözləyin…"; }, 3500);
+  return true;
 }
 
 /* ===== 1. HTML TƏMİZLƏYİCİ və MƏTN REDAKTORU (cədvəl, şəkil, simvollar) ===== */
@@ -1224,6 +1447,7 @@ function startSession(o) {
     items: o.qs.map(mkInst), i: 0, ans: [], chk: [], fr: [], noted: [], t0: Date.now(), done: false, sum: null };
   S.items.forEach(function (it, i) { S.ans[i] = emptyAns(it); });
   if (S.limit) timer = setInterval(tick, 1000);
+  if (root === app) kset(S.kind === "topic" ? kOf(S.cat) : S.kind === "test" ? 4 : S.kind === "mist" ? 3 : null);
   qscreen();
 }
 function tickUI() {
@@ -1386,6 +1610,16 @@ function seg(cur, act) {
   });
   return h + "</div>";
 }
+/* rəng sxemi: #app üzərindəki data-k atributu (0–5) səhifənin vurğu rəngini təyin edir */
+var KN = 6;
+function kset(n) { if (n == null) app.removeAttribute("data-k"); else app.setAttribute("data-k", n); }
+function kOf(id) {
+  var c = CI[id]; while (c && c.parent) c = CI[c.parent];
+  return c ? BK.cats.filter(function (x) { return !x.parent; }).indexOf(c) % KN : null;
+}
+function phead(icon, title, sub) {
+  return '<div class="phead"><span class="sec-ic">' + ico(icon, 26) + "</span><div><h1>" + title + "</h1>" + (sub ? '<p class="muted">' + sub + "</p>" : "") + "</div></div>";
+}
 function pubTests() { return BK.tests.filter(function (t) { return t.pub !== false && testSize(t, BK) > 0; }); }
 function sections() { return BK.cats.filter(function (c) { return !c.parent && c.pub !== false && topicsOf(c.id).length; }); }
 function topicsOf(pid) { return BK.cats.filter(function (c) { return c.parent === pid && c.pub !== false && QN[c.id] > 0; }); }
@@ -1399,7 +1633,7 @@ function setNav(t) {
   if (t) tab = t;
   var c = mistakes().length;
   function a(href, key, icon, label, extra) {
-    return '<a href="' + href + '"' + (tab === key ? ' class="on" aria-current="page"' : "") + ">" + ico(icon, 22) + "<span>" + label + "</span>" + (extra || "") + "</a>";
+    return '<a href="' + href + '" class="k' + ({ home: 2, tests: 4, mist: 3, time: 5 }[key] || 2) + (tab === key ? " on" : "") + '"' + (tab === key ? ' aria-current="page"' : "") + ">" + ico(icon, 22) + "<span>" + label + "</span>" + (extra || "") + "</a>";
   }
   navEl.innerHTML = a("#/", "home", "book", "Mövzular") + (pubTests().length ? a("#/tests", "tests", "file", "Testlər") : "") +
     a("#/mistakes", "mist", "repeat", "Səhvlərim", c ? '<em class="badge">' + c + "</em>" : "") + a("#/timeline", "time", "clock", "Xronologiya");
@@ -1413,18 +1647,19 @@ function viewHome() {
     '<div class="stat"><b>' + pctOf(st.c, st.a) + "%</b><span>dəqiqlik</span></div></div></section>";
   sections().forEach(function (s) {
     var ss = secStats(s.id);
-    h += '<a class="card sec" href="#/s/' + s.id + '"><span class="sec-ic">' + ico(s.icon || "book", 26) + '</span><span class="sec-b"><b>' + esc(s.name) +
+    h += '<a class="card sec k' + kOf(s.id) + '" href="#/s/' + s.id + '"><span class="sec-ic">' + ico(s.icon || "book", 26) + '</span><span class="sec-b"><b>' + esc(s.name) +
       '</b><span class="meta">' + topicsOf(s.id).length + " mövzu · " + ss.tot + ' sual</span><span class="meter"><i style="width:' + ss.pct + '%"></i></span></span><span class="chev">' + ico("chev", 20) + "</span></a>";
   });
-  h += '<div class="tiles">' + (nt ? '<a class="card tile" href="#/tests"><span class="sec-ic">' + ico("file", 22) + "</span><span><b>Testlər</b><span class=\"meta\">" + nt + " test · vaxtlı və nəticəli</span></span></a>" : "") +
-    '<a class="card tile" href="#/mistakes"><span class="sec-ic">' + ico("repeat", 22) + '</span><span><b>Səhvlərim</b><span class="meta">' + m + " sual</span></span></a>" +
-    '<a class="card tile" href="#/timeline"><span class="sec-ic">' + ico("clock", 22) + '</span><span><b>Xronologiya</b><span class="meta">lent və oyunlar</span></span></a></div>';
+  h += '<div class="tiles">' + (nt ? '<a class="card tile k4" href="#/tests"><span class="sec-ic">' + ico("file", 22) + "</span><span><b>Testlər</b><span class=\"meta\">" + nt + " test · vaxtlı və nəticəli</span></span></a>" : "") +
+    '<a class="card tile k3" href="#/mistakes"><span class="sec-ic">' + ico("repeat", 22) + '</span><span><b>Səhvlərim</b><span class="meta">' + m + " sual</span></span></a>" +
+    '<a class="card tile k5" href="#/timeline"><span class="sec-ic">' + ico("clock", 22) + '</span><span><b>Xronologiya</b><span class="meta">lent və oyunlar</span></span></a></div>';
   if (lsGet("tarix_teacher", 0)) h += '<p class="foot"><a href="#/panel">Müəllim paneli</a></p>';
   render(h);
 }
 
 function viewSection(id) {
-  var c = CI[id], h = '<a class="back" href="#/">' + ico("back", 18) + "Ana səhifə</a><h1>" + esc(c.name) + '</h1><p class="muted">Mövzunu seçin və testə başlayın.</p><div class="gap"></div>';
+  var c = CI[id]; kset(kOf(id));
+  var h = '<a class="back" href="#/">' + ico("back", 18) + "Ana səhifə</a>" + phead(c.icon || "book", esc(c.name), "Mövzunu seçin və testə başlayın.");
   topicsOf(id).forEach(function (t, i) {
     var p = load().progress[t.id], n = QN[t.id], best = p ? Math.min(p.best || 0, n) : 0, pc = pctOf(best, n);
     h += '<a class="topic" href="#/test/' + t.id + '"><span class="num">' + (i + 1) + '</span><span class="tb"><b>' + esc(t.name) + '</b><span class="meta">' + n + " sual" +
@@ -1441,7 +1676,8 @@ function startTopic(id) {
 }
 
 function viewTests() {
-  var h = '<h1>Testlər</h1><p class="muted">Müəllimin hazırladığı testlər. Nəticə sonda göstərilir.</p><div class="gap"></div>', res = getRes();
+  kset(4);
+  var h = phead("file", "Testlər", "Müəllimin hazırladığı testlər. Nəticə sonda göstərilir."), res = getRes();
   pubTests().forEach(function (t) {
     var last = res.filter(function (r) { return r.tid === t.id; }).slice(-1)[0];
     h += '<a class="topic" href="#/t/' + esc(t.id) + '"><span class="num">' + ico("file", 20) + '</span><span class="tb"><b>' + esc(t.name) + '</b><span class="meta">' + testSize(t, BK) + " sual" +
@@ -1450,6 +1686,7 @@ function viewTests() {
   render(h);
 }
 function viewTestIntro(id) {
+  kset(4);
   var t = testById(BK, id);
   if (!t || t.pub === false) return render('<a class="back" href="#/tests">' + ico("back", 18) + 'Testlər</a><div class="empty"><p>Bu test tapılmadı və ya şagirdlər üçün bağlıdır.</p></div><a class="btn primary" href="#/">Ana səhifə</a>');
   var n = testSize(t, BK), u = getUser(), last = getRes().filter(function (r) { return r.tid === t.id; }).slice(-1)[0];
@@ -1466,7 +1703,8 @@ function startTestRun(t, nm) {
 }
 
 function viewMistakes() {
-  var m = mistakes(), h = "<h1>Səhvlərim</h1>";
+  kset(3);
+  var m = mistakes(), h = phead("repeat", "Səhvlərim");
   if (!m.length) return render(h + '<div class="empty"><span class="sec-ic">' + ico("check", 26) + '</span><p>Hələ səhv yoxdur. Testlərdə səhv etdiyiniz suallar burada avtomatik saxlanılır.</p></div><a class="btn primary" href="#/">Mövzulara keç</a>');
   h += '<p class="muted">' + m.length + ' sual təkrar gözləyir. Düzgün cavab verdikcə sual siyahıdan çıxır.</p><button class="btn primary" data-act="startm">' + ico("repeat", 20) + 'Təkrar et</button><div class="gap"></div>';
   m.forEach(function (id) { var q = QI[id]; h += '<div class="card"><div class="eyebrow">' + esc(catPath(BK, q.cat)) + '</div><div style="margin-top:4px">' + esc(cut(plain(q.q) || "[şəkilli sual]", 220)) + "</div></div>"; });
@@ -1481,9 +1719,10 @@ function startMist() {
 /* xronologiya */
 function viewTimeline() {
   var ev = BK.events.filter(function (e) { return filt === "all" || e[2] === filt; }).sort(function (a, b) { return a[0] - b[0]; });
-  var h = '<h1>Xronologiya</h1><p class="muted">Əsas hadisələr tarix ardıcıllığı ilə.</p>' +
-    '<div class="tiles"><a class="card tile" href="#/game1"><span class="sec-ic">' + ico("zap", 22) + '</span><span><b>Hansı əvvəl oldu?</b><span class="meta">iki hadisədən əvvəlkini tapın</span></span></a>' +
-    '<a class="card tile" href="#/game2"><span class="sec-ic">' + ico("sort", 22) + '</span><span><b>Sıraya düz</b><span class="meta">hadisələri ardıcıl düzün</span></span></a></div>' +
+  kset(5);
+  var h = phead("clock", "Xronologiya", "Əsas hadisələr tarix ardıcıllığı ilə.") +
+    '<div class="tiles"><a class="card tile k1" href="#/game1"><span class="sec-ic">' + ico("zap", 22) + '</span><span><b>Hansı əvvəl oldu?</b><span class="meta">iki hadisədən əvvəlkini tapın</span></span></a>' +
+    '<a class="card tile k0" href="#/game2"><span class="sec-ic">' + ico("sort", 22) + '</span><span><b>Sıraya düz</b><span class="meta">hadisələri ardıcıl düzün</span></span></a></div>' +
     seg(filt, "tfilt") + '<div class="legend"><span><i class="dot"></i>Azərbaycan</span><span><i class="dot world"></i>Dünya</span></div><div>';
   ev.forEach(function (e) { h += '<div class="ev ' + e[2] + '"><div class="y">' + yr(e[0]) + '</div><div class="tx">' + esc(e[1]) + "</div></div>"; });
   render(h + "</div>");
@@ -1495,6 +1734,7 @@ function poolEv() { return BK.events.filter(function (e) { return pool === "all"
 
 function gameIntro(a) {
   var one = a === "game1", best = load().games[a];
+  kset(one ? 1 : 0);
   render('<a class="back" href="#/timeline">' + ico("back", 18) + "Xronologiya</a><h1>" + (one ? "Hansı əvvəl oldu?" : "Sıraya düz") + "</h1>" +
     '<p class="muted">' + (one ? "İki hadisə göstərilir, hansının əvvəl baş verdiyini seçin. 10 sual." : "Dörd hadisəni ən qədimindən ən yenisinə doğru düzün. 5 tapşırıq.") + "</p>" +
     seg(pool, "pool") + '<button class="btn primary" data-act="' + (one ? "g1start" : "g2start") + '">Başla</button>' +
@@ -1617,7 +1857,7 @@ function pHead(title, actions, back) {
 }
 function setPstat() {
   var el = $("pstat"); if (!el || !W) return;
-  el.innerHTML = wDirty() ? '<span class="dotw"></span><span class="pst-t">Yayımlanmamış dəyişikliklər</span><a class="pbtn sm primary" href="#/panel/settings">Yayımla</a>' : '<span class="dotg"></span><span class="pst-t">Dəyişiklik yoxdur</span>';
+  el.innerHTML = wDirty() ? '<span class="dotw"></span><span class="pst-t">Yayımlanmamış dəyişikliklər</span>' + pubBtn("pbtn sm primary", "Yayımla") : PB.busy ? '<span class="dotw"></span><span class="pst-t">Yayımlanır…</span>' : '<span class="dotg"></span><span class="pst-t">Dəyişiklik yoxdur</span>';
   var n = $("pside") && $("pside").querySelector("[data-cnt=bank]"); if (n) n.textContent = W.qs.filter(function (q) { return !q.arch; }).length;
 }
 function paintSide(cur) {
@@ -1637,6 +1877,7 @@ function goPanel(parts) {
   var cur = a === "q" ? "bank" : a === "test" ? "tests" : a;
   paintSide(cur); setPstat(); paintCloud(); window.scrollTo(0, 0);
   if (cloudOn() && !CL.pulled) { CL.pulled = true; cloudPull(false); }
+  pubPing();
   if (a === "bank") pBank();
   else if (a === "q") pEditor(b === "new" ? null : b, c);
   else if (a === "tests") pTests();
@@ -1695,11 +1936,11 @@ function pHome() {
     '<a class="kpi" href="#/panel/tests"><b>' + W.tests.length + "</b><span>test</span></a>" +
     '<a class="kpi" href="#/panel/cats"><b>' + W.cats.filter(function (c) { return !c.parent; }).length + " / " + W.cats.filter(function (c) { return c.parent; }).length + "</b><span>ana / alt kateqoriya</span></a>" +
     '<a class="kpi" href="#/panel/results"><b>' + res.length + "</b><span>nəticə (bu cihazda)</span></a></div>" +
-    '<div class="pcard"><h3>Tez əməliyyatlar</h3><div class="qa"><a class="pbtn primary" href="#/panel/q/new">' + ico("plus", 18) + 'Yeni sual</a><a class="pbtn" href="#/panel/test/new">' + ico("file", 18) + 'Yeni test</a><a class="pbtn" href="#/panel/cats">' + ico("folder", 18) + 'Kateqoriyalar</a><a class="pbtn' + (wDirty() ? " warn" : "") + '" href="#/panel/settings">' + ico("download", 18) + "Yayımla</a></div></div>" +
+    '<div class="pcard"><h3>Tez əməliyyatlar</h3><div class="qa"><a class="pbtn primary" href="#/panel/q/new">' + ico("plus", 18) + 'Yeni sual</a><a class="pbtn" href="#/panel/test/new">' + ico("file", 18) + 'Yeni test</a><a class="pbtn" href="#/panel/cats">' + ico("folder", 18) + 'Kateqoriyalar</a>' + pubBtn("pbtn" + (wDirty() ? " warn" : ""), "Yayımla", ico("upload", 18)) + '</div></div>' +
     '<div class="pcard"><h3>Son suallar</h3>' + (recent.length ? '<ul class="rl">' : "<p class=\"muted\">Hələ sual yoxdur.</p>");
   recent.forEach(function (q) { h += '<li><a href="#/panel/q/' + esc(q.id) + '"><span>' + esc(cut(plain(q.q) || "[şəkilli sual]", 90)) + '</span><small>' + esc(catPath(W, q.cat)) + "</small></a></li>"; });
   h += (recent.length ? "</ul>" : "") + "</div>" +
-    '<div class="pcard how"><h3>Necə işləyir?</h3><ol><li><b>Sual əlavə edin</b> və ya redaktə edin (cədvəl, şəkil, xəritə, qrafik əlavə etmək olar).</li><li><b>Test yaradın</b>: suallar seçin və ya kateqoriyadan təsadüfi sual verin.</li><li><b>Yayımlayın</b>: «Yayımla və ayarlar» səhifəsində <code>data.js</code> faylını yükləyin və GitHub-da əvvəlkinin üzərinə yazın. Şagirdlər dəyişiklikləri o zaman görəcək.</li></ol></div>';
+    '<div class="pcard how"><h3>Necə işləyir?</h3><ol><li><b>Sual əlavə edin</b> və ya redaktə edin (cədvəl, şəkil, xəritə, qrafik əlavə etmək olar).</li><li><b>Test yaradın</b>: suallar seçin və ya kateqoriyadan təsadüfi sual verin.</li><li><b>Yayımlayın</b>: «Yayımla» düyməsini basın. Google buludu qoşulubsa, dəyişikliklər şagirdlərə dərhal çatır. Qoşulmayıbsa, «Yayımla və ayarlar» səhifəsində <code>data.js</code> faylını yükləyib GitHub-da əvvəlkinin üzərinə yazın.</li></ol></div>';
   pset(h);
 }
 
@@ -2026,13 +2267,36 @@ PA.ecancel = function () {
 
 /* ===== 7. MÜƏLLİM PANELİ: testlər ===== */
 var SHOWN = { each: "hər sualdan sonra cavab", end: "cavablar sonda", none: "cavablar göstərilmir" };
+function hereBase() { var h = location.href.split("#")[0].split("?")[0]; return /^https?:/i.test(h) ? h : ""; }
 function siteBase() {
   var s = ((W && W.settings && W.settings.site) || "").trim();
   if (s) { s = s.replace(/#.*$/, ""); if (!/^https?:\/\//i.test(s)) s = "https://" + s.replace(/^\/+/, ""); return /(\/|\.html?)$/i.test(s) ? s : s + "/"; }
-  var h = location.href.split("#")[0].split("?")[0];
-  return /^https?:/i.test(h) ? h : "";
+  return hereBase();
 }
 function testLink(id) { var b = siteBase(); return b ? b + "#/t/" + id : ""; }
+/* Yazılmış sayt ünvanı bu səhifənin real ünvanından fərqlidirsə (məs. repo adı səhv yazılıb), xəbərdarlıq */
+function siteKey(u) {
+  u = String(u || "").trim().replace(/[#?].*$/, ""); if (!u) return "";
+  if (!/^https?:\/\//i.test(u)) u = "https://" + u.replace(/^\/+/, "");
+  u = u.replace(/\/index\.html?$/i, "/"); if (!/\/$/.test(u)) u += "/";
+  return u.toLowerCase();
+}
+function siteMismatch() {
+  var s = ((W && W.settings && W.settings.site) || "").trim(), h = hereBase();
+  return !!(s && h && !/^https?:\/\/(localhost|127\.|\[::1\])/i.test(h) && siteKey(s) !== siteKey(h));
+}
+function siteWarn() {
+  if (!siteMismatch()) return "";
+  return '<div class="pwarn" id="sitewarn">' + ico("warn", 20) + '<div><b>Yazdığınız ünvan bu səhifənin real ünvanından fərqlidir.</b> Bu səhifə burada açılıb: <b>' + esc(hereBase()) + '</b>. Fərqli ünvanla düzələn test linkləri şagirdlərdə açılmaya bilər. <button type="button" class="pbtn sm" data-p="sitefix">Real ünvanı yaz</button></div></div>';
+}
+PA.sitefix = function () {
+  var h = hereBase(); if (!h) return;
+  W.settings.site = h; wSave(); pubBoxPaint();
+  var inp = document.querySelector("[data-p=sset][data-k=site]"); if (inp) inp.value = h;
+  if ($("sitehint")) $("sitehint").innerHTML = siteHint();
+  if ($("tlink") && ED && ED.d) paintLink();
+  toast("Sayt ünvanı düzəldildi");
+};
 function copyText(s, msg) {
   function ok() { toast(msg || "Kopyalandı"); }
   function fb() {
@@ -2100,8 +2364,8 @@ function pTestEditor(id) {
 }
 function paintLink() {
   var l = testLink(ED.d.id);
-  $("tlink").innerHTML = l ? '<div class="lnk"><input class="pin" readonly value="' + esc(l) + '" aria-label="Test linki"><button type="button" class="pbtn" data-p="tcopy">' + ico("copy", 18) + 'Kopyala</button></div><p class="hint">Test yadda saxlanıb <a href="#/panel/settings">yayımlandıqdan</a> sonra bu link şagirdlərdə açılacaq.</p>' :
-    '<p class="hint">Link üçün sayt ünvanı lazımdır. <a href="#/panel/settings">Yayımla və ayarlar</a> səhifəsində sayt ünvanını (məs. <b>salamtv86.github.io/tarix</b>) yazın.</p>';
+  $("tlink").innerHTML = l ? '<div class="lnk"><input class="pin" readonly value="' + esc(l) + '" aria-label="Test linki"><button type="button" class="pbtn" data-p="tcopy">' + ico("copy", 18) + 'Kopyala</button></div><p class="hint">Test yadda saxlanıb <a href="#/panel/settings">yayımlandıqdan</a> sonra bu link şagirdlərdə açılacaq.</p>' + siteWarn() :
+    '<p class="hint">Link üçün sayt ünvanı lazımdır. <a href="#/panel/settings">Yayımla və ayarlar</a> səhifəsində sayt ünvanını (məs. <b>adiniz.github.io/sayt-adi</b>) yazın.</p>';
 }
 PA.tcopy = function () { copyText(testLink(ED.d.id), "Link kopyalandı"); };
 function paintItems() {
@@ -2364,24 +2628,29 @@ function dataJS() {
 }
 function kb(n) { return n >= 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB"; }
 function pSettings() {
-  var size = new Blob([dataJS()]).size, dirty = wDirty(), s = W.settings || {};
-  pset(pHead("Yayımla və ayarlar") +
-    '<div class="pcard pub ' + (dirty ? "dirty" : "clean") + '"><h3>' + ico(dirty ? "warn" : "check", 22) + (dirty ? "Yayımlanmamış dəyişikliklər var" : "Dəyişiklik yoxdur") + '</h3>' +
-    (cloudOn() ? "<p>Panelə etdiyiniz dəyişikliklər bu brauzerdə və buludda saxlanılır, amma şagirdlər onları yalnız <b>data.js</b> faylını yükləyib saytın qovluğuna yerləşdirdikdən sonra görür.</p>" : "<p>Panelə etdiyiniz dəyişikliklər <b>yalnız bu brauzerdə</b> saxlanılır. Şagirdlərin görməsi üçün <b>data.js</b> faylını yükləyib saytın qovluğuna yerləşdirmək lazımdır.</p>") +
-    '<button class="pbtn primary big" data-p="pubdl">' + ico("download", 18) + 'data.js faylını yüklə</button><p class="meta" style="margin:10px 0 0">' + W.qs.filter(function (q) { return !q.arch; }).length + " aktiv sual · " + W.tests.length + " test · fayl ölçüsü " + kb(size) + (size > 5242880 ? " (böyükdür, şəkilləri kiçik saxlayın)" : "") + "</p></div>" +
-    cloudCard() + '<div class="pcard how"><h3>GitHub-a necə yükləmək olar</h3><ol><li>GitHub-da saytınızın repozitoriyasını açın (içində <code>index.html</code> olan yer).</li><li><b>Add file → Upload files</b> düyməsini basın.</li><li>Yüklədiyiniz <code>data.js</code> faylını pəncərəyə atın. Əvvəlki <code>data.js</code> varsa, üzərinə yazılacaq.</li><li><b>Commit changes</b> düyməsini basın. 1–5 dəqiqə sonra şagirdlər yeni suallar və testləri görəcək.</li></ol><p class="meta">İlk dəfə yerləşdirirsinizsə, <code>index.html</code> faylını da eyni qovluğa yükləyin və <b>Settings → Pages</b> bölməsində <b>main / (root)</b> seçin.</p></div>' +
-    '<div class="pcard"><h3>Sayt ünvanı və başlıq</h3><label class="fl">Saytın ünvanı</label><input class="pin" data-p="sset" data-k="site" value="' + esc(s.site || "") + '" placeholder="https://salamtv86.github.io/tarix/" inputmode="url" autocomplete="off"><p class="hint">Test linklərini düzəltmək üçün lazımdır.</p>' +
+  var s = W.settings || {};
+  pset(pHead("Yayımla və ayarlar") + pubCard() + cloudCard() +
+    '<div class="pcard"><h3>Sayt ünvanı və başlıq</h3><label class="fl">Saytın ünvanı</label><input class="pin" data-p="sset" data-k="site" value="' + esc(s.site || "") + '" placeholder="' + esc(hereBase() || "https://adiniz.github.io/sayt-adi/") + '" inputmode="url" autocomplete="off"><div id="sitehint">' + siteHint() + '</div>' +
     '<label class="fl">Şagird səhifəsinin başlığı</label><input class="pin" data-p="sset" data-k="heading" value="' + esc(s.heading || "") + '" placeholder="Mövzu testləri" maxlength="80"></div>' +
     '<div class="pcard"><h3>Ehtiyat nüsxə</h3><p>Bütün sual, test və kateqoriyalarınızı bir faylda saxlayın. Brauzerin yaddaşı silinərsə, bu fayldan bərpa edə bilərsiniz.</p><div class="qa2"><button class="pbtn" data-p="bkdl">' + ico("download", 18) + 'Ehtiyat nüsxəni yüklə</button><label class="pbtn">' + ico("upload", 18) + 'Fayldan bərpa et<input type="file" accept=".json,.js,application/json,text/javascript" data-p="impfile" hidden></label></div>' +
     '<p class="hint">Bərpa üçün ehtiyat nüsxə (.json) və ya əvvəl yüklədiyiniz <b>data.js</b> faylı da uyğundur.</p></div>' +
-    '<div class="pcard danger"><h3>Dəyişiklikləri ləğv et</h3><p>Panelin iş nüsxəsini son yayımlanmış versiyaya qaytarır. Yayımlanmamış bütün dəyişikliklər itəcək.</p><button class="pbtn danger" data-p="wreset"' + (dirty ? "" : " disabled") + ">Yayımlanmış versiyaya qayıt</button></div>");
+    '<div class="pcard danger"><h3>Dəyişiklikləri ləğv et</h3><p>Panelin iş nüsxəsini son yayımlanmış versiyaya qaytarır. Yayımlanmamış bütün dəyişikliklər itəcək.</p><button class="pbtn danger" data-p="wreset"' + (wDirty() ? "" : " disabled") + ">Yayımlanmış versiyaya qayıt</button></div>");
+  pubPing();
 }
 PA.pubdl = function () {
   W.stamp = Date.now(); W.rev++; W.pubRev = W.rev; delete W.note; wPersist(); setPstat(); cloudChanged();
   download("data.js", dataJS(), "text/javascript");
   toast("data.js yükləndi. İndi onu GitHub-a yükləyin"); pSettings();
 };
-PI.sset = debounce(function (t) { var k = t.getAttribute("data-k"); W.settings[k] = t.value.trim(); wSave(); }, 400);
+function siteHint() {
+  var w = siteWarn(); if (w) return w;
+  var s = ((W.settings && W.settings.site) || "").trim();
+  return '<p class="hint">' + (!s && hereBase() ? "Boş qala bilər: bu halda test linkləri bu səhifənin ünvanından düzəlir." : "Test linklərini düzəltmək üçün lazımdır.") + "</p>";
+}
+PI.sset = debounce(function (t) {
+  var k = t.getAttribute("data-k"); W.settings[k] = t.value.trim(); wSave(); pubBoxPaint();
+  if (k === "site" && $("sitehint")) $("sitehint").innerHTML = siteHint();
+}, 400);
 PA.bkdl = function () {
   var b = clone(W); delete b.note;
   var d = new Date();
@@ -2463,7 +2732,7 @@ PC.impfile = function (t) {
 };
 
 /* ===== 7c. MÜƏLLİM PANELİ: bulud (Google Drive + Cədvəl) ===== */
-var GS_CODE = "/* =====================================================================\n   TARİX SİSTEMİ — Google Apps Script (1-ci versiya)\n\n   Bu skript iki iş görür:\n   1) Müəllim panelinin sual bankını Google Drive-da saxlayır (son versiyalarla).\n   2) Şagird test nəticələrini bu cədvəlin \"Nəticələr\" vərəqinə yazır.\n\n   Quraşdırma: saytda Müəllim paneli → «Yayımla və ayarlar» → «Bulud».\n   ===================================================================== */\n\n// ↓↓↓ MÜTLƏQ DƏYİŞİN: öz parolunuzu yazın (ən azı 6 simvol).\n//     Eyni parolu panelə də yazacaqsınız. Başqasına verməyin, təxmin olunması çətin olsun.\nvar PAROL = \"BURA-PAROL-YAZIN\";\n// ↑↑↑\n\nvar SAMPLE_PASS = \"BURA-PAROL-YAZIN\";\nvar KEEP = 30;                 // neçə köhnə versiya saxlansın\nvar SNAP_GAP = 10 * 60000;     // iki versiya arasında ən azı 10 dəqiqə\nvar BANK_NAME = \"Tarix-bank.json\";\nvar FOLDER_NAME = \"Tarix-versiyalar\";\nvar SHEET_NAME = \"Nəticələr\";\nvar HEADERS = [\"ID\", \"Tarix\", \"Şagird\", \"Test\", \"Bal\", \"Maksimum\", \"Faiz (%)\", \"Nəticə\", \"Müddət (san)\", \"Sual sayı\", \"Test ID\"];\n\n/* Bir dəfə işlədin: Google icazə istəyəcək (Drive və Cədvəl üçün). */\nfunction setup() {\n  sheet_();\n  DriveApp.getRootFolder();\n  Logger.log(\"Hazırdır. İndi «Deploy» (Развернуть) edə bilərsiniz.\");\n}\n\nfunction doGet() {\n  return out_({ ok: true, app: \"tarix\", v: 1 });\n}\n\nfunction doPost(e) {\n  var req;\n  try { req = JSON.parse(e.postData.contents); } catch (x) { return out_({ ok: false, err: \"bad\" }); }\n  if (!req || typeof req !== \"object\") return out_({ ok: false, err: \"bad\" });\n  try {\n    if (req.a === \"ping\") return out_({ ok: true, app: \"tarix\", v: 1, parol: passOk_() });\n    if (req.a === \"result\") return out_(withLock_(function () { return addResult_(req.r); }));\n    var bad = auth_(req);\n    if (bad) return out_(bad);\n    switch (req.a) {\n      case \"check\": return out_({ ok: true });\n      case \"load\": return out_(loadBank_());\n      case \"save\": return out_(withLock_(function () { return saveBank_(req); }));\n      case \"versions\": return out_(listVersions_());\n      case \"version\": return out_(getVersion_(req.vid));\n      case \"results\": return out_({ ok: true, rows: listResults_() });\n    }\n    return out_({ ok: false, err: \"bad\" });\n  } catch (err) {\n    return out_({ ok: false, err: \"server\", msg: String(err && err.message ? err.message : err).slice(0, 200) });\n  }\n}\n\n/* ---------- köməkçilər ---------- */\nfunction out_(o) {\n  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);\n}\nfunction passOk_() {\n  return PAROL !== SAMPLE_PASS && String(PAROL).length >= 6;\n}\nfunction auth_(req) {\n  if (!passOk_()) return { ok: false, err: \"noparol\" };\n  if (String(req.p) !== String(PAROL)) { Utilities.sleep(1200); return { ok: false, err: \"auth\" }; }\n  return null;\n}\nfunction withLock_(fn) {\n  var lock = LockService.getScriptLock();\n  try { lock.waitLock(25000); } catch (e) { return { ok: false, err: \"busy\" }; }\n  try { return fn(); } finally { lock.releaseLock(); }\n}\nfunction props_() { return PropertiesService.getScriptProperties(); }\nfunction cut_(v, n) { return String(v == null ? \"\" : v).replace(/[\\u0000-\\u001f]/g, \" \").slice(0, n || 100); }\n/* cədvəl xanasına yazılan mətn düstur, rəqəm və ya tarix kimi oxunmasın deyə əvvəlinə ' qoyulur (cədvəldə görünmür) */\nfunction cell_(v, n) { var s = cut_(v, n); return /^[=+\\-@0-9]|^(true|false)$/i.test(s) ? \"'\" + s : s; }\nfunction num_(v) { var n = +v; return isFinite(n) ? n : 0; }\nfunction pad_(n, k) { return (\"00000000\" + n).slice(-k); }\n\n/* ---------- şagird nəticələri ---------- */\nfunction ss_() {\n  var id = props_().getProperty(\"SS_ID\");\n  if (id) { try { return SpreadsheetApp.openById(id); } catch (e) {} }\n  var ss = SpreadsheetApp.getActiveSpreadsheet();\n  if (!ss) throw new Error(\"Cədvəl tapılmadı: skripti cədvəldən açın (Расширения → Apps Script) və setup işlədin\");\n  props_().setProperty(\"SS_ID\", ss.getId());\n  return ss;\n}\nfunction sheet_() {\n  var ss = ss_();\n  var sh = ss.getSheetByName(SHEET_NAME);\n  if (!sh) {\n    sh = ss.insertSheet(SHEET_NAME);\n    sh.getRange(1, 1, 1, HEADERS.length).setValues([HEADERS]).setFontWeight(\"bold\");\n    sh.setFrozenRows(1);\n  }\n  return sh;\n}\nfunction addResult_(r) {\n  if (!r || typeof r !== \"object\") return { ok: false, err: \"bad\" };\n  var id = cut_(r.id, 40);\n  if (!id) return { ok: false, err: \"bad\" };\n  var sh = sheet_(), last = sh.getLastRow();\n  if (last > 1) {\n    var ids = sh.getRange(2, 1, last - 1, 1).getValues();\n    for (var i = 0; i < ids.length; i++) if (String(ids[i][0]) === id) return { ok: true, dup: true };\n  }\n  var t = +r.t;\n  sh.appendRow([id, new Date(t > 0 ? t : Date.now()), cell_(r.nm, 80), cell_(r.tn, 120), num_(r.sc), num_(r.mx), num_(r.pc), r.ok ? \"Keçdi\" : \"Keçmədi\", num_(r.d), num_(r.n), cut_(r.tid, 60)]);\n  return { ok: true };\n}\nfunction listResults_() {\n  var sh = sheet_(), last = sh.getLastRow(), out = [];\n  if (last < 2) return out;\n  var from = Math.max(2, last - 4999);\n  var v = sh.getRange(from, 1, last - from + 1, HEADERS.length).getValues();\n  for (var i = 0; i < v.length; i++) {\n    var x = v[i];\n    out.push({ id: String(x[0]), t: x[1] instanceof Date ? x[1].getTime() : num_(x[1]), nm: String(x[2]), tn: String(x[3]), sc: num_(x[4]), mx: num_(x[5]), pc: num_(x[6]), ok: x[7] === \"Keçdi\" ? 1 : 0, d: num_(x[8]), n: num_(x[9]), tid: String(x[10] || \"\") });\n  }\n  return out;\n}\n\n/* ---------- sual bankı (Drive) ---------- */\nfunction bankFile_() {\n  var id = props_().getProperty(\"BANK_ID\");\n  if (!id) return null;\n  try { var f = DriveApp.getFileById(id); return f.isTrashed() ? null : f; } catch (e) { return null; }\n}\nfunction folder_() {\n  var id = props_().getProperty(\"VER_ID\");\n  if (id) { try { var f = DriveApp.getFolderById(id); if (!f.isTrashed()) return f; } catch (e) {} }\n  var nf = DriveApp.createFolder(FOLDER_NAME);\n  props_().setProperty(\"VER_ID\", nf.getId());\n  return nf;\n}\nfunction loadBank_() {\n  var f = bankFile_();\n  if (!f) return { ok: true, empty: true };\n  var doc = JSON.parse(f.getBlob().getDataAsString(\"UTF-8\"));\n  return { ok: true, rev: doc.rev, savedAt: doc.savedAt, device: doc.device, bank: doc.bank };\n}\nfunction saveBank_(req) {\n  if (!req.bank || typeof req.bank !== \"object\") return { ok: false, err: \"bad\" };\n  var f = bankFile_();\n  var cur = f ? (+props_().getProperty(\"REV\") || 0) : 0;\n  if (!req.force && (+req.base || 0) !== cur) return { ok: false, err: \"conflict\", rev: cur };\n  var rev = cur + 1;\n  var text = JSON.stringify({ rev: rev, savedAt: Date.now(), device: cut_(req.device, 40), bank: req.bank });\n  if (f) {\n    snapshotPrev_(f, !!req.force);\n    f.setContent(text);\n  } else {\n    f = DriveApp.createFile(BANK_NAME, text, MimeType.PLAIN_TEXT);\n    props_().setProperty(\"BANK_ID\", f.getId());\n  }\n  props_().setProperty(\"REV\", String(rev));\n  return { ok: true, rev: rev };\n}\n/* üzərinə yazmazdan əvvəl köhnə halın surətini saxlayır (adətən 10 dəqiqədə bir dəfə; məcburi əvəzləmədə həmişə) */\nfunction snapshotPrev_(f, always) {\n  var now = Date.now();\n  if (!always && now - (+props_().getProperty(\"SNAP_T\") || 0) < SNAP_GAP) return;\n  var text = f.getBlob().getDataAsString(\"UTF-8\"), doc;\n  try { doc = JSON.parse(text); } catch (e) { return; }\n  var b = doc.bank || {};\n  var name = \"v\" + pad_(doc.rev, 5) + \"_\" + doc.savedAt + \"_\" + (b.qs ? b.qs.length : 0) + \"q_\" + (b.tests ? b.tests.length : 0) + \"t.json\";\n  folder_().createFile(name, text, MimeType.PLAIN_TEXT);\n  props_().setProperty(\"SNAP_T\", String(now));\n  var it = folder_().getFiles(), arr = [];\n  while (it.hasNext()) { var g = it.next(); arr.push({ n: g.getName(), f: g }); }\n  arr.sort(function (a, c) { return a.n < c.n ? 1 : a.n > c.n ? -1 : 0; });\n  for (var i = KEEP; i < arr.length; i++) arr[i].f.setTrashed(true);\n}\nfunction listVersions_() {\n  var it = folder_().getFiles(), out = [];\n  while (it.hasNext()) {\n    var f = it.next(), m = /^v(\\d+)_(\\d+)_(\\d+)q_(\\d+)t\\.json$/.exec(f.getName());\n    if (m) out.push({ vid: f.getId(), rev: +m[1], savedAt: +m[2], q: +m[3], t: +m[4], size: f.getSize() });\n  }\n  out.sort(function (a, b) { return b.rev - a.rev; });\n  return { ok: true, list: out };\n}\nfunction getVersion_(vid) {\n  var it = folder_().getFiles();\n  while (it.hasNext()) {\n    var f = it.next();\n    if (f.getId() === vid) {\n      var doc = JSON.parse(f.getBlob().getDataAsString(\"UTF-8\"));\n      return { ok: true, rev: doc.rev, savedAt: doc.savedAt, device: doc.device, bank: doc.bank };\n    }\n  }\n  return { ok: false, err: \"bad\" };\n}\n";
+var GS_CODE = "/* =====================================================================\n   TARİX SİSTEMİ — Google Apps Script (2-ci versiya)\n\n   Bu skript üç iş görür:\n   1) Müəllim panelinin sual bankını Google Drive-da saxlayır (son versiyalarla).\n   2) Şagird test nəticələrini bu cədvəlin \"Nəticələr\" vərəqinə yazır.\n   3) Paneldə «Yayımla» basılanda sual bankını şagirdlər üçün saxlayır; şagird saytı onu buradan oxuyur\n      (GitHub-a data.js yükləmək lazım olmur).\n\n   Quraşdırma: saytda Müəllim paneli → «Yayımla və ayarlar» → «Bulud».\n   ===================================================================== */\n\n// ↓↓↓ MÜTLƏQ DƏYİŞİN: öz parolunuzu yazın (ən azı 6 simvol).\n//     Eyni parolu panelə də yazacaqsınız. Başqasına verməyin, təxmin olunması çətin olsun.\nvar PAROL = \"BURA-PAROL-YAZIN\";\n// ↑↑↑\n\nvar SAMPLE_PASS = \"BURA-PAROL-YAZIN\";\nvar KEEP = 30;                 // neçə köhnə versiya saxlansın\nvar SNAP_GAP = 10 * 60000;     // iki versiya arasında ən azı 10 dəqiqə\nvar VER = 2;                   // skriptin versiyası (panel köhnə skripti bundan tanıyır)\nvar BANK_NAME = \"Tarix-bank.json\";\nvar PUB_NAME = \"Tarix-yayim.json\";\nvar FOLDER_NAME = \"Tarix-versiyalar\";\nvar SHEET_NAME = \"Nəticələr\";\nvar HEADERS = [\"ID\", \"Tarix\", \"Şagird\", \"Test\", \"Bal\", \"Maksimum\", \"Faiz (%)\", \"Nəticə\", \"Müddət (san)\", \"Sual sayı\", \"Test ID\"];\n\n/* Bir dəfə işlədin: Google icazə istəyəcək (Drive və Cədvəl üçün). */\nfunction setup() {\n  sheet_();\n  DriveApp.getRootFolder();\n  Logger.log(\"Hazırdır. İndi «Deploy» (Развернуть) edə bilərsiniz.\");\n}\n\n/* Açıq oxuma: ?a=bank&s=<şagirdin bankının damğası> → yayımlanmış bank (və ya {same:true}). Parol tələb olunmur: şagirdlər də bunu görür. */\nfunction doGet(e) {\n  var q = (e && e.parameter) || {};\n  if (q.a === \"bank\") {\n    try { return pubOut_(q.s); }\n    catch (err) { return out_({ ok: false, err: \"server\", msg: String(err && err.message ? err.message : err).slice(0, 200) }); }\n  }\n  return out_({ ok: true, app: \"tarix\", v: VER });\n}\n\nfunction doPost(e) {\n  var req;\n  try { req = JSON.parse(e.postData.contents); } catch (x) { return out_({ ok: false, err: \"bad\" }); }\n  if (!req || typeof req !== \"object\") return out_({ ok: false, err: \"bad\" });\n  try {\n    if (req.a === \"ping\") return out_({ ok: true, app: \"tarix\", v: VER, parol: passOk_(), pub: +props_().getProperty(\"PUB_STAMP\") || 0 });\n    if (req.a === \"result\") return out_(withLock_(function () { return addResult_(req.r); }));\n    var bad = auth_(req);\n    if (bad) return out_(bad);\n    switch (req.a) {\n      case \"check\": return out_({ ok: true });\n      case \"load\": return out_(loadBank_());\n      case \"save\": return out_(withLock_(function () { return saveBank_(req); }));\n      case \"publish\": return out_(withLock_(function () { return publishBank_(req); }));\n      case \"versions\": return out_(listVersions_());\n      case \"version\": return out_(getVersion_(req.vid));\n      case \"results\": return out_({ ok: true, rows: listResults_() });\n    }\n    return out_({ ok: false, err: \"bad\" });\n  } catch (err) {\n    return out_({ ok: false, err: \"server\", msg: String(err && err.message ? err.message : err).slice(0, 200) });\n  }\n}\n\n/* ---------- köməkçilər ---------- */\nfunction out_(o) {\n  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);\n}\nfunction passOk_() {\n  return PAROL !== SAMPLE_PASS && String(PAROL).length >= 6;\n}\nfunction auth_(req) {\n  if (!passOk_()) return { ok: false, err: \"noparol\" };\n  if (String(req.p) !== String(PAROL)) { Utilities.sleep(1200); return { ok: false, err: \"auth\" }; }\n  return null;\n}\nfunction withLock_(fn) {\n  var lock = LockService.getScriptLock();\n  try { lock.waitLock(25000); } catch (e) { return { ok: false, err: \"busy\" }; }\n  try { return fn(); } finally { lock.releaseLock(); }\n}\nfunction props_() { return PropertiesService.getScriptProperties(); }\nfunction cut_(v, n) { return String(v == null ? \"\" : v).replace(/[\\u0000-\\u001f]/g, \" \").slice(0, n || 100); }\n/* cədvəl xanasına yazılan mətn düstur, rəqəm və ya tarix kimi oxunmasın deyə əvvəlinə ' qoyulur (cədvəldə görünmür) */\nfunction cell_(v, n) { var s = cut_(v, n); return /^[=+\\-@0-9]|^(true|false)$/i.test(s) ? \"'\" + s : s; }\nfunction num_(v) { var n = +v; return isFinite(n) ? n : 0; }\nfunction pad_(n, k) { return (\"00000000\" + n).slice(-k); }\n\n/* ---------- şagird nəticələri ---------- */\nfunction ss_() {\n  var id = props_().getProperty(\"SS_ID\");\n  if (id) { try { return SpreadsheetApp.openById(id); } catch (e) {} }\n  var ss = SpreadsheetApp.getActiveSpreadsheet();\n  if (!ss) throw new Error(\"Cədvəl tapılmadı: skripti cədvəldən açın (Расширения → Apps Script) və setup işlədin\");\n  props_().setProperty(\"SS_ID\", ss.getId());\n  return ss;\n}\nfunction sheet_() {\n  var ss = ss_();\n  var sh = ss.getSheetByName(SHEET_NAME);\n  if (!sh) {\n    sh = ss.insertSheet(SHEET_NAME);\n    sh.getRange(1, 1, 1, HEADERS.length).setValues([HEADERS]).setFontWeight(\"bold\");\n    sh.setFrozenRows(1);\n  }\n  return sh;\n}\nfunction addResult_(r) {\n  if (!r || typeof r !== \"object\") return { ok: false, err: \"bad\" };\n  var id = cut_(r.id, 40);\n  if (!id) return { ok: false, err: \"bad\" };\n  var sh = sheet_(), last = sh.getLastRow();\n  if (last > 1) {\n    var ids = sh.getRange(2, 1, last - 1, 1).getValues();\n    for (var i = 0; i < ids.length; i++) if (String(ids[i][0]) === id) return { ok: true, dup: true };\n  }\n  var t = +r.t;\n  sh.appendRow([id, new Date(t > 0 ? t : Date.now()), cell_(r.nm, 80), cell_(r.tn, 120), num_(r.sc), num_(r.mx), num_(r.pc), r.ok ? \"Keçdi\" : \"Keçmədi\", num_(r.d), num_(r.n), cut_(r.tid, 60)]);\n  return { ok: true };\n}\nfunction listResults_() {\n  var sh = sheet_(), last = sh.getLastRow(), out = [];\n  if (last < 2) return out;\n  var from = Math.max(2, last - 4999);\n  var v = sh.getRange(from, 1, last - from + 1, HEADERS.length).getValues();\n  for (var i = 0; i < v.length; i++) {\n    var x = v[i];\n    out.push({ id: String(x[0]), t: x[1] instanceof Date ? x[1].getTime() : num_(x[1]), nm: String(x[2]), tn: String(x[3]), sc: num_(x[4]), mx: num_(x[5]), pc: num_(x[6]), ok: x[7] === \"Keçdi\" ? 1 : 0, d: num_(x[8]), n: num_(x[9]), tid: String(x[10] || \"\") });\n  }\n  return out;\n}\n\n/* ---------- sual bankı (Drive) ---------- */\nfunction bankFile_() {\n  var id = props_().getProperty(\"BANK_ID\");\n  if (!id) return null;\n  try { var f = DriveApp.getFileById(id); return f.isTrashed() ? null : f; } catch (e) { return null; }\n}\nfunction folder_() {\n  var id = props_().getProperty(\"VER_ID\");\n  if (id) { try { var f = DriveApp.getFolderById(id); if (!f.isTrashed()) return f; } catch (e) {} }\n  var nf = DriveApp.createFolder(FOLDER_NAME);\n  props_().setProperty(\"VER_ID\", nf.getId());\n  return nf;\n}\nfunction loadBank_() {\n  var f = bankFile_();\n  if (!f) return { ok: true, empty: true };\n  var doc = JSON.parse(f.getBlob().getDataAsString(\"UTF-8\"));\n  return { ok: true, rev: doc.rev, savedAt: doc.savedAt, device: doc.device, bank: doc.bank };\n}\nfunction saveBank_(req) {\n  if (!req.bank || typeof req.bank !== \"object\") return { ok: false, err: \"bad\" };\n  var f = bankFile_();\n  var cur = f ? (+props_().getProperty(\"REV\") || 0) : 0;\n  if (!req.force && (+req.base || 0) !== cur) return { ok: false, err: \"conflict\", rev: cur };\n  var rev = cur + 1;\n  var text = JSON.stringify({ rev: rev, savedAt: Date.now(), device: cut_(req.device, 40), bank: req.bank });\n  if (f) {\n    snapshotPrev_(f, !!req.force);\n    f.setContent(text);\n  } else {\n    f = DriveApp.createFile(BANK_NAME, text, MimeType.PLAIN_TEXT);\n    props_().setProperty(\"BANK_ID\", f.getId());\n  }\n  props_().setProperty(\"REV\", String(rev));\n  return { ok: true, rev: rev };\n}\n/* üzərinə yazmazdan əvvəl köhnə halın surətini saxlayır (adətən 10 dəqiqədə bir dəfə; məcburi əvəzləmədə həmişə) */\nfunction snapshotPrev_(f, always) {\n  var now = Date.now();\n  if (!always && now - (+props_().getProperty(\"SNAP_T\") || 0) < SNAP_GAP) return;\n  var text = f.getBlob().getDataAsString(\"UTF-8\"), doc;\n  try { doc = JSON.parse(text); } catch (e) { return; }\n  var b = doc.bank || {};\n  var name = \"v\" + pad_(doc.rev, 5) + \"_\" + doc.savedAt + \"_\" + (b.qs ? b.qs.length : 0) + \"q_\" + (b.tests ? b.tests.length : 0) + \"t.json\";\n  folder_().createFile(name, text, MimeType.PLAIN_TEXT);\n  props_().setProperty(\"SNAP_T\", String(now));\n  var it = folder_().getFiles(), arr = [];\n  while (it.hasNext()) { var g = it.next(); arr.push({ n: g.getName(), f: g }); }\n  arr.sort(function (a, c) { return a.n < c.n ? 1 : a.n > c.n ? -1 : 0; });\n  for (var i = KEEP; i < arr.length; i++) arr[i].f.setTrashed(true);\n}\nfunction listVersions_() {\n  var it = folder_().getFiles(), out = [];\n  while (it.hasNext()) {\n    var f = it.next(), m = /^v(\\d+)_(\\d+)_(\\d+)q_(\\d+)t\\.json$/.exec(f.getName());\n    if (m) out.push({ vid: f.getId(), rev: +m[1], savedAt: +m[2], q: +m[3], t: +m[4], size: f.getSize() });\n  }\n  out.sort(function (a, b) { return b.rev - a.rev; });\n  return { ok: true, list: out };\n}\nfunction getVersion_(vid) {\n  var it = folder_().getFiles();\n  while (it.hasNext()) {\n    var f = it.next();\n    if (f.getId() === vid) {\n      var doc = JSON.parse(f.getBlob().getDataAsString(\"UTF-8\"));\n      return { ok: true, rev: doc.rev, savedAt: doc.savedAt, device: doc.device, bank: doc.bank };\n    }\n  }\n  return { ok: false, err: \"bad\" };\n}\n\n/* ---------- şagirdlər üçün yayımlanmış bank ---------- */\nfunction pubFile_() {\n  var id = props_().getProperty(\"PUB_ID\");\n  if (!id) return null;\n  try { var f = DriveApp.getFileById(id); return f.isTrashed() ? null : f; } catch (e) { return null; }\n}\n/* panel «Yayımla» basanda: bank ayrıca fayla yazılır, damğası yadda saxlanır */\nfunction publishBank_(req) {\n  var b = req.bank;\n  if (!b || typeof b !== \"object\" || !Array.isArray(b.cats) || !Array.isArray(b.qs)) return { ok: false, err: \"bad\" };\n  var prev = +props_().getProperty(\"PUB_STAMP\") || 0;\n  var stamp = +b.stamp;\n  if (!(stamp > 0)) stamp = Date.now();\n  if (stamp <= prev) stamp = prev + 1;            // saat fərqi olsa da, yeni yayım həmişə «daha yeni» sayılsın\n  b.stamp = stamp;\n  var text = JSON.stringify(b), f = pubFile_();\n  if (f) f.setContent(text);\n  else { f = DriveApp.createFile(PUB_NAME, text, MimeType.PLAIN_TEXT); props_().setProperty(\"PUB_ID\", f.getId()); }\n  props_().setProperty(\"PUB_STAMP\", String(stamp));\n  return { ok: true, stamp: stamp, q: b.qs.length, t: Array.isArray(b.tests) ? b.tests.length : 0, size: text.length };\n}\n/* şagird oxuyur: s = onun bankının damğası. Yeni yayım yoxdursa kiçik cavab qaytarılır. */\nfunction pubOut_(s) {\n  var stamp = +props_().getProperty(\"PUB_STAMP\") || 0, f = stamp ? pubFile_() : null;\n  if (!f) return out_({ ok: true, empty: true });\n  if ((+s || 0) >= stamp) return out_({ ok: true, same: true, stamp: stamp });\n  var text = f.getBlob().getDataAsString(\"UTF-8\");\n  return ContentService.createTextOutput('{\"ok\":true,\"stamp\":' + stamp + ',\"bank\":' + text + \"}\").setMimeType(ContentService.MimeType.JSON);\n}\n";
 var CL = { st: "off", msg: "", busy: false, chg: 0, again: false, t: null, rt: null, pulled: false, lastOk: 0, cf: null };
 var CR = { rows: null, st: "", msg: "", at: 0 };
 
@@ -2475,7 +2744,7 @@ function devLabel() {
   if (!d) { d = (/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent) ? "Telefon" : "Kompüter") + "-" + Math.random().toString(36).slice(2, 5); lsSet("tarix_dev_v1", d); }
   return d;
 }
-var CERR = { auth: "Parol səhvdir", noparol: "Skriptdə PAROL dəyişdirilməyib", busy: "Skript məşğuldur, yenidən cəhd olunacaq", net: "Skriptə çatmaq olmadı (internet və ya ünvan)", html: "Skript düzgün cavab vermir (Deploy ayarlarını yoxlayın)" };
+var CERR = { auth: "Parol səhvdir", noparol: "Skriptdə PAROL dəyişdirilməyib", busy: "Skript məşğuldur, yenidən cəhd olunacaq", net: "Skriptə çatmaq olmadı (internet və ya ünvan)", html: "Skript düzgün cavab vermir (Deploy ayarlarını yoxlayın)", old: "Skript köhnə versiyadadır: yeni skripti yapışdırıb «Новая версия» edin" };
 function cerrText(r) { return CERR[r.err] || "Xəta" + (r.msg ? ": " + r.msg : ""); }
 
 /* ----- görünüş: yuxarı panel + ayarlar kartı ----- */
@@ -2573,10 +2842,10 @@ PA.cfmine = function () { var r = CL.cf; mclose(); csetCfg({ rev: r ? r.rev : 0,
 function cloudCard() {
   var c = ccfg(), on = cloudOn(), h = '<div class="pcard cloud' + (on ? " on" : "") + '"><h3>' + ico("cloud", 22) + (on ? "Bulud qoşulub" : "Bulud: Google Drive və Cədvəl") + "</h3>";
   if (on) {
-    var live = BASE.settings && BASE.settings.cloud === c.url, same = W.settings && W.settings.cloud === c.url;
+    var live = pubLive();
     h += '<p id="clstat" class="clstat">' + cloudStatHTML() + "</p>" +
       '<div class="qa2"><button class="pbtn" data-p="cnow">' + ico("refresh", 18) + 'İndi saxla</button><button class="pbtn" data-p="cpull">' + ico("download", 18) + 'Buluddan yüklə</button><button class="pbtn" data-p="cvers">' + ico("history", 18) + "Versiyalar</button></div>" +
-      '<p class="hint">' + (live ? "Şagird nəticələri Google Cədvələ göndərilir. Onlara <a href=\"#/panel/results\">Nəticələr</a> səhifəsində baxa bilərsiniz." : "<b>Şagird nəticələrinin Cədvələ düşməsi üçün</b> yuxarıdakı «data.js»-i yenidən yükləyib GitHub-a yerləşdirin" + (same ? "." : " (əvvəlcə bir neçə saniyə gözləyin).")) + "</p>" +
+      '<p class="hint">' + (live ? "Şagird nəticələri Google Cədvələ göndərilir. Onlara <a href=\"#/panel/results\">Nəticələr</a> səhifəsində baxa bilərsiniz." : "<b>Şagird saytı bu skriptin ünvanını hələ bilmir</b> (nəticələrin Cədvələ düşməsi və «Yayımla» üçün lazımdır): yuxarıdakı kartdan <b>data.js</b> faylını yükləyib GitHub-a yerləşdirin (bir dəfəlik).") + "</p>" +
       '<details class="cl-more"><summary>Daha çox</summary><div class="qa2"><button class="pbtn sm" data-p="cgs">' + ico("copy", 16) + 'Skripti kopyala</button><button class="pbtn sm" data-p="cgsdl">' + ico("download", 16) + 'Code.gs yüklə</button><button class="pbtn sm danger" data-p="cdis">Bu cihazda ayır</button></div><p class="hint">Skripti dəyişsəniz, Apps Script-də <b>Развернуть → Управление развертываниями → ✎ → Версия: Новая версия</b> edin. Yoxsa köhnə kod işləməyə davam edir.</p></details>';
   } else {
     h += "<p>İş nüsxəniz Google Drive-da saxlanılır: brauzer təmizlənsə də itmir, telefonda və kompüterdə eyni bank açılır. Şagird nəticələri Google Cədvələ yığılır. Pulsuzdur.</p>" +
@@ -2608,11 +2877,11 @@ PA.cconn = function () {
     if (!p.parol) return fail("Skriptdə PAROL sətri hələ dəyişdirilməyib (və ya 6 simvoldan qısadır). Dəyişib yenidən Deploy edin (Управление развертываниями → Новая версия).");
     return cpost(url, { a: "check", p: pass }, 30000).then(function (c) {
       if (!c.ok) return fail(c.err === "auth" ? "Parol skriptdəki ilə uyğun gəlmir." : cerrText(c));
-      csetCfg({ url: url, pass: pass, rev: null, dirty: 0 }); CL.pulled = true; CL.st = "sync"; CL.msg = "";
+      csetCfg({ url: url, pass: pass, rev: null, dirty: 0 }); CL.pulled = true; CL.st = "sync"; CL.msg = ""; PB.v = null; PB.err = "";
       if (!W.settings) W.settings = {}; W.settings.cloud = url; wPersist();
       paintCloud(); toast("Qoşuldu");
       cloudPull(true, function () { pSettings(); });
-      pSettings();
+      pSettings(); pubPing(true);
     });
   });
 };
@@ -2630,7 +2899,7 @@ PA.cpull = function () {
 };
 PA.cdis = function () {
   ask("Bu cihazda bulud ayrılsın?", "Bu cihaz buluda yazmayacaq və oxumayacaq. Buluddakı məlumat silinmir. İstədiyiniz vaxt yenidən qoşa bilərsiniz.", "Ayır", function () {
-    lsSet("tarix_cloud_v1", {}); CL.st = "off"; CL.pulled = false; clearTimeout(CL.t); clearTimeout(CL.rt); paintCloud(); toast("Ayrıldı"); pSettings();
+    lsSet("tarix_cloud_v1", {}); CL.st = "off"; CL.pulled = false; PB.v = null; PB.err = ""; clearTimeout(CL.t); clearTimeout(CL.rt); paintCloud(); setPstat(); toast("Ayrıldı"); pSettings();
   }, true);
 };
 
@@ -2677,6 +2946,89 @@ function resAll() {
 }
 PA.rrefresh = function () { cloudFetchResults(true); pResults(); };
 
+/* ----- «Yayımla»: bank skriptə göndərilir, şagirdlər oradan oxuyur (GitHub-a data.js yükləmək lazım olmur) ----- */
+var PB = { busy: false, v: null, ping: false, err: "" };   // v: skriptin versiyası (null — hələ bilinmir, 0 — yoxlana bilmədi)
+function pubLive() { var c = ccfg(); return !!c.url && pubUrl() === c.url; }   // şagird saytı məhz bu skripti oxuyur?
+function pubMode() { return !cloudOn() ? "off" : PB.v === 1 ? "old" : "ready"; }
+function pubBtn(cls, label, icon) {
+  if (PB.busy) return '<button class="' + cls + '" disabled>Yayımlanır…</button>';
+  if (pubMode() === "ready") return '<button class="' + cls + '" data-p="pub">' + (icon || "") + label + "</button>";
+  return '<a class="' + cls + '" href="#/panel/settings">' + (icon || "") + label + "</a>";
+}
+function pubPing(force) {
+  if (!cloudOn() || PB.ping || (PB.v != null && !force)) return;
+  var c = ccfg(); PB.ping = true;
+  cpost(c.url, { a: "ping" }, 30000).then(function (p) {
+    PB.ping = false; PB.v = p.ok ? (+p.v || 1) : 0;
+    setPstat(); pubBoxPaint();
+  });
+}
+function pubBoxPaint() {
+  var el = $("pubbox");
+  if (el && /^#\/panel\/settings/.test(location.hash)) {
+    var op = [].map.call(el.querySelectorAll("details"), function (d) { return d.open; });   // açıq qalmış «Əl ilə yayım» və s. bağlanmasın
+    el.outerHTML = pubCard();
+    [].forEach.call(($("pubbox") || document.createElement("div")).querySelectorAll("details"), function (d, i) { if (op[i]) d.open = true; });
+  }
+  if (/^#\/panel\/?$/.test(location.hash) && $("pmain") && $("pmain").querySelector(".qa")) pHome();
+}
+PA.pubping = function () { PB.v = null; PB.err = ""; pubBoxPaint(); pubPing(true); };
+PA.pub = function () {
+  if (PB.busy) return;
+  if (!cloudOn()) { location.hash = "#/panel/settings"; return; }
+  if (PB.v === 1) { toast("Skript köhnədir: əvvəlcə yeni skripti yapışdırın"); location.hash = "#/panel/settings"; return; }
+  if (ED && ED.dirty && !ED.done) return toast("Əvvəlcə sualı saxlayın, sonra yayımlayın");
+  if (CL.st === "conflict") return toast("Əvvəlcə bulud fərqini həll edin (yuxarıda «Bulud: seçim lazımdır»)");
+  var c = ccfg(), rev0 = W.rev, T = Date.now(), b = clone(W);
+  delete b.note; b.v = 2; b.stamp = T; b.pubRev = rev0; if (!b.settings) b.settings = {}; b.settings.cloud = c.url;
+  PB.busy = true; PB.err = ""; setPstat(); pubBoxPaint();
+  cpost(c.url, { a: "publish", p: c.pass, bank: b }, 180000).then(function (r) {
+    PB.busy = false;
+    if (r.ok) {
+      b.stamp = +r.stamp || T;
+      W.stamp = b.stamp; W.pubRev = rev0; delete W.note; wPersist();   // yayım zamanı yeni dəyişiklik edilibsə, W.rev fərqli qalır → «yayımlanmamış» göstərilir
+      pubSave(c.url, b.stamp, b);                                        // bu cihazda şagird görünüşü də dərhal yeni olsun
+      csetCfg({ pubAt: Date.now(), pubQ: r.q, pubT: r.t });
+      PB.v = 2; cloudChanged();
+      toast("Yayımlandı. Şagirdlər bir neçə saniyədən sonra görəcək");
+    } else {
+      if (r.err === "bad") { PB.v = 1; r.err = "old"; }
+      PB.err = cerrText(r) + (r.err === "auth" ? ". Skriptdəki PAROL dəyişib? «Daha çox» → «Bu cihazda ayır», sonra yenidən qoşun." : "");
+      toast("Yayımlanmadı: " + cerrText(r));
+    }
+    setPstat(); pubBoxPaint();
+  });
+};
+function pubCard() {
+  var dirty = wDirty(), mode = pubMode(), c = ccfg(), size = new Blob([dataJS()]).size;
+  var info = W.qs.filter(function (q) { return !q.arch; }).length + " aktiv sual · " + W.tests.length + " test · ölçü " + kb(size) + (size > 5242880 ? " (böyükdür, şəkilləri kiçik saxlayın)" : "");
+  var h = '<div class="pcard pub ' + (dirty ? "dirty" : "clean") + '" id="pubbox"><h3>' + ico(dirty ? "warn" : "check", 22) + (dirty ? "Yayımlanmamış dəyişikliklər var" : "Dəyişiklik yoxdur") + "</h3>";
+  var manual = '<button class="pbtn' + (mode === "off" ? " primary big" : "") + '" data-p="pubdl">' + ico("download", 18) + "data.js faylını yüklə</button>";
+  var guide = '<ol><li>GitHub-da saytınızın repozitoriyasını açın (içində <code>index.html</code> olan yer).</li><li><b>Add file → Upload files</b> düyməsini basın.</li><li>Yüklədiyiniz <code>data.js</code> faylını pəncərəyə atın. Əvvəlki <code>data.js</code> varsa, üzərinə yazılacaq.</li><li><b>Commit changes</b> düyməsini basın. 1–5 dəqiqə sonra şagirdlər yeni suallar və testləri görəcək.</li></ol><p class="meta">İlk dəfə yerləşdirirsinizsə, <code>index.html</code> faylını da eyni yerə yükləyin.</p>';
+  if (mode === "ready") {
+    h += "<p>" + (dirty ? "«Yayımla» düyməsini basın: şagirdlər bir neçə saniyədən sonra yeni sualları və testləri görəcək. GitHub-a heç nə yükləmək lazım deyil." : "Şagirdlər sizin son yayımladığınız versiyanı görür. Yeni dəyişiklik etsəniz, yenidən «Yayımla» basın.") + "</p>" +
+      (PB.busy ? '<button class="pbtn primary big" disabled>Yayımlanır…</button>' : '<button class="pbtn' + (dirty ? " primary" : "") + ' big" data-p="pub">' + ico("upload", 18) + (dirty ? "Yayımla" : "Yenidən yayımla") + "</button>") +
+      (PB.err ? '<p class="perr" style="margin:12px 0 0">' + ico("warn", 20) + "<span>" + esc(PB.err) + "</span></p>" : "") +
+      '<p class="meta" style="margin:10px 0 0">' + info + (c.pubAt ? " · son yayım: " + fdate(c.pubAt, true) : "") + "</p>";
+    if (!pubLive()) h += '<div class="pinfo" style="margin:14px 0 0">' + ico("info", 20) + "<div><b>Bir dəfəlik addım:</b> şagird saytı bu skriptin ünvanını hələ bilmir. <b>data.js</b> faylını yükləyib GitHub-a yerləşdirin (əvvəlkinin üzərinə). Bundan sonra yalnız «Yayımla» düyməsi kifayətdir.<div style=\"margin-top:10px\">" + manual + "</div></div></div>";
+    h += '<details class="pub-more"><summary>Əl ilə yayım (data.js ilə)</summary>' + (pubLive() ? "<div class=\"qa2\">" + manual + "</div>" : "") + guide + "</details>";
+  } else if (mode === "old") {
+    h += '<p class="perr" style="margin:0 0 12px">' + ico("warn", 20) + "<span><b>Skriptiniz köhnə versiyadadır.</b> Birbaşa «Yayımla» üçün skripti yeniləmək lazımdır (bir dəfəlik, 2 dəqiqə).</span></p>" +
+      '<ol class="steps2"><li><button class="pbtn sm" data-p="cgs">' + ico("copy", 16) + "Skripti kopyala</button></li>" +
+      "<li>Cədvəldə <b>Расширения → Apps Script</b>. Köhnə kodu silib yenisini yapışdırın.</li>" +
+      "<li><code>PAROL</code> sətrində əvvəlki parolunuzu yenidən yazın. <b>Ctrl+S</b>.</li>" +
+      "<li><b>Развернуть → Управление развертываниями → ✎ (karandaş) → Версия: Новая версия → Развернуть</b>. Ünvan dəyişmir.</li>" +
+      '<li><button class="pbtn sm primary" data-p="pubping">' + ico("refresh", 16) + "Yenidən yoxla</button></li></ol>" +
+      '<details class="pub-more"><summary>Əl ilə yayım (data.js ilə)</summary><div class="qa2">' + manual + "</div>" + guide + "</details>";
+  } else {
+    h += (dirty ? "<p>Panelə etdiyiniz dəyişikliklər <b>yalnız bu brauzerdə</b> saxlanılır. Şagirdlərin görməsi üçün <b>data.js</b> faylını yükləyib saytın qovluğuna yerləşdirmək lazımdır.</p>" : "<p>Şagirdlər son yerləşdirdiyiniz <b>data.js</b> faylındakı versiyanı görür.</p>") +
+      manual + '<p class="meta" style="margin:10px 0 0">' + info + "</p>" +
+      '<div class="pinfo" style="margin:14px 0 0">' + ico("cloud", 20) + "<div><b>Daha rahat yol:</b> Google buludunu qoşsanız, yalnız «Yayımla» düyməsini basmaq kifayət edir, GitHub-a heç nə yükləmək lazım olmur. Aşağıdakı «Bulud» kartına baxın.</div></div>" +
+      '<details class="pub-more" open><summary>GitHub-a necə yükləmək olar</summary>' + guide + "</details>";
+  }
+  return h + "</div>";
+}
+
 /* ===== 8. YÖNLƏNDİRMƏ və BAŞLATMA ===== */
 var inPanel = false;
 function go() {
@@ -2685,14 +3037,15 @@ function go() {
     if (!confirm("Dəyişikliklər saxlanılmayıb. Çıxmaq istəyirsiniz?")) { ED.stay = 1; location.hash = ED.hash; return; }
   }
   if (ED && location.hash !== ED.hash) ED = null;
-  clearTimer(); S = null; G = null; root = app;
+  clearTimer(); S = null; G = null; root = app; kset(null);
   if ($("modal") && !$("modal").hidden) { $("modal").hidden = true; $("modal").innerHTML = ""; }
   var p = location.hash.replace(/^#\/?/, "").split("/"), a = p[0] || "", b = p[1] || "";
   if (a === "panel") { inPanel = true; return goPanel(p.slice(1)); }
   if (inPanel) { inPanel = false; if (W && W.stamp > (BASE.stamp || 0)) { location.reload(); return; } }
-  BK = BASE; reindex();
+  pubApply(); BK = BASE; reindex();
   document.body.className = "m-student"; $("student").hidden = false; $("panel").hidden = true;
   document.title = "Tarix — Azərbaycan və dünya tarixi";
+  if (pubWaiting(a, b)) return;
   if (a === "s" && CI[b] && !CI[b].parent) { setNav("home"); return viewSection(b); }
   if (a === "test" && CI[b]) { setNav("home"); return startTopic(b); }
   if (a === "tests") { setNav("tests"); return viewTests(); }
@@ -2759,8 +3112,11 @@ document.addEventListener("keydown", function (e) {
 });
 bindPanel();
 window.addEventListener("hashchange", go);
+pubStart();
 go();
-window.addEventListener("online", function () { if (cloudUrl()) flushOutbox(); });
+window.addEventListener("online", function () { if (cloudUrl()) flushOutbox(); if (PUB.st === "fail") pubFetch(); });
+/* səhifə uzun müddət açıq qalıbsa, geri qayıdanda yenilik yoxlanılır */
+document.addEventListener("visibilitychange", function () { if (!document.hidden && PUB.st !== "load" && Date.now() - PUB.at > 300000) pubFetch(); });
 setTimeout(function () { if (cloudUrl()) flushOutbox(); }, 1500);
 
   }
