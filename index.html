@@ -737,6 +737,215 @@ a.kpi:nth-child(4){border-top-color:#2a9d5c}a.kpi:nth-child(4) b{color:#146035}
 #sitehint .pwarn,#tlink .pwarn{margin-top:10px;margin-bottom:6px}
 #sitewarn .pbtn{margin-top:8px}
 
+/* ===== NƏTİCƏLƏR (Testportal quruluşunda): sol menyu + 6 səhifə ===== */
+.pmain.wide{max-width:1340px}
+.rctx{display:flex;gap:22px;align-items:flex-start}
+.rsub{flex:none;width:240px;position:sticky;top:76px;display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 10px;box-shadow:0 1px 2px rgba(18,41,74,.04)}
+.rsub-top{padding:2px 6px 10px}
+.rst{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:800;letter-spacing:.07em;border-radius:999px;padding:3px 10px;background:#e3f4eb;color:#146035}
+.rst.off{background:#eef2f9;color:var(--muted)}
+.rsl{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:9px;color:#3b4a66;font-weight:600;font-size:14.5px;text-decoration:none}
+.rsl span{flex:1}
+.rsl .ic{color:#8aa0c4}
+.rsl:hover{background:#f1f5fc}
+.rsl.on{background:linear-gradient(90deg,#eaf0fc,#f6f9ff);color:var(--blue);box-shadow:inset 3px 0 0 var(--blue)}
+.rsl.on .ic{color:var(--blue)}
+.rsl.dis{opacity:.5}
+.rsl em{font-style:normal;font-size:12px;background:#eef2f9;color:var(--muted);border-radius:999px;padding:1px 8px;font-weight:700}
+.rsg{margin:14px 8px 4px;font-size:11.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#7a88a3}
+.rsend{margin-top:16px;background:var(--navy);border-color:var(--navy);color:#fff}
+.rsend:hover{background:#0f2240;border-color:#0f2240}
+.rmain{flex:1;min-width:0}
+.rsubt{display:block;font-size:14px;font-weight:600;color:var(--muted);margin-top:2px;letter-spacing:0}
+.rtoolb{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+.rtoolb .pin.sm{width:auto;min-width:0}
+.rasof{white-space:nowrap}
+
+/* testlər siyahısı */
+.rtl{display:flex;flex-direction:column;gap:10px}
+.rtest{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 16px;color:var(--ink);text-decoration:none;box-shadow:0 1px 2px rgba(18,41,74,.04)}
+.rtest:hover{border-color:#b9c9e8;background:#fbfcff}
+.rtest.rnone{opacity:.72}
+.rti{width:42px;height:42px;border-radius:11px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;flex:none}
+.rtb{flex:1;min-width:0;display:flex;flex-direction:column}
+.rtb b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rtn{display:flex;flex-direction:column;align-items:center;min-width:62px;line-height:1.2}
+.rtn b{font-size:19px;color:var(--navy)}
+.rtn small{color:var(--muted);font-size:12px}
+.rtest>.ic:last-child{color:#9aa9c5}
+
+/* kartlar, şəbəkə */
+.rgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0 0 16px}
+.rgrid>.pcard{margin:0}
+.rgrid.rg3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rwide{grid-column:1/-1}
+.rst-in{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.rst-in .ring{margin:0}
+.rkv{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;flex:1;min-width:150px}
+.rkv li{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:5px;font-size:14.5px}
+.rkv li span{color:var(--muted)}
+.rkv li b{text-align:right}
+.rkv2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 28px;margin:0 0 14px}
+.rbig{font-size:48px;font-weight:800;color:var(--navy);line-height:1.1}
+.rtot{font-size:30px;font-weight:800;margin:0 0 8px;color:var(--navy)}
+.rtot small{font-size:15px;color:var(--muted);font-weight:600}
+.rprog{height:8px;background:#e1e8f3;border-radius:999px;overflow:hidden;margin:0 0 12px}
+.rprog i{display:block;height:100%;background:#0e8a94;border-radius:999px}
+.rct{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.rct h3{margin:0;flex:1}
+.rct h3 em,.pcard h3 em{font-style:normal;color:var(--muted);font-weight:600;font-size:15px}
+.rcta{display:flex;gap:8px;flex-wrap:wrap}
+.atag.runt{background:#e1ecff;color:var(--blue)}
+
+/* cədvəl */
+.rfil{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.rfil .pin{flex:1 1 220px;max-width:340px}
+.rtbl2 th,.rtbl2 td{padding:10px 12px}
+.rck{width:40px}
+.rsort{background:none;border:0;font:inherit;font-weight:700;color:inherit;cursor:pointer;padding:0;white-space:nowrap}
+.rsort:hover,.rsort.on{color:var(--blue)}
+.rclick{cursor:pointer}
+.rclick:hover td{background:#f8faff}
+.rpill{display:inline-block;padding:2px 11px;border-radius:999px;font-weight:700;font-size:13px;background:#eef2f9;color:#3b4a66;white-space:nowrap}
+.rpill.ok{background:var(--ok-bg);color:var(--ok)}
+.rpill.bad{background:var(--bad-bg);color:var(--bad)}
+.rfoot{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}
+.rpgs{display:flex;gap:4px}
+.rpg{min-width:34px;height:34px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;font-weight:700;padding:0 6px}
+.rpg:hover{background:#f1f5fc}
+.rpg.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.rpg:disabled{opacity:.35;cursor:default}
+.psel.sm{min-height:34px;padding:4px 8px}
+.rcl{display:flex;flex-direction:column;gap:4px;margin:10px 0 14px}
+
+/* test vərəqi və cavablar */
+.rpick{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.rpick .psel{min-width:240px;max-width:100%}
+.rpick .rqsel{min-width:min(420px,100%)}
+.rpick .inl{min-width:0;max-width:100%}
+.ibtn.dis{opacity:.3;pointer-events:none}
+.rtog{margin-left:auto}
+.rcb{display:flex;flex-direction:column;gap:10px}
+.rcr{display:grid;grid-template-columns:minmax(120px,220px) 1fr 52px 84px;gap:12px;align-items:center;font-size:14.5px}
+.rcbar{height:10px;background:#eef2f9;border-radius:999px;overflow:hidden}
+.rcbar i{display:block;height:100%;border-radius:999px}
+.rql{display:flex;flex-direction:column;gap:8px}
+.rq{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.rq.open{border-color:#b9c9e8}
+.rqh{display:flex;align-items:center;gap:12px;width:100%;padding:11px 14px;border:0;background:transparent;text-align:left;cursor:pointer}
+.rqh:hover{background:#f8faff}
+.rqn{flex:none;font-weight:800;color:var(--navy);min-width:34px}
+.rqt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rqm{display:flex;align-items:center;gap:4px;color:var(--muted);font-size:13px;flex:none}
+.rqs{flex:none;font-weight:800;font-size:13px;padding:2px 10px;border-radius:999px;white-space:nowrap}
+.rqs.ok{background:var(--ok-bg);color:var(--ok)}
+.rqs.mid{background:var(--gold-soft);color:#7a4b00}
+.rqs.bad{background:var(--bad-bg);color:var(--bad)}
+.rcat{flex:none;font-size:12px;font-weight:700;color:#fff;background:var(--c,#2f6bdc);border-radius:999px;padding:2px 10px;max-width:170px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rqv{flex:none;color:var(--muted);transition:transform .15s;display:grid}
+.rq.open .rqv{transform:rotate(90deg)}
+.rqb{padding:6px 16px 16px;border-top:1px solid var(--line)}
+.rqa{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.rqa .opt,.rqa .ord,.rqa .mrow{cursor:default}
+.rqna{margin:10px 0 0}
+.rsa{display:flex;flex-direction:column;gap:3px;margin-top:12px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fff}
+.rsa.ok{border-color:#bfe3cf;background:var(--ok-bg)}
+.rsa.bad{border-color:#f3c3bd;background:var(--bad-bg)}
+.rsa b{font-weight:700;color:var(--ink);font-size:16px;white-space:pre-wrap;overflow-wrap:anywhere}
+.rsl2{font-size:11.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pwarn.rqw{margin:10px 0 0}
+.rchips{display:flex;flex-wrap:wrap;gap:8px}
+.rchip{display:inline-flex;gap:8px;align-items:center;background:var(--ok-bg);color:var(--ok);border:1px solid #bfe3cf;border-radius:999px;padding:4px 13px;font-weight:700}
+.rchip small{color:var(--muted);font-weight:600}
+
+/* statistika */
+.rbars{display:flex;align-items:stretch;gap:8px;height:230px;overflow-x:auto;padding-bottom:2px}
+.rbar{flex:1 0 26px;min-width:26px;display:flex;flex-direction:column;align-items:center}
+.rbars.fit{gap:4px;overflow:visible}
+.rbars.fit .rbar{flex:1 1 0;min-width:0}
+.rbv{height:18px;font-size:11.5px;color:var(--muted);font-weight:700;white-space:nowrap}
+.rba{flex:1;width:100%;display:flex;align-items:flex-end;justify-content:center;border-bottom:1.5px solid #cfd9ea}
+.rba i{display:block;width:100%;max-width:36px;background:var(--blue);border-radius:5px 5px 0 0}
+.rba i.tm{background:#0e8a94}
+.rba i.easy{background:var(--ok)}
+.rba i.mid{background:#c98a1b}
+.rba i.hard{background:var(--bad)}
+.rbs{display:none}
+.rbf,.rbs{font-weight:inherit}
+.rbl{height:20px;font-size:12px;color:var(--muted);margin-top:5px}
+.rax{margin:8px 0 0;text-align:center}
+.rleg{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:14px}
+.rleg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px;background:var(--blue)}
+.rleg i.easy{background:var(--ok)}
+.rleg i.mid{background:#c98a1b}
+.rleg i.hard{background:var(--bad)}
+.rdq{margin:4px 0 10px}
+.rdr{display:grid;grid-template-columns:minmax(0,1fr) 46px minmax(90px,38%) 34px;gap:10px;align-items:center;padding:7px 10px;border-radius:9px}
+.rdr .rdb{order:3}
+.rdr .rdp{order:2;text-align:right}
+.rdr .rdt{order:1}
+.rdr .rdc{order:4;text-align:right}
+.rdr.ok{background:#e9f7ef}
+.rdb{height:12px;background:#eef2f9;border-radius:999px;overflow:hidden;display:block}
+.rdb i{display:block;height:100%;background:var(--blue);border-radius:999px}
+.rdr.ok .rdb i{background:var(--ok)}
+.rdt .lt{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;background:#eef2f9;font-weight:800;font-size:12px;margin-right:6px}
+
+/* giriş kodları */
+.cgen{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.rcodes{display:flex;flex-wrap:wrap;gap:8px}
+.rcodes code,.rtbl code{font:700 14.5px ui-monospace,Consolas,monospace;letter-spacing:.06em;background:#f1f5fc;border:1px solid var(--line);border-radius:8px;padding:5px 10px}
+.kdin{text-transform:uppercase;letter-spacing:.1em;font-weight:700}
+
+/* mobil: sol menyu üfüqi sürüşdürülən sətirə çevrilir */
+@media (max-width:980px){
+  .rgrid.rg3{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:860px){
+  .rctx{flex-direction:column;gap:12px;align-items:stretch}
+  .rsub{position:static;width:auto;flex-direction:row;align-items:center;overflow-x:auto;gap:6px;padding:8px;-webkit-overflow-scrolling:touch}
+  .rsub-top{padding:0 4px;flex:none}
+  .rsg{display:none}
+  .rsl{flex:none;white-space:nowrap;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:#fff}
+  .rsl.on{box-shadow:none;border-color:#b9c9e8}
+  .rsl span{flex:none}
+  .rsl>.ic:last-child:not(:first-child){display:none}
+  .rsend{margin:0;flex:none;white-space:nowrap}
+}
+@media (max-width:640px){
+  .rgrid,.rgrid.rg3{grid-template-columns:minmax(0,1fr)}
+  .rkv2{grid-template-columns:minmax(0,1fr)}
+  .rtest{flex-wrap:wrap;gap:10px}
+  .rtb{flex-basis:calc(100% - 60px)}
+  .rtn{min-width:56px}
+  .rtest>.rst{margin-left:auto}
+  .rtest>.ic:last-child{display:none}
+  .rcr{grid-template-columns:1fr auto auto;gap:6px 10px}
+  .rcr .rcbar{grid-column:1/-1;order:3}
+  .rqh{gap:8px;padding:10px}
+  .rqh .rcat{display:none}
+  .rqn{min-width:28px}
+  .rpick .inl{flex:1 1 100%}
+  .rpick .psel,.rpick .rqsel{min-width:0;width:100%;flex:1 1 0}
+  .rdr{grid-template-columns:minmax(0,1fr) 40px minmax(60px,30%) 24px;gap:6px;padding:7px 4px}
+  .rbig{font-size:40px}
+  .rbf{display:none}
+  .rbs{display:inline}
+  .rfoot .pspace{display:none}
+}
+
+/* çap */
+@media print{
+  .ptop,.pside,.rsub,.pha,.rpick,.rtoolb,.rcta,.rfoot,.pback,.pshade,.toast,.pmenu{display:none!important}
+  body.m-panel{background:#fff}
+  .pbody{display:block}
+  .pmain,.pmain.wide{max-width:none!important;padding:0!important;margin:0!important}
+  .rctx{display:block}
+  .pcard,.rq{break-inside:avoid;box-shadow:none}
+  .rgrid{display:block}
+  .rgrid>.pcard{margin:0 0 12px}
+}
+
 </style>
 </head>
 <body class="m-student">
@@ -836,6 +1045,11 @@ var IC = {
   outdent: '<path d="M4 6h16M11 12h9M11 18h9"/><path d="M7 9l-3 3 3 3"/>',
   align: '<path d="M4 6h16M4 10h10M4 14h16M4 18h10"/>',
   list: '<path d="M4 6h16M4 12h16M4 18h16"/>',
+  pulse: '<path d="M3 12h4l3-8 4 16 3-8h4"/>',
+  key: '<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9"/><path d="M16 7l3 3"/>',
+  users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14.5a5 5 0 0 1 4.5 5"/>',
+  print: '<path d="M7 9V3h10v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 14h10v7H7z"/>',
+  stats: '<path d="M5 20V10"/><path d="M12 20V4"/><path d="M19 20v-7"/>',
   out: '<path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5H5V6h5"/>'
 };
 function ico(n, s) {
@@ -883,7 +1097,11 @@ function load() {
 function save() { lsSet("tarix_v1", mem); }
 function mistakes() { return load().mistakes.filter(function (id) { return QI[id] && !QI[id].arch; }); }
 function getRes() { return lsGet("tarix_res_v1", []); }
-function addRes(r) { var a = getRes(); a.push(r); if (a.length > 300) a = a.slice(-300); lsSet("tarix_res_v1", a); queueResult(r); }
+function addRes(r) {
+  var a = getRes(); a.push(r); if (a.length > 300) a = a.slice(-300);
+  for (var i = 0; i < a.length - 60; i++) if (a[i].det) delete a[i].det;   // yer qənaəti: sual-sual təfərrüat yalnız son 60 nəticədə
+  lsSet("tarix_res_v1", a); queueResult(r);
+}
 function getUser() { return lsGet("tarix_user_v1", {}); }
 
 /* bank köməkçiləri: həm şagird (BK), həm panel (W) üçün */
@@ -1448,7 +1666,8 @@ function startSession(o) {
   clearTimer();
   if (o.host) root = o.host;
   S = { kind: o.kind, title: o.title, back: o.back || "#/", cat: o.cat || null, test: o.test || null, nm: o.name || "", show: o.show || "each", limit: (o.time || 0) * 60, redo: o.redo || null,
-    items: o.qs.map(mkInst), i: 0, ans: [], chk: [], fr: [], noted: [], t0: Date.now(), done: false, sum: null };
+    items: o.qs.map(mkInst), i: 0, ans: [], chk: [], fr: [], noted: [], t0: Date.now(), done: false, sum: null,
+    rid: o.kind === "test" ? (o.rid || uid("r")) : "", code: o.code || "", qt: [], qa: null, qat: 0, lp: 0, away: false };
   S.items.forEach(function (it, i) { S.ans[i] = emptyAns(it); });
   if (S.limit) timer = setInterval(tick, 1000);
   if (root === app) kset(S.kind === "topic" ? kOf(S.cat) : S.kind === "test" ? 4 : S.kind === "mist" ? 3 : null);
@@ -1466,7 +1685,25 @@ function tick() {
   tickUI();
 }
 var HINT = { short: "Cavabı yazın", order: "Düymələrlə elementləri düzgün ardıcıllıqla düzün", match: "Hər sətir üçün uyğun cavabı seçin" };
+/* hər sualın üzərində keçirilən vaxt (ms) və test zamanı səhifədən çıxma sayı — müəllim panelində «Test vərəqi» və statistika üçün */
+function tqFlush() { if (S && S.qt && S.qa != null) S.qt[S.qa] = (S.qt[S.qa] || 0) + Math.max(0, Date.now() - S.qat); if (S) S.qa = null; }
+function tqStart() { if (S && S.qt) { S.qa = S.i; S.qat = Date.now(); } }
+function leaveNote(away) {
+  if (!S || S.kind !== "test" || S.done) return;
+  if (away) { if (!S.away) { S.away = true; S.lp++; } } else S.away = false;
+}
+document.addEventListener("visibilitychange", function () { leaveNote(document.hidden); });
+window.addEventListener("blur", function () { leaveNote(true); });
+window.addEventListener("focus", function () { leaveNote(false); });
+function ansPack(it, a) {
+  var t = it.q.type;
+  if (t === "mc") return a.slice().sort(function (x, y) { return x - y; });
+  if (t === "tf") return a === null ? null : a ? 1 : 0;
+  if (t === "short") return String(a).slice(0, 200);
+  return a.slice();
+}
 function qscreen() {
+  tqFlush(); tqStart();
   var n = S.items.length, it = S.items[S.i], q = it.q;
   var hint = q.type === "mc" && q.multi ? "Bir neçə düzgün cavabı seçin" : HINT[q.type] || "";
   var back = S.kind === "prev" ? "" : S.kind === "test" || S.kind === "tprev" ? '<button class="back" data-act="quit">' + ico("back", 18) + "Çıxış</button>" : '<a class="back" href="' + S.back + '">' + ico("back", 18) + "Çıxış</a>";
@@ -1532,12 +1769,14 @@ function nextQ() {
 }
 function finishAsk() {
   var un = S.items.filter(function (it, i) { return !hasAns(it, S.ans[i]); }).length;
-  if (un && !confirm(un + " sual cavabsız qalıb. Testi bitirmək istəyirsiniz?")) return;
+  var lp0 = S.lp;
+  if (un && !confirm(un + " sual cavabsız qalıb. Testi bitirmək istəyirsiniz?")) { S.lp = lp0; S.away = false; return; }
+  S.lp = lp0; S.away = false;
   finish();
 }
 function finish() {
   if (!S || S.done) return;
-  clearTimer();
+  clearTimer(); tqFlush();
   var sc = 0, mx = 0, full = 0, bad = 0, blank = 0;
   S.items.forEach(function (it, i) {
     if (!S.chk[i]) S.fr[i] = hasAns(it, S.ans[i]) ? gradeQ(it, S.ans[i]) : 0;
@@ -1550,7 +1789,10 @@ function finish() {
   S.done = true;
   S.sum = { sc: sc, mx: mx, pc: pc, full: full, bad: bad, blank: blank, dur: dur, pass: S.test ? pc >= (S.test.pass || 0) : null };
   if (S.kind === "topic") { var m = load(), p = m.progress[S.cat] || {}; p.last = full; p.total = n; p.best = Math.max(p.best || 0, full); m.progress[S.cat] = p; save(); }
-  if (S.kind === "test") addRes({ id: uid("r"), tid: S.test.id, tn: S.test.name, nm: S.nm, t: Date.now(), sc: sc, mx: mx, pc: pc, ok: S.sum.pass ? 1 : 0, d: dur, n: n });
+  if (S.kind === "test") {
+    var det = S.items.map(function (it, i) { return [it.q.id, Math.round(S.fr[i] * 1000) / 1000, ansPack(it, S.ans[i]), Math.round((S.qt[i] || 0) / 1000), ptsOf(it.q)]; });
+    addRes({ id: S.rid, tid: S.test.id, tn: S.test.name, nm: S.nm, t: Date.now(), sc: sc, mx: mx, pc: pc, ok: S.sum.pass ? 1 : 0, d: dur, n: n, det: det, lp: S.lp, code: S.code });
+  }
   result(); setNav();
 }
 function result() {
@@ -1696,14 +1938,37 @@ function viewTestIntro(id) {
   var n = testSize(t, BK), u = getUser(), last = getRes().filter(function (r) { return r.tid === t.id; }).slice(-1)[0];
   render('<a class="back" href="#/tests">' + ico("back", 18) + "Testlər</a><h1>" + esc(t.name) + "</h1>" + (t.desc ? '<p class="muted">' + esc(t.desc) + "</p>" : "") +
     '<div class="chips"><span class="chip">' + n + " sual</span><span class=\"chip\">" + (t.time ? t.time + " dəqiqə" : "Vaxt məhdudiyyəti yoxdur") + '</span><span class="chip">Keçid balı ' + (t.pass || 0) + "%</span></div>" +
-    '<div class="card"><label class="lbl" for="nm">Ad və soyadınız</label><input class="inp" id="nm" type="text" value="' + esc(u.name || "") + '" placeholder="Məs: Əli Əliyev" autocomplete="name"></div>' +
+    '<div class="card"><label class="lbl" for="nm">Ad və soyadınız</label><input class="inp" id="nm" type="text" value="' + esc(u.name || "") + '" placeholder="Məs: Əli Əliyev" autocomplete="name">' +
+    (codeMode(t) ? '<label class="lbl" for="kd" style="margin-top:14px">Giriş kodu</label><input class="inp kdin" id="kd" type="text" placeholder="Müəllimin verdiyi kod" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="14">' : "") + '</div>' +
     (last ? '<p class="meta">Son nəticəniz: <b>' + last.pc + "%</b> (" + fdate(last.t, true) + ")</p>" : "") +
     '<button class="btn primary" data-act="tstart" data-id="' + esc(t.id) + '">Testə başla</button>');
 }
-function startTestRun(t, nm) {
+/* test kodla açılır (müəllim «Kodla giriş» seçibsə və skript bağlıdırsa) */
+function codeMode(t) { return !!(t && t.access === "code" && cloudUrl()); }
+function startMsg(r) { return { a: "start", r: r }; }
+function startTestRun(t, nm, code, btn) {
   var qs = resolveTest(t, BK);
   if (!qs.length) return toast("Bu testdə sual yoxdur");
-  startSession({ kind: "test", title: t.name, back: "#/tests", test: t, name: nm, qs: qs, show: t.show || "end", time: t.time || 0, redo: function () { startTestRun(t, nm); } });
+  code = String(code || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+  var url = cloudUrl();
+  function begin(rid) {
+    startSession({ kind: "test", title: t.name, back: "#/tests", test: t, name: nm, qs: qs, show: t.show || "end", time: t.time || 0, code: code, rid: rid,
+      redo: function () { if (codeMode(t)) viewTestIntro(t.id); else startTestRun(t, nm, ""); } });
+    // müəllimin «Respondent monitorinqi» səhifəsi üçün: test başladı (cavab gözlənilmir, alınmasa test yenə işləyir)
+    if (url && S && S.rid && !rid) {
+      var m = startMsg({ id: S.rid, tid: t.id, tn: t.name, nm: nm, t: S.t0, n: S.items.length, lim: t.time || 0, code: code });
+      cpost(url, m, 15000).then(function (x) { if (x && x.err === "net") cblind(url, m); });
+    }
+  }
+  if (!codeMode(t)) return begin();
+  if (!code) return toast("Giriş kodunu yazın");
+  var rid = uid("r"), old = btn ? btn.textContent : "";
+  if (btn) { btn.disabled = true; btn.textContent = "Kod yoxlanılır…"; }
+  cpost(url, startMsg({ id: rid, tid: t.id, tn: t.name, nm: nm, t: Date.now(), n: qs.length, lim: t.time || 0, code: code }), 15000).then(function (x) {
+    if (btn) { btn.disabled = false; btn.textContent = old; }
+    if (x && x.ok) return begin(rid);
+    toast(x && x.err === "code" ? "Kod yanlışdır" : x && x.err === "used" ? "Bu kod artıq istifadə olunub" : "Kodu yoxlamaq mümkün olmadı. İnterneti yoxlayıb yenidən cəhd edin");
+  });
 }
 
 function viewMistakes() {
@@ -1879,6 +2144,7 @@ function goPanel(parts) {
   var a = parts[0] || "", b = (parts[1] || "").split("?")[0], c = {};
   (location.hash.split("?")[1] || "").split("&").forEach(function (kv) { var p = kv.split("="); if (p[0]) c[p[0]] = decodeURIComponent(p[1] || ""); });
   var cur = a === "q" ? "bank" : a === "test" ? "tests" : a;
+  $("pmain").className = "pmain";
   paintSide(cur); setPstat(); paintCloud(); window.scrollTo(0, 0);
   if (cloudOn() && !CL.pulled) { CL.pulled = true; cloudPull(false); }
   pubPing();
@@ -1887,7 +2153,7 @@ function goPanel(parts) {
   else if (a === "tests") pTests();
   else if (a === "test") pTestEditor(b === "new" ? null : b);
   else if (a === "cats") pCats();
-  else if (a === "results") pResults();
+  else if (a === "results") pRes(b ? decodeURIComponent(b) : "", (parts[2] || "").split("?")[0]);
   else if (a === "settings") pSettings();
   else pHome();
 }
@@ -2349,7 +2615,7 @@ PA.tdel = function (t) {
 function pTestEditor(id) {
   var src = id ? testById(W, id) : null;
   if (id && !src) return pset(pHead("Test tapılmadı", "", ["#/panel/tests", "Testlər"]) + '<div class="pempty"><p>Bu test silinib və ya mövcud deyil.</p></div>');
-  var d = src ? clone(src) : { id: uid("t"), name: "", desc: "", items: [], time: 15, pass: 50, shuffleQ: true, show: "end", pub: true, added: Date.now(), mod: 0 };
+  var d = src ? clone(src) : { id: uid("t"), name: "", desc: "", items: [], time: 15, pass: 50, shuffleQ: true, show: "end", pub: true, access: "link", added: Date.now(), mod: 0 };
   if (!d.items) d.items = [];
   ED = { kind: "test", d: d, isNew: !src, dirty: false, done: false, hash: location.hash };
   pset(pHead(src ? "Testi redaktə et" : "Yeni test", "", ["#/panel/tests", "Testlər"]) + '<div id="eerr"></div><div class="ecard">' +
@@ -2360,6 +2626,7 @@ function pTestEditor(id) {
     '<section class="step"><h3><i class="sn">3</i>Parametrlər</h3><div class="f2"><div><label class="fl">Vaxt limiti (dəqiqə)</label><input class="pin sm" type="number" min="0" max="300" data-p="ttime" value="' + esc(d.time || 0) + '"><p class="hint">0 yazsanız, vaxt məhdudiyyəti olmur.</p></div>' +
     '<div><label class="fl">Keçid balı (%)</label><input class="pin sm" type="number" min="0" max="100" data-p="tpass" value="' + esc(d.pass == null ? 50 : d.pass) + '"></div></div>' +
     '<label class="fl">Cavabların göstərilməsi</label><select class="psel" data-p="tshow" style="max-width:360px"><option value="each"' + (d.show === "each" ? " selected" : "") + '>Hər sualdan sonra düzgün cavab göstərilsin</option><option value="end"' + (!d.show || d.show === "end" ? " selected" : "") + '>Test bitəndə baxış göstərilsin</option><option value="none"' + (d.show === "none" ? " selected" : "") + ">Düzgün cavablar göstərilməsin</option></select>" +
+    '<label class="fl">Giriş üsulu</label><select class="psel" data-p="tacc" style="max-width:360px"><option value="link"' + (d.access === "code" ? "" : " selected") + '>Link ilə (kodsuz)</option><option value="code"' + (d.access === "code" ? " selected" : "") + '>Kodla (hər şagirdə birdəfəlik kod)</option></select><p class="hint">Kodları «Nəticələr → İstifadə olunmamış kodlar» səhifəsində yaradırsınız (Google bulud lazımdır).</p>' +
     '<label class="ck" style="margin-top:14px"><input type="checkbox" data-p="tshuf"' + (d.shuffleQ ? " checked" : "") + "><span>Suallar qarışıq sırada verilsin</span></label>" +
     '<label class="ck"><input type="checkbox" data-p="tpub"' + (d.pub !== false ? " checked" : "") + "><span>Şagirdlərə açıq olsun (testlər siyahısında görünsün)</span></label></section>" +
     '<section class="step"><h3><i class="sn">4</i>Şagird linki</h3><div id="tlink"></div></section></div>' +
@@ -2394,6 +2661,7 @@ PI.tdesc = function (t) { ED.d.desc = t.value; };
 PI.ttime = function (t) { ED.d.time = t.value; };
 PI.tpass = function (t) { ED.d.pass = t.value; };
 PC.tshow = function (t) { ED.d.show = t.value; };
+PC.tacc = function (t) { ED.d.access = t.value === "code" ? "code" : "link"; };
 PC.tshuf = function (t) { ED.d.shuffleQ = t.checked; };
 PC.tpub = function (t) { ED.d.pub = t.checked; };
 PC.tcat = function (t) { ED.d.items[+t.getAttribute("data-i")].cat = t.value; paintItems(); };
@@ -2458,6 +2726,7 @@ PA.pkadd = function () {
 /* yadda saxla, önizləmə */
 function finalizeTest(d) {
   var err = [], t = { id: d.id, name: String(d.name || "").trim(), desc: String(d.desc || "").trim(), items: [], time: clampI(d.time, 0, 300, 0), pass: clampI(d.pass, 0, 100, 50), shuffleQ: !!d.shuffleQ, show: d.show === "each" || d.show === "none" ? d.show : "end", pub: d.pub !== false, added: d.added, mod: d.mod };
+  if (d.access === "code") t.access = "code";
   d.items.forEach(function (it) {
     if (it.q) { if (qById(it.q)) t.items.push({ q: it.q }); }
     else if (it.cat && catById(W, it.cat)) t.items.push({ cat: it.cat, n: clampI(it.n, 1, 200, 1) });
@@ -2587,43 +2856,9 @@ PA.cdelok = function (f) {
   wSave(); mclose(); toast("Kateqoriya silindi"); pCats(); paintSide("cats");
 };
 
-/* ----- nəticələr (bu cihazda) ----- */
-var RF = { t: "" };
-function resList() {
-  return resAll().filter(function (r) { return !RF.t || r.tid === RF.t; });
-}
-function resInfo() {
-  if (!cloudOn()) return '<div class="pinfo">' + ico("info", 20) + '<div>Burada yalnız <b>bu cihazda</b> (bu brauzerdə) verilmiş testlərin nəticələri görünür. Bütün şagirdlərin nəticələrini bir yerdə görmək üçün <a href="#/panel/settings">Google bulud saxlamanı qoşun</a>.</div></div>';
-  return '<div class="pinfo">' + ico("cloud", 20) + "<div>Bütün şagirdlərin nəticələri Google Cədvəldən yüklənir" + (CR.st === "load" ? " (yenilənir…)" : CR.st === "ok" ? " (son yeniləmə: " + fdate(CR.at, true) + ")" : "") + ". " + (CR.st === "err" ? '<b>Yüklənmədi: ' + esc(CR.msg) + ".</b> " : "") + "Şagirdlər nəticəni yalnız bulud ünvanı olan <b>data.js</b> yayımlandıqdan sonra göndərir.</div></div>";
-}
-function pResults() {
-  if (cloudOn()) cloudFetchResults(false);
-  var all = resAll(), tests = {};
-  all.forEach(function (r) { tests[r.tid] = r.tn; });
-  var res = resList(), avg = res.length ? Math.round(res.reduce(function (s, r) { return s + r.pc; }, 0) / res.length) : 0, ok = res.filter(function (r) { return r.ok; }).length;
-  var h = pHead("Nəticələr", (cloudOn() ? '<button class="pbtn" data-p="rrefresh">' + ico("refresh", 18) + "Yenilə</button>" : "") + (res.length ? '<button class="pbtn" data-p="rcsv">' + ico("download", 18) + 'CSV yüklə</button><button class="pbtn danger" data-p="rclear">Bu cihazdakıları təmizlə</button>' : "")) + resInfo();
-  if (!all.length) return pset(h + '<div class="pempty">' + ico("chart", 30) + "<p>" + (cloudOn() ? (CR.st === "load" ? "Nəticələr yüklənir…" : "Hələ test nəticəsi yoxdur.") : "Bu cihazda hələ test nəticəsi yoxdur.") + " Test əsl şagird səhifəsində verildikdə nəticə burada görünəcək (önizləmə nəticələri yazılmır).</p></div>");
-  h += '<div class="bar"><label class="inl">Test: <select class="psel" data-p="rtest"><option value="">Hamısı</option>' + Object.keys(tests).map(function (k) { return '<option value="' + esc(k) + '"' + (RF.t === k ? " selected" : "") + ">" + esc(tests[k]) + "</option>"; }).join("") + "</select></label></div>" +
-    '<div class="kpis"><div class="kpi"><b>' + res.length + "</b><span>cəhd</span></div><div class=\"kpi\"><b>" + avg + "%</b><span>orta nəticə</span></div><div class=\"kpi\"><b>" + (res.length ? Math.round(ok / res.length * 100) : 0) + "%</b><span>keçənlər</span></div></div>" +
-    '<div class="tbl-wrap"><table class="rtbl"><thead><tr><th>Ad, soyad</th><th>Test</th><th>Bal</th><th>Faiz</th><th>Nəticə</th><th>Müddət</th><th>Tarix</th></tr></thead><tbody>' +
-    res.slice(0, 300).map(function (r) {
-      return "<tr><td>" + esc(r.nm || "—") + "</td><td>" + esc(r.tn) + "</td><td>" + fmtN(r.sc) + " / " + fmtN(r.mx) + "</td><td><b>" + r.pc + '%</b></td><td><span class="atag ' + (r.ok ? "okt" : "badt") + '">' + (r.ok ? "Keçdi" : "Keçmədi") + "</span></td><td>" + p2(Math.floor((r.d || 0) / 60)) + ":" + p2((r.d || 0) % 60) + "</td><td>" + fdate(r.t, true) + "</td></tr>";
-    }).join("") + "</tbody></table></div>";
-  pset(h);
-}
-PC.rtest = function (t) { RF.t = t.value; pResults(); };
+/* ----- CSV köməkçiləri (nəticələr bölməsi 7d/7e modullarındadır) ----- */
 function csvCell(v) { v = String(v == null ? "" : v); return /[";\r\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
 function csvNum(x) { return String(x).replace(".", ","); }
-PA.rcsv = function () {
-  var rows = [["Ad, soyad", "Test", "Bal", "Maksimum bal", "Faiz", "Nəticə", "Tarix", "Müddət (saniyə)"]].concat(resList().map(function (r) {
-    return [r.nm || "", r.tn, csvNum(r.sc), csvNum(r.mx), r.pc, r.ok ? "Keçdi" : "Keçmədi", fdate(r.t, true), r.d || 0];
-  }));
-  download("tarix-neticeler.csv", "\uFEFF" + rows.map(function (r) { return r.map(csvCell).join(";"); }).join("\r\n"), "text/csv");
-  toast("CSV faylı yükləndi");
-};
-PA.rclear = function () {
-  ask("Nəticələr silinsin?", "Bu cihazda saxlanılan bütün test nəticələri silinəcək (Google Cədvəldəki nəticələr silinmir). Geri qaytarmaq olmur. Əvvəlcə CSV faylı yükləməyi məsləhət görürük.", "Sil", function () { lsSet("tarix_res_v1", []); toast("Nəticələr silindi"); pResults(); }, true);
-};
 
 /* ----- yayımla və ayarlar ----- */
 function dataJS() {
@@ -2712,7 +2947,7 @@ function sanitizeBank(b) {
     if (!t || !t.name) return;
     var it = [];
     (Array.isArray(t.items) ? t.items : []).forEach(function (i) { if (i && i.q && qid[i.q]) it.push({ q: String(i.q) }); else if (i && i.cat && cid[i.cat]) it.push({ cat: String(i.cat), n: clampI(i.n, 1, 200, 1) }); });
-    o.tests.push({ id: String(t.id || uid("t")), name: String(t.name).slice(0, 120), desc: String(t.desc || "").slice(0, 400), items: it, time: clampI(t.time, 0, 300, 0), pass: clampI(t.pass, 0, 100, 50), shuffleQ: !!t.shuffleQ, show: t.show === "each" || t.show === "none" ? t.show : "end", pub: t.pub !== false, added: +t.added || Date.now(), mod: +t.mod || 0 });
+    o.tests.push({ id: String(t.id || uid("t")), name: String(t.name).slice(0, 120), desc: String(t.desc || "").slice(0, 400), items: it, time: clampI(t.time, 0, 300, 0), pass: clampI(t.pass, 0, 100, 50), shuffleQ: !!t.shuffleQ, show: t.show === "each" || t.show === "none" ? t.show : "end", pub: t.pub !== false, access: t.access === "code" ? "code" : "link", added: +t.added || Date.now(), mod: +t.mod || 0 });
   });
   (Array.isArray(b.events) ? b.events : []).forEach(function (e) { if (Array.isArray(e) && isFinite(+e[0]) && typeof e[1] === "string") o.events.push([+e[0], e[1].slice(0, 300), e[2] === "world" ? "world" : "az"]); });
   if (b.settings && typeof b.settings === "object") { o.settings.heading = String(b.settings.heading || "").slice(0, 80); o.settings.site = String(b.settings.site || "").slice(0, 200); if (gsOk(b.settings.cloud)) o.settings.cloud = b.settings.cloud; }
@@ -2736,9 +2971,9 @@ PC.impfile = function (t) {
 };
 
 /* ===== 7c. MÜƏLLİM PANELİ: bulud (Google Drive + Cədvəl) ===== */
-var GS_CODE = "/* =====================================================================\n   TARİX SİSTEMİ — Google Apps Script (2-ci versiya)\n\n   Bu skript üç iş görür:\n   1) Müəllim panelinin sual bankını Google Drive-da saxlayır (son versiyalarla).\n   2) Şagird test nəticələrini bu cədvəlin \"Nəticələr\" vərəqinə yazır.\n   3) Paneldə «Yayımla» basılanda sual bankını şagirdlər üçün saxlayır; şagird saytı onu buradan oxuyur\n      (GitHub-a data.js yükləmək lazım olmur).\n\n   Quraşdırma: saytda Müəllim paneli → «Yayımla və ayarlar» → «Bulud».\n   ===================================================================== */\n\n// ↓↓↓ MÜTLƏQ DƏYİŞİN: öz parolunuzu yazın (ən azı 6 simvol).\n//     Eyni parolu panelə də yazacaqsınız. Başqasına verməyin, təxmin olunması çətin olsun.\nvar PAROL = \"BURA-PAROL-YAZIN\";\n// ↑↑↑\n\nvar SAMPLE_PASS = \"BURA-PAROL-YAZIN\";\nvar KEEP = 30;                 // neçə köhnə versiya saxlansın\nvar SNAP_GAP = 10 * 60000;     // iki versiya arasında ən azı 10 dəqiqə\nvar VER = 2;                   // skriptin versiyası (panel köhnə skripti bundan tanıyır)\nvar BANK_NAME = \"Tarix-bank.json\";\nvar PUB_NAME = \"Tarix-yayim.json\";\nvar FOLDER_NAME = \"Tarix-versiyalar\";\nvar SHEET_NAME = \"Nəticələr\";\nvar HEADERS = [\"ID\", \"Tarix\", \"Şagird\", \"Test\", \"Bal\", \"Maksimum\", \"Faiz (%)\", \"Nəticə\", \"Müddət (san)\", \"Sual sayı\", \"Test ID\"];\n\n/* Bir dəfə işlədin: Google icazə istəyəcək (Drive və Cədvəl üçün). */\nfunction setup() {\n  sheet_();\n  DriveApp.getRootFolder();\n  Logger.log(\"Hazırdır. İndi «Deploy» (Развернуть) edə bilərsiniz.\");\n}\n\n/* Açıq oxuma: ?a=bank&s=<şagirdin bankının damğası> → yayımlanmış bank (və ya {same:true}). Parol tələb olunmur: şagirdlər də bunu görür. */\nfunction doGet(e) {\n  var q = (e && e.parameter) || {};\n  if (q.a === \"bank\") {\n    try { return pubOut_(q.s); }\n    catch (err) { return out_({ ok: false, err: \"server\", msg: String(err && err.message ? err.message : err).slice(0, 200) }); }\n  }\n  return out_({ ok: true, app: \"tarix\", v: VER });\n}\n\nfunction doPost(e) {\n  var req;\n  try { req = JSON.parse(e.postData.contents); } catch (x) { return out_({ ok: false, err: \"bad\" }); }\n  if (!req || typeof req !== \"object\") return out_({ ok: false, err: \"bad\" });\n  try {\n    if (req.a === \"ping\") return out_({ ok: true, app: \"tarix\", v: VER, parol: passOk_(), pub: +props_().getProperty(\"PUB_STAMP\") || 0 });\n    if (req.a === \"result\") return out_(withLock_(function () { return addResult_(req.r); }));\n    var bad = auth_(req);\n    if (bad) return out_(bad);\n    switch (req.a) {\n      case \"check\": return out_({ ok: true });\n      case \"load\": return out_(loadBank_());\n      case \"save\": return out_(withLock_(function () { return saveBank_(req); }));\n      case \"publish\": return out_(withLock_(function () { return publishBank_(req); }));\n      case \"versions\": return out_(listVersions_());\n      case \"version\": return out_(getVersion_(req.vid));\n      case \"results\": return out_({ ok: true, rows: listResults_() });\n    }\n    return out_({ ok: false, err: \"bad\" });\n  } catch (err) {\n    return out_({ ok: false, err: \"server\", msg: String(err && err.message ? err.message : err).slice(0, 200) });\n  }\n}\n\n/* ---------- köməkçilər ---------- */\nfunction out_(o) {\n  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);\n}\nfunction passOk_() {\n  return PAROL !== SAMPLE_PASS && String(PAROL).length >= 6;\n}\nfunction auth_(req) {\n  if (!passOk_()) return { ok: false, err: \"noparol\" };\n  if (String(req.p) !== String(PAROL)) { Utilities.sleep(1200); return { ok: false, err: \"auth\" }; }\n  return null;\n}\nfunction withLock_(fn) {\n  var lock = LockService.getScriptLock();\n  try { lock.waitLock(25000); } catch (e) { return { ok: false, err: \"busy\" }; }\n  try { return fn(); } finally { lock.releaseLock(); }\n}\nfunction props_() { return PropertiesService.getScriptProperties(); }\nfunction cut_(v, n) { return String(v == null ? \"\" : v).replace(/[\\u0000-\\u001f]/g, \" \").slice(0, n || 100); }\n/* cədvəl xanasına yazılan mətn düstur, rəqəm və ya tarix kimi oxunmasın deyə əvvəlinə ' qoyulur (cədvəldə görünmür) */\nfunction cell_(v, n) { var s = cut_(v, n); return /^[=+\\-@0-9]|^(true|false)$/i.test(s) ? \"'\" + s : s; }\nfunction num_(v) { var n = +v; return isFinite(n) ? n : 0; }\nfunction pad_(n, k) { return (\"00000000\" + n).slice(-k); }\n\n/* ---------- şagird nəticələri ---------- */\nfunction ss_() {\n  var id = props_().getProperty(\"SS_ID\");\n  if (id) { try { return SpreadsheetApp.openById(id); } catch (e) {} }\n  var ss = SpreadsheetApp.getActiveSpreadsheet();\n  if (!ss) throw new Error(\"Cədvəl tapılmadı: skripti cədvəldən açın (Расширения → Apps Script) və setup işlədin\");\n  props_().setProperty(\"SS_ID\", ss.getId());\n  return ss;\n}\nfunction sheet_() {\n  var ss = ss_();\n  var sh = ss.getSheetByName(SHEET_NAME);\n  if (!sh) {\n    sh = ss.insertSheet(SHEET_NAME);\n    sh.getRange(1, 1, 1, HEADERS.length).setValues([HEADERS]).setFontWeight(\"bold\");\n    sh.setFrozenRows(1);\n  }\n  return sh;\n}\nfunction addResult_(r) {\n  if (!r || typeof r !== \"object\") return { ok: false, err: \"bad\" };\n  var id = cut_(r.id, 40);\n  if (!id) return { ok: false, err: \"bad\" };\n  var sh = sheet_(), last = sh.getLastRow();\n  if (last > 1) {\n    var ids = sh.getRange(2, 1, last - 1, 1).getValues();\n    for (var i = 0; i < ids.length; i++) if (String(ids[i][0]) === id) return { ok: true, dup: true };\n  }\n  var t = +r.t;\n  sh.appendRow([id, new Date(t > 0 ? t : Date.now()), cell_(r.nm, 80), cell_(r.tn, 120), num_(r.sc), num_(r.mx), num_(r.pc), r.ok ? \"Keçdi\" : \"Keçmədi\", num_(r.d), num_(r.n), cut_(r.tid, 60)]);\n  return { ok: true };\n}\nfunction listResults_() {\n  var sh = sheet_(), last = sh.getLastRow(), out = [];\n  if (last < 2) return out;\n  var from = Math.max(2, last - 4999);\n  var v = sh.getRange(from, 1, last - from + 1, HEADERS.length).getValues();\n  for (var i = 0; i < v.length; i++) {\n    var x = v[i];\n    out.push({ id: String(x[0]), t: x[1] instanceof Date ? x[1].getTime() : num_(x[1]), nm: String(x[2]), tn: String(x[3]), sc: num_(x[4]), mx: num_(x[5]), pc: num_(x[6]), ok: x[7] === \"Keçdi\" ? 1 : 0, d: num_(x[8]), n: num_(x[9]), tid: String(x[10] || \"\") });\n  }\n  return out;\n}\n\n/* ---------- sual bankı (Drive) ---------- */\nfunction bankFile_() {\n  var id = props_().getProperty(\"BANK_ID\");\n  if (!id) return null;\n  try { var f = DriveApp.getFileById(id); return f.isTrashed() ? null : f; } catch (e) { return null; }\n}\nfunction folder_() {\n  var id = props_().getProperty(\"VER_ID\");\n  if (id) { try { var f = DriveApp.getFolderById(id); if (!f.isTrashed()) return f; } catch (e) {} }\n  var nf = DriveApp.createFolder(FOLDER_NAME);\n  props_().setProperty(\"VER_ID\", nf.getId());\n  return nf;\n}\nfunction loadBank_() {\n  var f = bankFile_();\n  if (!f) return { ok: true, empty: true };\n  var doc = JSON.parse(f.getBlob().getDataAsString(\"UTF-8\"));\n  return { ok: true, rev: doc.rev, savedAt: doc.savedAt, device: doc.device, bank: doc.bank };\n}\nfunction saveBank_(req) {\n  if (!req.bank || typeof req.bank !== \"object\") return { ok: false, err: \"bad\" };\n  var f = bankFile_();\n  var cur = f ? (+props_().getProperty(\"REV\") || 0) : 0;\n  if (!req.force && (+req.base || 0) !== cur) return { ok: false, err: \"conflict\", rev: cur };\n  var rev = cur + 1;\n  var text = JSON.stringify({ rev: rev, savedAt: Date.now(), device: cut_(req.device, 40), bank: req.bank });\n  if (f) {\n    snapshotPrev_(f, !!req.force);\n    f.setContent(text);\n  } else {\n    f = DriveApp.createFile(BANK_NAME, text, MimeType.PLAIN_TEXT);\n    props_().setProperty(\"BANK_ID\", f.getId());\n  }\n  props_().setProperty(\"REV\", String(rev));\n  return { ok: true, rev: rev };\n}\n/* üzərinə yazmazdan əvvəl köhnə halın surətini saxlayır (adətən 10 dəqiqədə bir dəfə; məcburi əvəzləmədə həmişə) */\nfunction snapshotPrev_(f, always) {\n  var now = Date.now();\n  if (!always && now - (+props_().getProperty(\"SNAP_T\") || 0) < SNAP_GAP) return;\n  var text = f.getBlob().getDataAsString(\"UTF-8\"), doc;\n  try { doc = JSON.parse(text); } catch (e) { return; }\n  var b = doc.bank || {};\n  var name = \"v\" + pad_(doc.rev, 5) + \"_\" + doc.savedAt + \"_\" + (b.qs ? b.qs.length : 0) + \"q_\" + (b.tests ? b.tests.length : 0) + \"t.json\";\n  folder_().createFile(name, text, MimeType.PLAIN_TEXT);\n  props_().setProperty(\"SNAP_T\", String(now));\n  var it = folder_().getFiles(), arr = [];\n  while (it.hasNext()) { var g = it.next(); arr.push({ n: g.getName(), f: g }); }\n  arr.sort(function (a, c) { return a.n < c.n ? 1 : a.n > c.n ? -1 : 0; });\n  for (var i = KEEP; i < arr.length; i++) arr[i].f.setTrashed(true);\n}\nfunction listVersions_() {\n  var it = folder_().getFiles(), out = [];\n  while (it.hasNext()) {\n    var f = it.next(), m = /^v(\\d+)_(\\d+)_(\\d+)q_(\\d+)t\\.json$/.exec(f.getName());\n    if (m) out.push({ vid: f.getId(), rev: +m[1], savedAt: +m[2], q: +m[3], t: +m[4], size: f.getSize() });\n  }\n  out.sort(function (a, b) { return b.rev - a.rev; });\n  return { ok: true, list: out };\n}\nfunction getVersion_(vid) {\n  var it = folder_().getFiles();\n  while (it.hasNext()) {\n    var f = it.next();\n    if (f.getId() === vid) {\n      var doc = JSON.parse(f.getBlob().getDataAsString(\"UTF-8\"));\n      return { ok: true, rev: doc.rev, savedAt: doc.savedAt, device: doc.device, bank: doc.bank };\n    }\n  }\n  return { ok: false, err: \"bad\" };\n}\n\n/* ---------- şagirdlər üçün yayımlanmış bank ---------- */\nfunction pubFile_() {\n  var id = props_().getProperty(\"PUB_ID\");\n  if (!id) return null;\n  try { var f = DriveApp.getFileById(id); return f.isTrashed() ? null : f; } catch (e) { return null; }\n}\n/* panel «Yayımla» basanda: bank ayrıca fayla yazılır, damğası yadda saxlanır */\nfunction publishBank_(req) {\n  var b = req.bank;\n  if (!b || typeof b !== \"object\" || !Array.isArray(b.cats) || !Array.isArray(b.qs)) return { ok: false, err: \"bad\" };\n  var prev = +props_().getProperty(\"PUB_STAMP\") || 0;\n  var stamp = +b.stamp;\n  if (!(stamp > 0)) stamp = Date.now();\n  if (stamp <= prev) stamp = prev + 1;            // saat fərqi olsa da, yeni yayım həmişə «daha yeni» sayılsın\n  b.stamp = stamp;\n  var text = JSON.stringify(b), f = pubFile_();\n  if (f) f.setContent(text);\n  else { f = DriveApp.createFile(PUB_NAME, text, MimeType.PLAIN_TEXT); props_().setProperty(\"PUB_ID\", f.getId()); }\n  props_().setProperty(\"PUB_STAMP\", String(stamp));\n  return { ok: true, stamp: stamp, q: b.qs.length, t: Array.isArray(b.tests) ? b.tests.length : 0, size: text.length };\n}\n/* şagird oxuyur: s = onun bankının damğası. Yeni yayım yoxdursa kiçik cavab qaytarılır. */\nfunction pubOut_(s) {\n  var stamp = +props_().getProperty(\"PUB_STAMP\") || 0, f = stamp ? pubFile_() : null;\n  if (!f) return out_({ ok: true, empty: true });\n  if ((+s || 0) >= stamp) return out_({ ok: true, same: true, stamp: stamp });\n  var text = f.getBlob().getDataAsString(\"UTF-8\");\n  return ContentService.createTextOutput('{\"ok\":true,\"stamp\":' + stamp + ',\"bank\":' + text + \"}\").setMimeType(ContentService.MimeType.JSON);\n}\n";
+var GS_CODE = "/* =====================================================================\n   TARİX SİSTEMİ — Google Apps Script (3-cü versiya)\n\n   Bu skript dörd iş görür:\n   1) Müəllim panelinin sual bankını Google Drive-da saxlayır (son versiyalarla).\n   2) Şagird test nəticələrini bu cədvəlin \"Nəticələr\" vərəqinə yazır (hər sualın cavabı, balı və vaxtı ilə).\n   3) Paneldə «Yayımla» basılanda sual bankını şagirdlər üçün saxlayır; şagird saytı onu buradan oxuyur\n      (GitHub-a data.js yükləmək lazım olmur).\n   4) Testi indi işləyənləri (\"Gedişat\" vərəqi) və giriş kodlarını (\"Kodlar\" vərəqi) saxlayır.\n\n   Quraşdırma: saytda Müəllim paneli → «Yayımla və ayarlar» → «Bulud».\n   ===================================================================== */\n\n// ↓↓↓ MÜTLƏQ DƏYİŞİN: öz parolunuzu yazın (ən azı 6 simvol).\n//     Eyni parolu panelə də yazacaqsınız. Başqasına verməyin, təxmin olunması çətin olsun.\nvar PAROL = \"BURA-PAROL-YAZIN\";\n// ↑↑↑\n\nvar SAMPLE_PASS = \"BURA-PAROL-YAZIN\";\nvar KEEP = 30;                 // neçə köhnə versiya saxlansın\nvar SNAP_GAP = 10 * 60000;     // iki versiya arasında ən azı 10 dəqiqə\nvar VER = 3;                   // skriptin versiyası (panel köhnə skripti bundan tanıyır)\nvar BANK_NAME = \"Tarix-bank.json\";\nvar PUB_NAME = \"Tarix-yayim.json\";\nvar FOLDER_NAME = \"Tarix-versiyalar\";\nvar SHEET_NAME = \"Nəticələr\";\nvar HEADERS = [\"ID\", \"Tarix\", \"Şagird\", \"Test\", \"Bal\", \"Maksimum\", \"Faiz (%)\", \"Nəticə\", \"Müddət (san)\", \"Sual sayı\", \"Test ID\", \"Çıxış sayı\", \"Kod\", \"Təfərrüat\"];\nvar LIVE_NAME = \"Gedişat\";\nvar LIVE_HEADERS = [\"ID\", \"Başlama\", \"Şagird\", \"Test\", \"Test ID\", \"Sual sayı\", \"Limit (dəq)\", \"Kod\"];\nvar CODE_NAME = \"Kodlar\";\nvar CODE_HEADERS = [\"Kod\", \"Test ID\", \"Test\", \"Yaradılıb\", \"Status\", \"İstifadə vaxtı\", \"Şagird\", \"Cəhd ID\"];\nvar CODE_ABC = \"ABCDEFGHJKMNPQRSTUVWXYZ23456789\";   // 0/O, 1/I/L qarışmasın\n\n/* Bir dəfə işlədin: Google icazə istəyəcək (Drive və Cədvəl üçün). */\nfunction setup() {\n  sheet_();\n  DriveApp.getRootFolder();\n  Logger.log(\"Hazırdır. İndi «Deploy» (Развернуть) edə bilərsiniz.\");\n}\n\n/* Açıq oxuma: ?a=bank&s=<şagirdin bankının damğası> → yayımlanmış bank (və ya {same:true}). Parol tələb olunmur: şagirdlər də bunu görür. */\nfunction doGet(e) {\n  var q = (e && e.parameter) || {};\n  if (q.a === \"bank\") {\n    try { return pubOut_(q.s); }\n    catch (err) { return out_({ ok: false, err: \"server\", msg: String(err && err.message ? err.message : err).slice(0, 200) }); }\n  }\n  return out_({ ok: true, app: \"tarix\", v: VER });\n}\n\nfunction doPost(e) {\n  var req;\n  try { req = JSON.parse(e.postData.contents); } catch (x) { return out_({ ok: false, err: \"bad\" }); }\n  if (!req || typeof req !== \"object\") return out_({ ok: false, err: \"bad\" });\n  try {\n    if (req.a === \"ping\") return out_({ ok: true, app: \"tarix\", v: VER, parol: passOk_(), pub: +props_().getProperty(\"PUB_STAMP\") || 0 });\n    if (req.a === \"result\") return out_(withLock_(function () { return addResult_(req.r); }));\n    if (req.a === \"start\") return out_(withLock_(function () { return addStart_(req.r); }));\n    var bad = auth_(req);\n    if (bad) return out_(bad);\n    switch (req.a) {\n      case \"check\": return out_({ ok: true });\n      case \"load\": return out_(loadBank_());\n      case \"save\": return out_(withLock_(function () { return saveBank_(req); }));\n      case \"publish\": return out_(withLock_(function () { return publishBank_(req); }));\n      case \"versions\": return out_(listVersions_());\n      case \"version\": return out_(getVersion_(req.vid));\n      case \"results\": return out_({ ok: true, rows: listResults_(req) });\n      case \"delres\": return out_(withLock_(function () { return delResults_(req.ids); }));\n      case \"live\": return out_({ ok: true, rows: listLive_() });\n      case \"codes\": return out_({ ok: true, rows: listCodes_(req.tid) });\n      case \"gencodes\": return out_(withLock_(function () { return genCodes_(req); }));\n      case \"delcodes\": return out_(withLock_(function () { return delCodes_(req.tid); }));\n    }\n    return out_({ ok: false, err: \"bad\" });\n  } catch (err) {\n    return out_({ ok: false, err: \"server\", msg: String(err && err.message ? err.message : err).slice(0, 200) });\n  }\n}\n\n/* ---------- köməkçilər ---------- */\nfunction out_(o) {\n  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);\n}\nfunction passOk_() {\n  return PAROL !== SAMPLE_PASS && String(PAROL).length >= 6;\n}\nfunction auth_(req) {\n  if (!passOk_()) return { ok: false, err: \"noparol\" };\n  if (String(req.p) !== String(PAROL)) { Utilities.sleep(1200); return { ok: false, err: \"auth\" }; }\n  return null;\n}\nfunction withLock_(fn) {\n  var lock = LockService.getScriptLock();\n  try { lock.waitLock(25000); } catch (e) { return { ok: false, err: \"busy\" }; }\n  try { return fn(); } finally { lock.releaseLock(); }\n}\nfunction props_() { return PropertiesService.getScriptProperties(); }\nfunction cut_(v, n) { return String(v == null ? \"\" : v).replace(/[\\u0000-\\u001f]/g, \" \").slice(0, n || 100); }\n/* cədvəl xanasına yazılan mətn düstur, rəqəm və ya tarix kimi oxunmasın deyə əvvəlinə ' qoyulur (cədvəldə görünmür) */\nfunction cell_(v, n) { var s = cut_(v, n); return /^[=+\\-@0-9]|^(true|false)$/i.test(s) ? \"'\" + s : s; }\nfunction num_(v) { var n = +v; return isFinite(n) ? n : 0; }\nfunction pad_(n, k) { return (\"00000000\" + n).slice(-k); }\n\n/* ---------- şagird nəticələri ---------- */\nfunction ss_() {\n  var id = props_().getProperty(\"SS_ID\");\n  if (id) { try { return SpreadsheetApp.openById(id); } catch (e) {} }\n  var ss = SpreadsheetApp.getActiveSpreadsheet();\n  if (!ss) throw new Error(\"Cədvəl tapılmadı: skripti cədvəldən açın (Расширения → Apps Script) və setup işlədin\");\n  props_().setProperty(\"SS_ID\", ss.getId());\n  return ss;\n}\nfunction sheetNamed_(name, headers) {\n  var ss = ss_(), sh = ss.getSheetByName(name);\n  if (!sh) {\n    sh = ss.insertSheet(name);\n    sh.getRange(1, 1, 1, headers.length).setValues([headers]).setFontWeight(\"bold\");\n    sh.setFrozenRows(1);\n  } else if (String(sh.getRange(1, headers.length).getValue()) === \"\") {\n    sh.getRange(1, 1, 1, headers.length).setValues([headers]).setFontWeight(\"bold\");   // köhnə versiyadan keçid: yeni sütun başlıqları\n  }\n  return sh;\n}\nfunction sheet_() { return sheetNamed_(SHEET_NAME, HEADERS); }\nfunction growTo_(sh, rows) {   // Google: şəbəkədən kənar sətirə getRange işləmir; həm də bütün qeyri-dondurulmuş sətirləri silmək olmur\n  var mx = sh.getMaxRows();\n  if (rows >= mx) sh.insertRowsAfter(mx, rows - mx + 1);\n}\n/* hər sualın cavabı: [sual id, düzgünlük (0..1), cavab, vaxt (san), maksimum bal] — təmizlənib JSON kimi saxlanılır */\nfunction detStr_(d) {\n  if (!Array.isArray(d) || !d.length) return \"\";\n  var out = [];\n  for (var i = 0; i < d.length && i < 300; i++) {\n    var e = d[i];\n    if (!Array.isArray(e)) continue;\n    var a = e[2], x;\n    if (Array.isArray(a)) { x = []; for (var k = 0; k < a.length && k < 60; k++) x.push(num_(a[k])); }\n    else if (typeof a === \"string\") x = cut_(a, 200);\n    else if (a === null || a === undefined) x = null;\n    else x = num_(a);\n    out.push([cut_(e[0], 40), Math.round(Math.min(1, Math.max(0, num_(e[1]))) * 1000) / 1000, x, Math.min(86400, Math.max(0, Math.round(num_(e[3])))), Math.min(1000, Math.max(0, num_(e[4])))]);\n  }\n  var t = JSON.stringify(out);\n  return t.length > 45000 ? \"\" : t;\n}\nfunction addResult_(r) {\n  if (!r || typeof r !== \"object\") return { ok: false, err: \"bad\" };\n  var id = cut_(r.id, 40);\n  if (!id) return { ok: false, err: \"bad\" };\n  var sh = sheet_(), last = sh.getLastRow();\n  if (last > 1) {\n    var ids = sh.getRange(2, 1, last - 1, 1).getValues();\n    for (var i = 0; i < ids.length; i++) if (String(ids[i][0]) === id) return { ok: true, dup: true };\n  }\n  var t = +r.t;\n  sh.appendRow([id, new Date(t > 0 ? t : Date.now()), cell_(r.nm, 80), cell_(r.tn, 120), num_(r.sc), num_(r.mx), num_(r.pc), r.ok ? \"Keçdi\" : \"Keçmədi\", num_(r.d), num_(r.n), cut_(r.tid, 60), num_(r.lp), normCode_(r.code), detStr_(r.det)]);\n  return { ok: true };\n}\n/* Siyahı yüngül olsun deyə sual-sual təfərrüat (ayrıca, ən son sütun) yalnız req.det + req.tid veriləndə həmin testin sətirlərinə qoşulur */\nfunction listResults_(req) {\n  var sh = sheet_(), last = sh.getLastRow(), out = [];\n  if (last < 2) return out;\n  var wantDet = !!(req && req.det), wantTid = req && req.tid ? String(req.tid) : \"\";\n  var from = Math.max(2, last - 4999), cnt = last - from + 1;\n  var v = sh.getRange(from, 1, cnt, 13).getValues();\n  var dv = wantDet ? sh.getRange(from, 14, cnt, 1).getValues() : null;\n  for (var i = 0; i < v.length; i++) {\n    var x = v[i], o = { id: String(x[0]), t: x[1] instanceof Date ? x[1].getTime() : num_(x[1]), nm: String(x[2]), tn: String(x[3]), sc: num_(x[4]), mx: num_(x[5]), pc: num_(x[6]), ok: x[7] === \"Keçdi\" ? 1 : 0, d: num_(x[8]), n: num_(x[9]), tid: String(x[10] || \"\") };\n    if (num_(x[11])) o.lp = num_(x[11]);\n    if (x[12]) o.code = String(x[12]);\n    if (dv && dv[i][0] && (!wantTid || o.tid === wantTid)) { try { o.qd = JSON.parse(String(dv[i][0])); } catch (e) {} }\n    out.push(o);\n  }\n  return out;\n}\n/* seçilmiş nəticələri cədvəldən silir (ardıcıl sətirlər bir dəfəyə, aşağıdan yuxarı) */\nfunction delResults_(ids) {\n  if (!Array.isArray(ids) || !ids.length) return { ok: false, err: \"bad\" };\n  var set = {}, n = 0;\n  for (var i = 0; i < ids.length && i < 2000; i++) set[cut_(ids[i], 40)] = 1;\n  var sh = sheet_(), last = sh.getLastRow();\n  if (last < 2) return { ok: true, n: 0 };\n  var v = sh.getRange(2, 1, last - 1, 1).getValues(), k = v.length - 1;\n  growTo_(sh, last);\n  while (k >= 0) {\n    if (!set[String(v[k][0])]) { k--; continue; }\n    var e = k;\n    while (k - 1 >= 0 && set[String(v[k - 1][0])]) k--;\n    sh.deleteRows(k + 2, e - k + 1); n += e - k + 1; k--;\n  }\n  return { ok: true, n: n };\n}\n\n/* ---------- gedişat (testə başlayanlar) və giriş kodları ---------- */\nfunction normCode_(v) { return String(v == null ? \"\" : v).toUpperCase().replace(/[^A-Z0-9]/g, \"\").slice(0, 12); }\nfunction addStart_(r) {\n  if (!r || typeof r !== \"object\") return { ok: false, err: \"bad\" };\n  var id = cut_(r.id, 40);\n  if (!id) return { ok: false, err: \"bad\" };\n  var tid = cut_(r.tid, 60), code = normCode_(r.code);\n  if (code) { var cr = useCode_(code, tid, id, cut_(r.nm, 80)); if (!cr.ok) return cr; }\n  var sh = sheetNamed_(LIVE_NAME, LIVE_HEADERS), last = sh.getLastRow();\n  if (last > 1) {\n    var from = Math.max(2, last - 999), ids = sh.getRange(from, 1, last - from + 1, 1).getValues();\n    for (var i = 0; i < ids.length; i++) if (String(ids[i][0]) === id) return { ok: true, dup: true };\n  }\n  var t = +r.t;\n  sh.appendRow([id, new Date(t > 0 ? t : Date.now()), cell_(r.nm, 80), cell_(r.tn, 120), tid, num_(r.n), num_(r.lim), code]);\n  return { ok: true };\n}\nfunction listLive_() {\n  var sh = sheetNamed_(LIVE_NAME, LIVE_HEADERS), last = sh.getLastRow(), out = [];\n  if (last < 2) return out;\n  var from = Math.max(2, last - 999), v = sh.getRange(from, 1, last - from + 1, LIVE_HEADERS.length).getValues();\n  for (var i = 0; i < v.length; i++) {\n    var x = v[i];\n    out.push({ id: String(x[0]), t: x[1] instanceof Date ? x[1].getTime() : num_(x[1]), nm: String(x[2]), tn: String(x[3]), tid: String(x[4] || \"\"), n: num_(x[5]), lim: num_(x[6]), code: x[7] ? String(x[7]) : \"\" });\n  }\n  return out;\n}\nfunction useCode_(code, tid, rid, nm) {\n  var sh = sheetNamed_(CODE_NAME, CODE_HEADERS), last = sh.getLastRow();\n  if (last < 2) return { ok: false, err: \"code\" };\n  var v = sh.getRange(2, 1, last - 1, CODE_HEADERS.length).getValues();\n  for (var i = 0; i < v.length; i++) {\n    if (String(v[i][0]) !== code) continue;\n    if (tid && String(v[i][1]) !== tid) return { ok: false, err: \"code\" };\n    if (String(v[i][4]) === \"istifadə olunub\") return String(v[i][7]) === rid ? { ok: true } : { ok: false, err: \"used\" };\n    sh.getRange(i + 2, 5, 1, 4).setValues([[\"istifadə olunub\", new Date(), cell_(nm, 80), rid]]);\n    return { ok: true };\n  }\n  return { ok: false, err: \"code\" };\n}\nfunction listCodes_(tid) {\n  var sh = sheetNamed_(CODE_NAME, CODE_HEADERS), last = sh.getLastRow(), out = [];\n  if (last < 2) return out;\n  var v = sh.getRange(2, 1, last - 1, CODE_HEADERS.length).getValues();\n  for (var i = 0; i < v.length; i++) {\n    var x = v[i];\n    if (tid && String(x[1]) !== String(tid)) continue;\n    out.push({ c: String(x[0]), tid: String(x[1]), tn: String(x[2]), at: x[3] instanceof Date ? x[3].getTime() : num_(x[3]), used: String(x[4]) === \"istifadə olunub\" ? 1 : 0, ut: x[5] instanceof Date ? x[5].getTime() : num_(x[5]), nm: String(x[6] || \"\"), rid: String(x[7] || \"\") });\n  }\n  return out;\n}\nfunction genCodes_(req) {\n  var tid = cut_(req.tid, 60), n = Math.floor(num_(req.n));\n  if (!tid || n < 1 || n > 300) return { ok: false, err: \"bad\" };\n  var sh = sheetNamed_(CODE_NAME, CODE_HEADERS), last = sh.getLastRow(), have = {};\n  if (last > 1) { var v = sh.getRange(2, 1, last - 1, 1).getValues(); for (var i = 0; i < v.length; i++) have[String(v[i][0])] = 1; }\n  var rows = [], out = [], now = new Date(), tn = cell_(req.tn, 120);\n  while (rows.length < n) {\n    var c = CODE_ABC.charAt(Math.floor(Math.random() * 23));          // ilk simvol həmişə hərf (cədvəl rəqəm saymasın)\n    for (var k = 1; k < 8; k++) c += CODE_ABC.charAt(Math.floor(Math.random() * CODE_ABC.length));\n    if (have[c]) continue;\n    have[c] = 1; rows.push([c, tid, tn, now, \"\", \"\", \"\", \"\"]); out.push(c);\n  }\n  growTo_(sh, last + rows.length);\n  sh.getRange(last + 1, 1, rows.length, CODE_HEADERS.length).setValues(rows);\n  return { ok: true, codes: out };\n}\nfunction delCodes_(tid) {\n  tid = cut_(tid, 60);\n  if (!tid) return { ok: false, err: \"bad\" };\n  var sh = sheetNamed_(CODE_NAME, CODE_HEADERS), last = sh.getLastRow(), n = 0;\n  if (last < 2) return { ok: true, n: 0 };\n  var v = sh.getRange(2, 1, last - 1, CODE_HEADERS.length).getValues(), k = v.length - 1;\n  growTo_(sh, last);\n  function del(i) { return String(v[i][1]) === tid && String(v[i][4]) !== \"istifadə olunub\"; }\n  while (k >= 0) {\n    if (!del(k)) { k--; continue; }\n    var e = k;\n    while (k - 1 >= 0 && del(k - 1)) k--;\n    sh.deleteRows(k + 2, e - k + 1); n += e - k + 1; k--;\n  }\n  return { ok: true, n: n };\n}\n\n/* ---------- sual bankı (Drive) ---------- */\nfunction bankFile_() {\n  var id = props_().getProperty(\"BANK_ID\");\n  if (!id) return null;\n  try { var f = DriveApp.getFileById(id); return f.isTrashed() ? null : f; } catch (e) { return null; }\n}\nfunction folder_() {\n  var id = props_().getProperty(\"VER_ID\");\n  if (id) { try { var f = DriveApp.getFolderById(id); if (!f.isTrashed()) return f; } catch (e) {} }\n  var nf = DriveApp.createFolder(FOLDER_NAME);\n  props_().setProperty(\"VER_ID\", nf.getId());\n  return nf;\n}\nfunction loadBank_() {\n  var f = bankFile_();\n  if (!f) return { ok: true, empty: true };\n  var doc = JSON.parse(f.getBlob().getDataAsString(\"UTF-8\"));\n  return { ok: true, rev: doc.rev, savedAt: doc.savedAt, device: doc.device, bank: doc.bank };\n}\nfunction saveBank_(req) {\n  if (!req.bank || typeof req.bank !== \"object\") return { ok: false, err: \"bad\" };\n  var f = bankFile_();\n  var cur = f ? (+props_().getProperty(\"REV\") || 0) : 0;\n  if (!req.force && (+req.base || 0) !== cur) return { ok: false, err: \"conflict\", rev: cur };\n  var rev = cur + 1;\n  var text = JSON.stringify({ rev: rev, savedAt: Date.now(), device: cut_(req.device, 40), bank: req.bank });\n  if (f) {\n    snapshotPrev_(f, !!req.force);\n    f.setContent(text);\n  } else {\n    f = DriveApp.createFile(BANK_NAME, text, MimeType.PLAIN_TEXT);\n    props_().setProperty(\"BANK_ID\", f.getId());\n  }\n  props_().setProperty(\"REV\", String(rev));\n  return { ok: true, rev: rev };\n}\n/* üzərinə yazmazdan əvvəl köhnə halın surətini saxlayır (adətən 10 dəqiqədə bir dəfə; məcburi əvəzləmədə həmişə) */\nfunction snapshotPrev_(f, always) {\n  var now = Date.now();\n  if (!always && now - (+props_().getProperty(\"SNAP_T\") || 0) < SNAP_GAP) return;\n  var text = f.getBlob().getDataAsString(\"UTF-8\"), doc;\n  try { doc = JSON.parse(text); } catch (e) { return; }\n  var b = doc.bank || {};\n  var name = \"v\" + pad_(doc.rev, 5) + \"_\" + doc.savedAt + \"_\" + (b.qs ? b.qs.length : 0) + \"q_\" + (b.tests ? b.tests.length : 0) + \"t.json\";\n  folder_().createFile(name, text, MimeType.PLAIN_TEXT);\n  props_().setProperty(\"SNAP_T\", String(now));\n  var it = folder_().getFiles(), arr = [];\n  while (it.hasNext()) { var g = it.next(); arr.push({ n: g.getName(), f: g }); }\n  arr.sort(function (a, c) { return a.n < c.n ? 1 : a.n > c.n ? -1 : 0; });\n  for (var i = KEEP; i < arr.length; i++) arr[i].f.setTrashed(true);\n}\nfunction listVersions_() {\n  var it = folder_().getFiles(), out = [];\n  while (it.hasNext()) {\n    var f = it.next(), m = /^v(\\d+)_(\\d+)_(\\d+)q_(\\d+)t\\.json$/.exec(f.getName());\n    if (m) out.push({ vid: f.getId(), rev: +m[1], savedAt: +m[2], q: +m[3], t: +m[4], size: f.getSize() });\n  }\n  out.sort(function (a, b) { return b.rev - a.rev; });\n  return { ok: true, list: out };\n}\nfunction getVersion_(vid) {\n  var it = folder_().getFiles();\n  while (it.hasNext()) {\n    var f = it.next();\n    if (f.getId() === vid) {\n      var doc = JSON.parse(f.getBlob().getDataAsString(\"UTF-8\"));\n      return { ok: true, rev: doc.rev, savedAt: doc.savedAt, device: doc.device, bank: doc.bank };\n    }\n  }\n  return { ok: false, err: \"bad\" };\n}\n\n/* ---------- şagirdlər üçün yayımlanmış bank ---------- */\nfunction pubFile_() {\n  var id = props_().getProperty(\"PUB_ID\");\n  if (!id) return null;\n  try { var f = DriveApp.getFileById(id); return f.isTrashed() ? null : f; } catch (e) { return null; }\n}\n/* panel «Yayımla» basanda: bank ayrıca fayla yazılır, damğası yadda saxlanır */\nfunction publishBank_(req) {\n  var b = req.bank;\n  if (!b || typeof b !== \"object\" || !Array.isArray(b.cats) || !Array.isArray(b.qs)) return { ok: false, err: \"bad\" };\n  var prev = +props_().getProperty(\"PUB_STAMP\") || 0;\n  var stamp = +b.stamp;\n  if (!(stamp > 0)) stamp = Date.now();\n  if (stamp <= prev) stamp = prev + 1;            // saat fərqi olsa da, yeni yayım həmişə «daha yeni» sayılsın\n  b.stamp = stamp;\n  var text = JSON.stringify(b), f = pubFile_();\n  if (f) f.setContent(text);\n  else { f = DriveApp.createFile(PUB_NAME, text, MimeType.PLAIN_TEXT); props_().setProperty(\"PUB_ID\", f.getId()); }\n  props_().setProperty(\"PUB_STAMP\", String(stamp));\n  return { ok: true, stamp: stamp, q: b.qs.length, t: Array.isArray(b.tests) ? b.tests.length : 0, size: text.length };\n}\n/* şagird oxuyur: s = onun bankının damğası. Yeni yayım yoxdursa kiçik cavab qaytarılır. */\nfunction pubOut_(s) {\n  var stamp = +props_().getProperty(\"PUB_STAMP\") || 0, f = stamp ? pubFile_() : null;\n  if (!f) return out_({ ok: true, empty: true });\n  if ((+s || 0) >= stamp) return out_({ ok: true, same: true, stamp: stamp });\n  var text = f.getBlob().getDataAsString(\"UTF-8\");\n  return ContentService.createTextOutput('{\"ok\":true,\"stamp\":' + stamp + ',\"bank\":' + text + \"}\").setMimeType(ContentService.MimeType.JSON);\n}\n";
 var CL = { st: "off", msg: "", busy: false, chg: 0, again: false, t: null, rt: null, pulled: false, lastOk: 0, cf: null };
-var CR = { rows: null, st: "", msg: "", at: 0 };
+var CR = { rows: null, st: "", msg: "", at: 0, dt: {} };   // dt: təfərrüatı (sual-sual cavablar) yüklənmiş testlər
 
 function ccfg() { var c = lsGet("tarix_cloud_v1", {}); return c && typeof c === "object" ? c : {}; }
 function csetCfg(p) { var c = ccfg(); for (var k in p) c[k] = p[k]; lsSet("tarix_cloud_v1", c); return c; }
@@ -2932,23 +3167,7 @@ PA.cvrest = function (t) {
   });
 };
 
-/* ----- şagird nəticələri (Cədvəldən) ----- */
-function cloudFetchResults(force) {
-  if (!cloudOn() || CR.st === "load") return;
-  if (!force && CR.at && Date.now() - CR.at < 20000) return;
-  var c = ccfg(); CR.st = "load"; CR.at = Date.now();
-  cpost(c.url, { a: "results", p: c.pass }, 90000).then(function (r) {
-    if (r.ok) { CR.rows = r.rows || []; CR.st = "ok"; CR.msg = ""; } else { CR.st = "err"; CR.msg = cerrText(r); }
-    if (/^#\/panel\/results/.test(location.hash)) pResults();
-  });
-}
-function resAll() {
-  var seen = {}, out = [];
-  (CR.rows || []).forEach(function (r) { seen[r.id] = 1; out.push(r); });
-  getRes().forEach(function (r) { if (!seen[r.id]) out.push(r); });
-  return out.sort(function (a, b) { return (b.t || 0) - (a.t || 0); });
-}
-PA.rrefresh = function () { cloudFetchResults(true); pResults(); };
+/* ----- şagird nəticələri: 7d_pres.js modulunda (cloudFetchResults, resAll) ----- */
 
 /* ----- «Yayımla»: bank skriptə göndərilir, şagirdlər oradan oxuyur (GitHub-a data.js yükləmək lazım olmur) ----- */
 var PB = { busy: false, v: null, ping: false, err: "" };   // v: skriptin versiyası (null — hələ bilinmir, 0 — yoxlana bilmədi)
@@ -2993,7 +3212,7 @@ PA.pub = function () {
       W.stamp = b.stamp; W.pubRev = rev0; delete W.note; wPersist();   // yayım zamanı yeni dəyişiklik edilibsə, W.rev fərqli qalır → «yayımlanmamış» göstərilir
       pubSave(c.url, b.stamp, b);                                        // bu cihazda şagird görünüşü də dərhal yeni olsun
       csetCfg({ pubAt: Date.now(), pubQ: r.q, pubT: r.t });
-      PB.v = 2; cloudChanged();
+      PB.v = Math.max(PB.v || 0, 2); cloudChanged();
       toast("Yayımlandı. Şagirdlər bir neçə saniyədən sonra görəcək");
     } else {
       if (r.err === "bad") { PB.v = 1; r.err = "old"; }
@@ -3032,6 +3251,670 @@ function pubCard() {
   }
   return h + "</div>";
 }
+
+/* ===== 7d. MÜƏLLİM PANELİ: Nəticələr (Testportal quruluşunda) — ümumi hissə, testlər siyahısı, test məlumatı, monitorinq, nəticələr cədvəli ===== */
+var RS = { tid: "", pg: "info", dr: "all", d1: "", d2: "", sort: "end", dir: -1, page: 0, per: 20, q: "", okf: "", sel: {}, open: {}, aonly: false, tm: null, tcols: null,
+  live: { rows: null, st: "", at: 0, msg: "" }, codes: { rows: null, st: "", at: 0, msg: "", tid: "" } };
+var RPAGES = [["monitor", "pulse", "Şagirdlərin monitorinqi"], ["table", "table", "Nəticələr cədvəli"], ["sheet", "file", "Test vərəqlərinin baxışı"], ["answers", "list", "Cavabların baxışı"], ["stats", "stats", "Statistika"], ["codes", "key", "İstifadə olunmamış kodlar"]];
+var RTITLE = { info: "Test məlumatı", monitor: "Şagirdlərin monitorinqi", table: "Nəticələr cədvəli", sheet: "Test vərəqlərinin baxışı", answers: "Cavabların baxışı", stats: "Statistika", codes: "İstifadə olunmamış kodlar" };
+var RCATC = ["#d9468f", "#e27d1a", "#2a9d5c", "#2f6bdc", "#7c4fd6", "#0e8a94", "#b8720b", "#d03a53"];
+var RC = null;   // resAll() keşi: hər çəkilişdə təkrar hesablanmasın
+function resC() { return RC || (RC = resAll()); }
+function resInv() { RC = null; }
+function fdur(s) { s = Math.max(0, Math.round(s || 0)); var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60); return (h ? h + ":" + p2(m) : p2(m)) + ":" + p2(s % 60); }
+function fhm(t) { var d = new Date(t); return p2(d.getHours()) + ":" + p2(d.getMinutes()); }
+function rurl(page, extra) { return "#/panel/results/" + encodeURIComponent(RS.tid) + (page && page !== "info" ? "/" + page : "") + (extra || ""); }
+function inRes() { return /^#\/panel\/results/.test(location.hash); }
+
+/* ----- məlumat qatı: buluddan (Cədvəl) və bu cihazdan nəticələr ----- */
+function cloudFetchResults(force, tid) {
+  if (!cloudOn() || CR.st === "load") return;
+  var now = Date.now(), fresh = CR.at && now - CR.at < 20000;
+  if (!force && fresh && (CR.st === "err" || !tid || CR.dt[tid])) return;
+  var c = ccfg(), req = { a: "results", p: c.pass };
+  if (tid) { req.tid = tid; req.det = 1; }
+  CR.st = "load"; CR.at = now;
+  cpost(c.url, req, 90000).then(function (r) {
+    if (r.ok) {
+      var keep = {}; (CR.rows || []).forEach(function (x) { if (x.qd) keep[x.id] = x.qd; });
+      CR.rows = (r.rows || []).map(function (x) { if (!x.qd && keep[x.id]) x.qd = keep[x.id]; return x; });
+      CR.st = "ok"; CR.msg = ""; if (tid) CR.dt[tid] = Date.now();
+    } else { CR.st = "err"; CR.msg = cerrText(r); }
+    resInv();
+    if (inRes()) resRefresh();
+  });
+}
+function resAll() {
+  var seen = {}, out = [], loc = {}, mine = getRes();
+  mine.forEach(function (r) { loc[r.id] = r; });
+  (CR.rows || []).forEach(function (r) {
+    seen[r.id] = 1;
+    var l = loc[r.id];
+    if (l) { if (!r.qd && l.det) r.qd = l.det; if (!r.lp && l.lp) r.lp = l.lp; }
+    out.push(r);
+  });
+  mine.forEach(function (r) { if (!seen[r.id]) { if (r.det && !r.qd) r.qd = r.det; out.push(r); } });
+  return out.sort(function (a, b) { return (b.t || 0) - (a.t || 0); });
+}
+function resLive(force) {
+  if (!cloudOn()) return;
+  var L = RS.live;
+  if (L.st === "load" || (!force && L.at && Date.now() - L.at < 12000)) return;
+  var c = ccfg(); L.st = "load"; L.at = Date.now();
+  cpost(c.url, { a: "live", p: c.pass }, 60000).then(function (r) {
+    if (r.ok) { L.rows = r.rows || []; L.st = "ok"; L.msg = ""; } else { L.st = "err"; L.msg = r.err === "bad" ? "old" : cerrText(r); }
+    if (inRes()) resRefresh();
+  });
+}
+/* hazırkı səhifənin lazım olan məlumatını yüklətdirir */
+function resEnsure(force) {
+  if (!cloudOn()) return;
+  var need = RS.tid && ["table", "sheet", "answers", "stats"].indexOf(RS.pg) >= 0;
+  cloudFetchResults(force, need ? RS.tid : "");
+  if (RS.tid && (RS.pg === "monitor" || RS.pg === "info")) resLive(force);
+}
+function resRefresh() {
+  if (!RS.tid) { if (/^#\/panel\/results\/?$/.test(location.hash)) pResList(); return; }
+  if (inRes()) { resPaint(); resEnsure(false); }
+}
+function scriptOld() { return cloudOn() && PB.v != null && PB.v > 0 && PB.v < 3; }
+function oldNote(what) {
+  return '<div class="pwarn">' + ico("warn", 20) + "<div><b>Skriptiniz köhnə versiyadadır.</b> " + what + ' üçün skripti bir dəfə yeniləmək lazımdır. <a href="#/panel/settings">Yayımla və ayarlar → Skriptin yenilənməsi</a>.</div></div>';
+}
+
+/* ----- test üzrə qruplaşdırma ----- */
+function resGroups() {
+  var g = {}, order = [];
+  W.tests.forEach(function (t) { g[t.id] = { id: t.id, name: t.name || "Adsız test", t: t, rows: [] }; order.push(t.id); });
+  resC().forEach(function (r) {
+    var k = r.tid || "_";
+    if (!g[k]) { g[k] = { id: k, name: r.tn || "Silinmiş test", t: null, rows: [] }; order.push(k); }
+    g[k].rows.push(r);
+  });
+  return { g: g, order: order };
+}
+function rAvg(rows) { return rows.length ? Math.round(rows.reduce(function (s, r) { return s + (r.pc || 0); }, 0) / rows.length) : 0; }
+function rRange() {
+  var now = new Date(), t0 = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime(), D = 86400000;
+  if (RS.dr === "today") return [t0, Infinity];
+  if (RS.dr === "7") return [t0 - 6 * D, Infinity];
+  if (RS.dr === "30") return [t0 - 29 * D, Infinity];
+  if (RS.dr === "custom") return [RS.d1 ? new Date(RS.d1 + "T00:00:00").getTime() : 0, RS.d2 ? new Date(RS.d2 + "T23:59:59").getTime() : Infinity];
+  return [0, Infinity];
+}
+function rAll(tid) { return resC().filter(function (r) { return (r.tid || "_") === tid; }); }   // bütün tarixlər
+function rDated(tid) { var g = rRange(); return rAll(tid).filter(function (r) { return r.t >= g[0] && r.t <= g[1]; }); }
+
+/* ----- «Nəticələr»: testlər siyahısı ----- */
+function resInfo() {
+  if (!cloudOn()) return '<div class="pinfo">' + ico("info", 20) + '<div>Burada yalnız <b>bu cihazda</b> (bu brauzerdə) verilmiş testlərin nəticələri görünür. Bütün şagirdlərin nəticələrini, monitorinqi və giriş kodlarını görmək üçün <a href="#/panel/settings">Google bulud saxlamanı qoşun</a>.</div></div>';
+  return '<div class="pinfo">' + ico("cloud", 20) + "<div>Bütün şagirdlərin nəticələri Google Cədvəldən yüklənir" + (CR.st === "load" ? " (yenilənir…)" : CR.st === "ok" ? " (son yeniləmə: " + fdate(CR.at, true) + ")" : "") + ". " + (CR.st === "err" ? "<b>Yüklənmədi: " + esc(CR.msg) + ".</b> " : "") + "Şagird nəticəsi bitirən kimi Cədvələ yazılır.</div></div>";
+}
+function pResList() {
+  var G = resGroups(), items = G.order.map(function (k) { return G.g[k]; });
+  items.sort(function (a, b) { var la = a.rows.length ? a.rows[0].t : 0, lb = b.rows.length ? b.rows[0].t : 0; return lb - la || (a.name > b.name ? 1 : -1); });
+  var h = pHead("Nəticələr", cloudOn() ? '<button class="pbtn" data-p="rrefresh">' + ico("refresh", 18) + "Yenilə</button>" : "") + resInfo();
+  if (!items.length) h += '<div class="pempty">' + ico("chart", 30) + '<p>Hələ test yoxdur. Əvvəlcə <a href="#/panel/tests">test yaradın</a>.</p></div>';
+  else {
+    h += '<p class="meta" style="margin:0 0 10px">Testi seçin: sol menyuda monitorinq, cədvəl, test vərəqləri, cavablar, statistika və giriş kodları açılacaq.</p><div class="rtl">';
+    items.forEach(function (x) {
+      var n = x.rows.length, ok = x.rows.filter(function (r) { return r.ok; }).length, st = x.t ? (x.t.pub === false ? ["off", "Bağlı"] : ["on", "Açıq"]) : ["off", "Silinib"];
+      h += '<a class="rtest' + (n ? "" : " rnone") + '" href="#/panel/results/' + encodeURIComponent(x.id) + '"><span class="rti">' + ico("file", 20) + '</span><span class="rtb"><b>' + esc(x.name) + '</b><span class="meta">' + (n ? "Son nəticə: " + fdate(x.rows[0].t, true) : "Hələ nəticə yoxdur") + "</span></span>" +
+        '<span class="rtn"><b>' + n + "</b><small>nəticə</small></span>" + '<span class="rtn"><b>' + (n ? rAvg(x.rows) + "%" : "—") + "</b><small>orta</small></span>" + '<span class="rtn"><b>' + (n ? Math.round(ok / n * 100) + "%" : "—") + "</b><small>keçən</small></span>" +
+        '<span class="rst ' + st[0] + '">' + st[1] + "</span>" + ico("chev", 18) + "</a>";
+    });
+    h += "</div>";
+    if (getRes().length) h += '<p style="margin-top:18px"><button class="pbtn sm danger" data-p="rclear">Bu cihazdakı nəticə nüsxələrini təmizlə</button></p>';
+  }
+  pset(h);
+}
+PA.rrefresh = function () { CR.dt = {}; resInv(); resEnsure(true); resLive(true); if (RS.tid && RS.pg === "codes") resCodes(true); if (RS.tid) resPaint(); else pResList(); };
+PA.rclear = function () {
+  ask("Nəticə nüsxələri silinsin?", "Bu cihazda (bu brauzerdə) saxlanılan test nəticələri silinəcək. Google Cədvəldəki nəticələr silinmir. Əvvəlcə cədvəldən CSV yükləməyi məsləhət görürük.", "Sil", function () { lsSet("tarix_res_v1", []); resInv(); toast("Silindi"); if (RS.tid) resPaint(); else pResList(); }, true);
+};
+
+/* ----- test səhifəsinin çərçivəsi: sol menyu + başlıq + alətlər paneli ----- */
+function pRes(tid, page) {
+  clearInterval(RS.tm); RS.tm = null; resInv();
+  if (!tid) { RS.tid = ""; $("pmain").className = "pmain"; if (cloudOn()) cloudFetchResults(false, ""); return pResList(); }
+  var G = resGroups(), g = G.g[tid];
+  $("pmain").className = "pmain wide";
+  if (!g) return pset(pHead("Test tapılmadı", "", ["#/panel/results", "Nəticələr"]) + '<div class="pempty"><p>Bu test mövcud deyil.</p></div>');
+  if (!RTITLE[page]) page = "info";
+  if (RS.tid !== tid) { RS.tid = tid; RS.sel = {}; RS.page = 0; RS.q = ""; RS.okf = ""; RS.open = {}; RS.dr = "all"; RS.d1 = ""; RS.d2 = ""; RS.aonly = false; RS.codes.rows = null; }
+  RS.pg = page;
+  RS.rid = ((location.hash.match(/[?&]r=([^&]*)/) || [])[1] || ""); RS.rid = RS.rid ? decodeURIComponent(RS.rid) : "";
+  RS.qid = ((location.hash.match(/[?&]q=([^&]*)/) || [])[1] || ""); RS.qid = RS.qid ? decodeURIComponent(RS.qid) : "";
+  pset('<div class="rctx"><aside class="rsub" id="rsub"></aside><section class="rmain" id="rmain"><div id="rhead"></div><div id="rtool"></div><div id="rbody"></div></section></div>');
+  resPaint(); resEnsure(false);
+  if (page === "monitor") RS.tm = setInterval(function () {
+    if (!/\/results\/[^/]+\/monitor/.test(location.hash)) { clearInterval(RS.tm); RS.tm = null; return; }
+    resLive(true); cloudFetchResults(true, "");
+  }, 15000);
+}
+function rsubHTML(t, g) {
+  var open = t ? t.pub !== false : false, h = '<div class="rsub-top"><span class="rst ' + (open ? "on" : "off") + '">' + (t ? (open ? "AÇIQ" : "BAĞLI") : "SİLİNİB") + "</span></div>";
+  h += '<a class="rsl' + (RS.pg === "info" ? " on" : "") + '" href="' + rurl("info") + '">' + ico("info", 18) + "<span>Test məlumatı</span></a>";
+  if (t) h += '<a class="rsl" href="#/panel/test/' + esc(t.id) + '">' + ico("gear", 18) + "<span>Test konfiqurasiyası</span>" + ico("chev", 16) + "</a>";
+  h += '<div class="rsg">Test gedişi və nəticələr</div>';
+  RPAGES.forEach(function (x) {
+    var dis = x[0] === "codes" && !(t && t.access === "code");
+    h += '<a class="rsl' + (RS.pg === x[0] ? " on" : "") + (dis ? " dis" : "") + '" href="' + rurl(x[0]) + '"' + (dis ? ' title="Bu test kodla giriş rejimində deyil"' : "") + ">" + ico(x[1], 18) + "<span>" + x[2] + "</span>" + (x[0] === "table" && g ? "<em>" + g.rows.length + "</em>" : "") + "</a>";
+  });
+  if (t) h += '<button class="pbtn sm rsend" data-p="rclose">' + (open ? "Testi bağla" : "Testi aç") + "</button>";
+  return h;
+}
+PA.rclose = function () {
+  var t = testById(W, RS.tid); if (!t) return;
+  var open = t.pub !== false;
+  ask(open ? "Test bağlansın?" : "Test açılsın?", open ? "Şagirdlər bu testi siyahıda görməyəcək və aça bilməyəcək. Mövcud nəticələr silinmir. Dəyişiklik <b>«Yayımla»</b> basandan sonra şagirdlərə çatır." : "Test şagirdlərin siyahısında görünəcək. Dəyişiklik <b>«Yayımla»</b> basandan sonra şagirdlərə çatır.", open ? "Bağla" : "Aç", function () {
+    t.pub = !open; t.mod = Date.now(); wSave(); setPstat(); toast(open ? "Test bağlandı (yayımlayın)" : "Test açıldı (yayımlayın)"); resPaint();
+  }, open);
+};
+function rheadHTML(t, g) {
+  var acts = (t ? '<button class="pbtn" data-p="rprev">' + ico("eye", 18) + "Önizləmə</button>" : "") + '<button class="pbtn" data-p="rprint">' + ico("print", 18) + "Çap et</button>";
+  return pHead(esc(RTITLE[RS.pg]) + '<small class="rsubt">' + esc(g.name) + "</small>", acts, ["#/panel/results", "Nəticələr"]);
+}
+PA.rprev = function () { var t = testById(W, RS.tid); if (!t) return; var r = finalizeTest(t); if (r.err.length) return toast(r.err[0]); startTestPreview(r.t); };
+PA.rprint = function () { RS.open.__all = 1; resPaint(); setTimeout(function () { window.print(); }, 80); };
+function rtoolHTML() {
+  var pg = RS.pg, h = "";
+  if (pg === "table" || pg === "sheet" || pg === "answers" || pg === "stats") {
+    h += '<div class="rtoolb"><label class="inl">Tarix: <select class="psel" data-p="rdr">' + [["all", "Bütün tarixlər"], ["today", "Bu gün"], ["7", "Son 7 gün"], ["30", "Son 30 gün"], ["custom", "Seçilmiş aralıq"]].map(function (o) { return '<option value="' + o[0] + '"' + (RS.dr === o[0] ? " selected" : "") + ">" + o[1] + "</option>"; }).join("") + "</select></label>" +
+      (RS.dr === "custom" ? '<input class="pin sm" type="date" data-p="rd1" value="' + esc(RS.d1) + '" aria-label="Başlanğıc"><span class="meta">—</span><input class="pin sm" type="date" data-p="rd2" value="' + esc(RS.d2) + '" aria-label="Son">' : "") + '<span class="pspace"></span>' + asOfHTML() + "</div>";
+  } else if (pg === "monitor") h += '<div class="rtoolb"><span class="meta">Səhifə hər 15 saniyədən bir avtomatik yenilənir.</span><span class="pspace"></span>' + asOfHTML() + "</div>";
+  else if (pg === "codes" && cloudOn()) h += '<div class="rtoolb"><span class="pspace"></span>' + asOfHTML() + "</div>";
+  return h;
+}
+function asOfHTML() {
+  var at = cloudOn() ? (RS.pg === "monitor" && RS.live.at ? RS.live.at : RS.pg === "codes" && RS.codes.at ? RS.codes.at : CR.at) : Date.now();
+  var ld = CR.st === "load" || RS.live.st === "load" || (RS.pg === "codes" && RS.codes.st === "load");
+  return (at ? '<span class="meta rasof">Məlumat: ' + fhm(at) + "</span>" : "") + '<button class="pbtn sm" data-p="rrefresh">' + ico("refresh", 16) + (ld ? "Yenilənir…" : "Yenilə") + "</button>";
+}
+function resPaint() {
+  var G = resGroups(), g = G.g[RS.tid]; if (!g || !$("rsub")) return;
+  var t = g.t, fn = { info: rInfo, monitor: rMonitor, table: rTable, sheet: rSheet, answers: rAnswers, stats: rStats, codes: rCodes }[RS.pg];
+  $("rsub").innerHTML = rsubHTML(t, g);
+  $("rhead").innerHTML = rheadHTML(t, g);
+  $("rtool").innerHTML = rtoolHTML();
+  $("rbody").innerHTML = fn(t, g);
+}
+PC.rdr = function (t) { RS.dr = t.value; RS.page = 0; RS.sel = {}; resPaint(); };
+PC.rd1 = function (t) { RS.d1 = t.value; RS.page = 0; resPaint(); };
+PC.rd2 = function (t) { RS.d2 = t.value; RS.page = 0; resPaint(); };
+function rnote(noOld) {   // verilənlərin vəziyyəti haqqında qısa qeyd (yüklənir / xəta / köhnə skript)
+  if (!cloudOn()) return "";
+  if (CR.st === "load" && !CR.rows) return '<div class="pinfo">' + ico("cloud", 20) + "<div>Nəticələr Google Cədvəldən yüklənir…</div></div>";
+  if (CR.st === "err") return '<div class="perr">' + ico("warn", 20) + "<div><b>Cədvəldən yüklənmədi:</b> " + esc(CR.msg) + "</div></div>";
+  return scriptOld() && !noOld ? oldNote("Hər sualın cavabını və vaxtını görmək") : "";
+}
+
+/* ----- Test məlumatı ----- */
+function rInfo(t, g) {
+  var rows = g.rows, n = rows.length, ok = rows.filter(function (r) { return r.ok; }).length, avgT = n ? Math.round(rows.reduce(function (s, r) { return s + (r.d || 0); }, 0) / n) : 0;
+  var run = monRows(g.id).filter(function (x) { return x.st === "run"; }).length;
+  var link = t ? testLink(t.id) : "";
+  var h = rnote() + '<div class="rgrid">' +
+    '<div class="pcard"><h3>' + ico("chart", 20) + "Statistika</h3>" + (n ? '<div class="rst-in">' + ring(rAvg(rows), rAvg(rows) + "%", "orta nəticə") + '<ul class="rkv"><li><span>Keçən</span><b>' + ok + " (" + Math.round(ok / n * 100) + "%)</b></li><li><span>Keçməyən</span><b>" + (n - ok) + "</b></li><li><span>Orta vaxt</span><b>" + fdur(avgT) + "</b></li><li><span>Tamamlanıb</span><b>" + n + '</b></li></ul></div><p style="margin:10px 0 0"><a class="plink" href="' + rurl("stats") + '">Ətraflı statistika →</a></p>' : '<div class="pempty sm"><p>Hələ nəticə yoxdur.</p></div>') + "</div>" +
+    '<div class="pcard"><h3>' + ico("pulse", 20) + "Şagirdlərin monitorinqi</h3>" + (cloudOn() ? '<div class="rbig">' + (RS.live.rows ? run : RS.live.st === "load" ? "…" : "—") + "</div><p class=\"meta\">indi testi işləyən şagird</p>" + (RS.live.st === "err" ? (RS.live.msg === "old" ? '<p class="meta">Monitorinq üçün skripti yeniləyin.</p>' : '<p class="meta bad">' + esc(RS.live.msg) + "</p>") : "") : '<p class="meta">Monitorinq üçün <a href="#/panel/settings">Google bulud</a> qoşulmalıdır.</p>') + '<p style="margin:10px 0 0"><a class="plink" href="' + rurl("monitor") + '">Monitorinqi aç →</a></p></div>' +
+    '<div class="pcard rwide"><h3>' + ico("gear", 20) + "Konfiqurasiya xülasəsi</h3>" + (t ? '<ul class="rkv rkv2"><li><span>Vəziyyət</span><b>' + (t.pub !== false ? '<span class="rst on">Açıq</span>' : '<span class="rst off">Bağlı</span>') + "</b></li>" +
+      "<li><span>Giriş üsulu</span><b>" + (t.access === "code" ? "Kodla (hər şagirdə ayrıca kod)" : "Link ilə (kodsuz)") + "</b></li>" +
+      "<li><span>Suallar</span><b>" + testSize(t, W) + "</b></li><li><span>Vaxt limiti</span><b>" + (t.time ? t.time + " dəqiqə" : "yoxdur") + "</b></li><li><span>Keçid balı</span><b>" + (t.pass == null ? 50 : t.pass) + "%</b></li>" +
+      "<li><span>Cavablar</span><b>" + ({ each: "hər sualdan sonra", end: "test bitəndə", none: "göstərilmir" }[t.show || "end"]) + "</b></li></ul>" +
+      '<label class="fl">Şagird linki</label>' + (link ? '<div class="lnk"><input class="pin" readonly value="' + esc(link) + '" aria-label="Test linki"><button type="button" class="pbtn" data-p="rcopy" data-v="' + esc(link) + '">' + ico("copy", 18) + "Kopyala</button></div>" : '<p class="meta">Link üçün <a href="#/panel/settings">sayt ünvanını</a> yazın.</p>') +
+      '<p style="margin:12px 0 0"><a class="plink" href="#/panel/test/' + esc(t.id) + '">Testi redaktə et →</a></p>' : '<p class="meta">Bu test silinib. Köhnə nəticələrə baxmaq olar.</p>') + "</div></div>";
+  return h;
+}
+PA.rcopy = function (el) { copyText(el.getAttribute("data-v"), "Link kopyalandı"); };
+
+/* ----- Şagirdlərin monitorinqi ----- */
+function monRows(tid) {
+  var now = Date.now(), all = rAll(tid), by = {}, seen = {}, rows = [];
+  all.forEach(function (r) { by[r.id] = r; });
+  (RS.live.rows || []).forEach(function (l) {
+    if ((l.tid || "_") !== tid || seen[l.id]) return;
+    seen[l.id] = 1;
+    var r = by[l.id], el = now - l.t, lim = (l.lim || 0) * 60000, st = r ? "done" : el > (lim ? lim + 180000 : 7200000) ? "left" : "run";
+    rows.push({ id: l.id, nm: l.nm, t0: l.t, st: st, r: r, el: r ? (r.d || 0) * 1000 : el, lim: l.lim || 0, code: l.code });
+  });
+  all.forEach(function (r) { if (!seen[r.id]) rows.push({ id: r.id, nm: r.nm, t0: r.t - (r.d || 0) * 1000, st: "done", r: r, el: (r.d || 0) * 1000, lim: 0, code: r.code }); });
+  return rows.sort(function (a, b) { return b.t0 - a.t0; });
+}
+function rMonitor(t, g) {
+  var h = rnote(true);
+  if (!cloudOn()) return h + '<div class="pempty">' + ico("pulse", 30) + '<p>Şagirdlərin kim işləyir, kim bitirib görünməsi üçün <a href="#/panel/settings">Google bulud</a> qoşulmalıdır. Bu cihazda verilmiş testlərin nəticələri «Nəticələr cədvəli»ndə görünür.</p></div>';
+  if (RS.live.st === "err") return h + (RS.live.msg === "old" ? oldNote("Monitorinq") : '<div class="perr">' + ico("warn", 20) + "<div><b>Yüklənmədi:</b> " + esc(RS.live.msg) + "</div></div>");
+  if (!RS.live.rows) return h + '<div class="pinfo">' + ico("cloud", 20) + "<div>Yüklənir…</div></div>";
+  var rows = monRows(g.id), run = rows.filter(function (x) { return x.st === "run"; }).length, done = rows.filter(function (x) { return x.st === "done"; }).length, left = rows.filter(function (x) { return x.st === "left"; }).length;
+  h += '<div class="kpis"><div class="kpi"><b>' + run + "</b><span>indi işləyir</span></div><div class=\"kpi\"><b>" + done + "</b><span>bitirib</span></div><div class=\"kpi\"><b>" + left + "</b><span>yarımçıq qalıb</span></div></div>";
+  if (!rows.length) return h + '<div class="pempty">' + ico("pulse", 30) + "<p>Hələ heç kim bu testə başlamayıb. Şagird «Testə başla» basanda burada görünəcək.</p></div>";
+  h += '<div class="tbl-wrap"><table class="rtbl"><thead><tr><th>Şagird</th><th>Başlama</th><th>Vaxt</th><th>Vəziyyət</th><th>Nəticə</th></tr></thead><tbody>';
+  rows.slice(0, 200).forEach(function (x) {
+    var st = x.st === "run" ? '<span class="atag runt">● İşləyir</span>' : x.st === "done" ? '<span class="atag okt">Bitirib</span>' : '<span class="atag badt">Yarımçıq</span>';
+    h += "<tr" + (x.r ? ' data-p="rrow" data-id="' + esc(x.id) + '" class="rclick"' : "") + "><td>" + esc(x.nm || "—") + "</td><td>" + fdate(x.t0, true) + "</td><td>" + fdur(x.el / 1000) + (x.st === "run" && x.lim ? ' <small class="meta">/ ' + x.lim + ":00</small>" : "") + "</td><td>" + st + "</td><td>" +
+      (x.r ? '<span class="rpill ' + (x.r.ok ? "ok" : "bad") + '">' + x.r.pc + "% (" + fmtN(x.r.sc) + "/" + fmtN(x.r.mx) + ")</span>" : "—") + "</td></tr>";
+  });
+  return h + '</tbody></table></div><p class="meta" style="margin:10px 2px 0">«Yarımçıq» — şagird testə başlayıb, amma vaxt limiti (və ya 2 saat) keçdiyi halda nəticə gəlməyib. Sualın hansı nömrəsində olduğu göstərilmir: yalnız başlama və bitmə qeyd olunur.</p>';
+}
+
+/* ----- Nəticələr cədvəli ----- */
+var RCOL = {
+  nm: { t: "Şagird", v: function (r) { return esc(r.nm || "—"); }, s: function (r) { return (r.nm || "").toLocaleLowerCase("az"); } },
+  tot: { t: "Cəmi bal", v: function (r) { return '<span class="rpill ' + (r.ok ? "ok" : "bad") + '">' + r.pc + "% (" + fmtN(r.sc) + "/" + fmtN(r.mx) + ")</span>"; }, s: function (r) { return r.pc; } },
+  sc: { t: "Bal", v: function (r) { return fmtN(r.sc) + " / " + fmtN(r.mx); }, s: function (r) { return r.sc; } },
+  pc: { t: "Faiz", v: function (r) { return "<b>" + r.pc + "%</b>"; }, s: function (r) { return r.pc; } },
+  ok: { t: "Nəticə", v: function (r) { return '<span class="atag ' + (r.ok ? "okt" : "badt") + '">' + (r.ok ? "Keçdi" : "Keçmədi") + "</span>"; }, s: function (r) { return r.ok; } },
+  st: { t: "Başlama tarixi", v: function (r) { return fdate(r.t - (r.d || 0) * 1000, true); }, s: function (r) { return r.t - (r.d || 0) * 1000; } },
+  end: { t: "Bitmə tarixi", v: function (r) { return fdate(r.t, true); }, s: function (r) { return r.t; } },
+  time: { t: "Vaxt", v: function (r) { return fdur(r.d); }, s: function (r) { return r.d || 0; } },
+  lp: { t: "Səhifəni tərk etmə sayı", v: function (r) { return r.lp == null ? "—" : r.lp; }, s: function (r) { return r.lp || 0; } },
+  code: { t: "Giriş kodu", v: function (r) { return r.code ? esc(r.code) : "—"; }, s: function (r) { return r.code || ""; } }
+};
+var RCOLK = ["nm", "tot", "sc", "pc", "ok", "st", "end", "time", "lp", "code"];
+function rCols() {
+  var c = RS.tcols || lsGet("tarix_rcols_v1", null);
+  if (!Array.isArray(c)) c = ["nm", "tot", "ok", "end", "time"];
+  c = RCOLK.filter(function (k) { return c.indexOf(k) >= 0; });
+  return c.length ? c : ["nm", "tot", "ok", "end", "time"];
+}
+function rRows(tid) {
+  var q = RS.q.trim().toLocaleLowerCase("az"), col = RCOL[RS.sort] || RCOL.end;
+  var rows = rDated(tid).filter(function (r) { return (!q || (r.nm || "").toLocaleLowerCase("az").indexOf(q) >= 0) && (RS.okf === "" || String(r.ok ? 1 : 0) === RS.okf); });
+  rows.sort(function (a, b) { var x = col.s(a), y = col.s(b); return (x > y ? 1 : x < y ? -1 : 0) * RS.dir || (b.t - a.t); });
+  return rows;
+}
+function rTable(t, g) {
+  var all = rDated(g.id), h = rnote();
+  if (!g.rows.length) return h + '<div class="pempty">' + ico("table", 30) + "<p>Hələ bu testin nəticəsi yoxdur. Şagird testi bitirəndə nəticə burada görünəcək (önizləmə nəticələri yazılmır).</p></div>";
+  h += '<div class="pcard rcard"><div class="rct"><h3>' + ico("table", 20) + 'Nəticələrə baxış <em class="rcnt" id="rcnt"></em></h3><div class="rcta"><button class="pbtn sm danger" data-p="rdel" id="rdelb">Seçilənləri sil</button><button class="pbtn sm" data-p="rcols">' + ico("filter", 16) + "Cədvəl məzmunu</button></div></div>" +
+    '<div class="rfil"><input class="pin" type="search" data-p="rq" placeholder="Şagirdin adı ilə axtar…" value="' + esc(RS.q) + '" aria-label="Axtar"><select class="psel" data-p="rokf" aria-label="Nəticə"><option value="">Hamısı</option><option value="1"' + (RS.okf === "1" ? " selected" : "") + '>Keçənlər</option><option value="0"' + (RS.okf === "0" ? " selected" : "") + ">Keçməyənlər</option></select></div>" +
+    '<div id="rtabbody"></div></div>';
+  setTimeout(rTabPaint, 0);
+  return h;
+}
+function rTabPaint() {
+  var el = $("rtabbody"); if (!el || RS.pg !== "table") return;
+  var g = resGroups().g[RS.tid]; if (!g) return;
+  var rows = rRows(RS.tid), cols = rCols(), per = RS.per, pages = Math.max(1, Math.ceil(rows.length / per));
+  if (RS.page >= pages) RS.page = pages - 1;
+  var from = RS.page * per, part = rows.slice(from, from + per), h = "";
+  if ($("rcnt")) $("rcnt").textContent = "(" + rows.length + (rows.length !== g.rows.length ? " / " + g.rows.length : "") + ")";
+  var nsel = Object.keys(RS.sel).length; if ($("rdelb")) { $("rdelb").disabled = !nsel; $("rdelb").textContent = "Seçilənləri sil" + (nsel ? " (" + nsel + ")" : ""); }
+  if (!rows.length) return (el.innerHTML = '<div class="pempty sm"><p>Seçilmiş filtrə uyğun nəticə yoxdur.</p></div>');
+  var allSel = part.length && part.every(function (r) { return RS.sel[r.id]; });
+  h += '<div class="tbl-wrap"><table class="rtbl rtbl2"><thead><tr><th class="rck"><input type="checkbox" data-p="rselall"' + (allSel ? " checked" : "") + ' aria-label="Hamısını seç"></th>' +
+    cols.map(function (k) { return '<th><button class="rsort' + (RS.sort === k ? " on" : "") + '" data-p="rsort" data-k="' + k + '">' + RCOL[k].t + (RS.sort === k ? (RS.dir > 0 ? " ▲" : " ▼") : "") + "</button></th>"; }).join("") + "</tr></thead><tbody>";
+  part.forEach(function (r) {
+    h += '<tr class="rclick" data-p="rrow" data-id="' + esc(r.id) + '"><td class="rck"><input type="checkbox" data-p="rsel" data-id="' + esc(r.id) + '"' + (RS.sel[r.id] ? " checked" : "") + ' aria-label="Seç"></td>' + cols.map(function (k) { return "<td>" + RCOL[k].v(r) + "</td>"; }).join("") + "</tr>";
+  });
+  h += "</tbody></table></div>";
+  var pg = [], a = Math.max(0, RS.page - 2), b = Math.min(pages - 1, RS.page + 2);
+  for (var i = a; i <= b; i++) pg.push('<button class="rpg' + (i === RS.page ? " on" : "") + '" data-p="rpg" data-n="' + i + '">' + (i + 1) + "</button>");
+  h += '<div class="rfoot"><button class="pbtn sm" data-p="rcsv">' + ico("download", 16) + 'Nəticələri yüklə</button><span class="pspace"></span><label class="inl meta">Səhifədə: <select class="psel sm" data-p="rper">' + [10, 20, 50, 100].map(function (n) { return '<option value="' + n + '"' + (per === n ? " selected" : "") + ">" + n + "</option>"; }).join("") + "</select></label>" +
+    '<span class="meta">' + (from + 1) + " – " + (from + part.length) + " / " + rows.length + "</span>" +
+    '<span class="rpgs"><button class="rpg" data-p="rpg" data-n="0"' + (RS.page === 0 ? " disabled" : "") + ' aria-label="Birinci">«</button><button class="rpg" data-p="rpg" data-n="' + (RS.page - 1) + '"' + (RS.page === 0 ? " disabled" : "") + ' aria-label="Əvvəlki">‹</button>' + pg.join("") +
+    '<button class="rpg" data-p="rpg" data-n="' + (RS.page + 1) + '"' + (RS.page >= pages - 1 ? " disabled" : "") + ' aria-label="Növbəti">›</button><button class="rpg" data-p="rpg" data-n="' + (pages - 1) + '"' + (RS.page >= pages - 1 ? " disabled" : "") + ' aria-label="Sonuncu">»</button></span></div>';
+  el.innerHTML = h;
+}
+PI.rq = function (t) { RS.q = t.value; RS.page = 0; rTabPaint(); };
+PC.rokf = function (t) { RS.okf = t.value; RS.page = 0; rTabPaint(); };
+PC.rper = function (t) { RS.per = +t.value || 20; RS.page = 0; rTabPaint(); };
+PA.rpg = function (t) { RS.page = Math.max(0, +t.getAttribute("data-n") || 0); rTabPaint(); };
+PA.rsort = function (t) { var k = t.getAttribute("data-k"); if (RS.sort === k) RS.dir = -RS.dir; else { RS.sort = k; RS.dir = k === "nm" ? 1 : -1; } rTabPaint(); };
+PC.rsel = function (t) { var id = t.getAttribute("data-id"); if (t.checked) RS.sel[id] = 1; else delete RS.sel[id]; rTabPaint(); };
+PC.rselall = function (t) {
+  var rows = rRows(RS.tid), from = RS.page * RS.per;
+  rows.slice(from, from + RS.per).forEach(function (r) { if (t.checked) RS.sel[r.id] = 1; else delete RS.sel[r.id]; });
+  rTabPaint();
+};
+PA.rrow = function (t, e) {
+  if (e && e.target && e.target.closest && e.target.closest("input,a,button")) return;
+  location.hash = rurl("sheet", "?r=" + encodeURIComponent(t.getAttribute("data-id")));
+};
+PA.rcols = function () {
+  RS.tcols = rCols().slice();
+  var h = '<h3>Cədvəlin məzmunu</h3><p class="meta">Ən çoxu 8 sütun seçin.</p><div class="rcl">' + RCOLK.map(function (k) { return '<label class="ck"><input type="checkbox" data-p="rcolck" data-k="' + k + '"' + (RS.tcols.indexOf(k) >= 0 ? " checked" : "") + "><span>" + RCOL[k].t + "</span></label>"; }).join("") + '</div><div class="md-act"><button class="pbtn" data-act="mclose">Ləğv et</button><button class="pbtn primary" data-p="rcolok">Seç</button></div>';
+  modal(h);
+};
+PC.rcolck = function (t) {
+  var k = t.getAttribute("data-k"), i = RS.tcols.indexOf(k);
+  if (t.checked) { if (RS.tcols.length >= 8) { t.checked = false; return toast("Ən çoxu 8 sütun seçmək olar"); } if (i < 0) RS.tcols.push(k); }
+  else if (i >= 0) { if (RS.tcols.length <= 1) { t.checked = true; return toast("Ən azı 1 sütun qalmalıdır"); } RS.tcols.splice(i, 1); }
+};
+PA.rcolok = function () { RS.tcols = RCOLK.filter(function (k) { return RS.tcols.indexOf(k) >= 0; }); lsSet("tarix_rcols_v1", RS.tcols); mclose(); rTabPaint(); };
+PA.rdel = function () {
+  var ids = Object.keys(RS.sel); if (!ids.length) return;
+  ask("Seçilmiş nəticələr silinsin?", ids.length + " nəticə silinəcək" + (cloudOn() ? " (Google Cədvəldən də)" : "") + ". Geri qaytarmaq olmur.", "Sil", function () { resDelete(ids); }, true);
+};
+function resDelete(ids, after) {
+  var set = {}; ids.forEach(function (i) { set[i] = 1; });
+  var inCloud = (CR.rows || []).some(function (r) { return set[r.id]; });
+  function local() {
+    lsSet("tarix_res_v1", getRes().filter(function (r) { return !set[r.id]; })); lsSet("tarix_outbox_v1", outbox().filter(function (r) { return !set[r.id]; }));
+    if (CR.rows) CR.rows = CR.rows.filter(function (r) { return !set[r.id]; });
+    RS.sel = {}; resInv(); toast(ids.length + " nəticə silindi"); if (after) after(); else resPaint();
+  }
+  if (!inCloud || !cloudOn()) return local();
+  var c = ccfg(); toast("Silinir…");
+  cpost(c.url, { a: "delres", p: c.pass, ids: ids }, 90000).then(function (r) {
+    if (r.ok) local(); else toast(r.err === "bad" ? "Skript köhnədir: nəticələri silmək üçün skripti yeniləyin" : "Silinmədi: " + cerrText(r));
+  });
+}
+PA.rcsv = function () {
+  var rows = rRows(RS.tid), g = resGroups().g[RS.tid], qo = qOrder(RS.tid, rows), head = ["Şagird", "Test", "Bal", "Maksimum bal", "Faiz", "Nəticə", "Başlama", "Bitmə", "Vaxt (san)", "Səhifəni tərk sayı", "Giriş kodu"];
+  qo.forEach(function (x) { head.push(x.lb + " (bal)"); });
+  var data = [head].concat(rows.map(function (r) {
+    var m = qdMap(r), line = [r.nm || "", r.tn || g.name, csvNum(r.sc), csvNum(r.mx), r.pc, r.ok ? "Keçdi" : "Keçmədi", fdate(r.t - (r.d || 0) * 1000, true), fdate(r.t, true), r.d || 0, r.lp == null ? "" : r.lp, r.code || ""];
+    qo.forEach(function (x) { var e = m[x.id]; line.push(e ? csvNum(Math.round(e[1] * (e[4] == null ? 1 : e[4]) * 100) / 100) : ""); });
+    return line;
+  }));
+  download("tarix-neticeler.csv", "\uFEFF" + data.map(function (r) { return r.map(csvCell).join(";"); }).join("\r\n"), "text/csv");
+  toast("CSV faylı yükləndi");
+};
+
+/* ===== 7e. MÜƏLLİM PANELİ: Nəticələr — test vərəqləri, cavabların baxışı, statistika, giriş kodları ===== */
+
+/* ----- sual-sual təfərrüat köməkçiləri (hər nəticədə: [sual id, düzgünlük 0..1, cavab, vaxt (san), maksimum bal]) ----- */
+function qdMap(r) {
+  if (r._m && r._mq === r.qd) return r._m;
+  var m = {}; (r.qd || []).forEach(function (e) { if (e && e[0]) m[e[0]] = e; });
+  r._m = m; r._mq = r.qd; return m;
+}
+function qOrder(tid) {
+  var t = testById(W, tid), out = [], seen = {}, rest = [], idx = {};
+  function add(id) { if (seen[id]) return; seen[id] = 1; out.push({ id: id, q: qById(id) || null, lb: "S" + (out.length + 1) }); }
+  if (t) (t.items || []).forEach(function (it) { if (it.q) add(it.q); });
+  rAll(tid).forEach(function (r) { (r.qd || []).forEach(function (e) { if (e && e[0] && !seen[e[0]]) { seen[e[0]] = 2; rest.push(e[0]); } }); });
+  W.qs.forEach(function (q, i) { idx[q.id] = i; });
+  rest.sort(function (a, b) { return (idx[a] == null ? 1e9 : idx[a]) - (idx[b] == null ? 1e9 : idx[b]); });
+  seen = {}; out.forEach(function (x) { seen[x.id] = 1; });
+  rest.forEach(function (id) { seen[id] = 0; add(id); });
+  return out;
+}
+function qSnip(q, n) { return q ? cut(plain(q.q) || "[şəkilli sual]", n || 90) : "Sual silinib"; }
+function catTag(q) {
+  var c = q ? catById(W, q.cat) : null; if (!c) return "";
+  var i = Math.max(0, W.cats.indexOf(c));
+  return '<span class="rcat" style="--c:' + RCATC[i % RCATC.length] + '">' + esc(c.name) + "</span>";
+}
+function qdAns(q, a) {   // saxlanılmış cavabı sualın formatına qaytarır; sual dəyişibsə null
+  if (q.type === "tf") return a === null || a === undefined ? null : !!a;
+  if (q.type === "short") return String(a == null ? "" : a);
+  if (q.type === "mc") return Array.isArray(a) ? a.filter(function (x) { return q.opts[x]; }) : [];
+  if (q.type === "order") return Array.isArray(a) && a.length === q.items.length ? a : null;
+  return Array.isArray(a) && a.length === q.pairs.length ? a : null;
+}
+function qdInst(q) { var it = { q: q }; if (q.type === "mc") it.ord = seq(q.opts.length); else if (q.type === "order") it.ord = seq(q.items.length); else if (q.type === "match") it.rord = seq(q.pairs.length); return it; }
+function qdBody(r, e, q) {   // cavabın göstərilməsi (variantlar, düzgün cavab işarələnir)
+  if (!q) return '<p class="meta">Bu sual sual bankından silinib. Yalnız bal və vaxt saxlanılıb.</p>';
+  var a = qdAns(q, e[2]), h = '<div class="qtx rtc">' + q.q + "</div>";
+  if ((q.mod || 0) > (r.t || 0)) h += '<div class="pwarn rqw">' + ico("warn", 18) + "<div>Bu sual testdən sonra dəyişdirilib, göstərilən cavab dəqiq olmaya bilər.</div></div>";
+  if (a === null && q.type !== "tf") return h + '<p class="meta">Sual dəyişdirildiyi üçün cavabı göstərmək mümkün olmadı.</p>';
+  var it = qdInst(q);
+  if (!hasAns(it, a)) h += '<p class="meta rqna">Şagird bu suala cavab verməyib.</p>';
+  if (q.type === "short") {   // qısa cavab: tam mətn görünsün (bir sətirlik sahə uzun cavabı kəsir)
+    var good = e[1] >= 1;
+    return h + (hasAns(it, a) ? '<div class="rsa ' + (good ? "ok" : "bad") + '"><span class="rsl2">Şagirdin cavabı</span><b>' + esc(a) + "</b></div>" : "") + (good ? "" : '<p class="meta" style="margin:8px 0 0">Düzgün cavab: <b>' + esc((q.answers || []).join(" / ")) + "</b></p>");
+  }
+  return h + '<div class="rqa">' + ansHTML(it, a, true) + "</div>";
+}
+function ansText(q, a) {
+  if (!q) return "";
+  if (q.type === "tf") return a === null || a === undefined ? "" : a ? "Doğru" : "Yanlış";
+  if (q.type === "short") return String(a == null ? "" : a);
+  if (q.type === "mc") return (Array.isArray(a) ? a : []).map(function (i) { return q.opts[i] ? plain(q.opts[i].h) || "[şəkil]" : ""; }).filter(Boolean).join(" | ");
+  if (q.type === "order") return Array.isArray(a) ? a.map(function (i) { return plain(q.items[i] || ""); }).join(" → ") : "";
+  return Array.isArray(a) ? q.pairs.map(function (p, i) { return plain(p.l) + " = " + (a[i] >= 0 && q.pairs[a[i]] ? q.pairs[a[i]].r : "—"); }).join(" | ") : "";
+}
+function corrText(q) {
+  if (!q) return "";
+  if (q.type === "tf") return q.tfAns ? "Doğru" : "Yanlış";
+  if (q.type === "short") return (q.answers || []).join(" / ");
+  if (q.type === "mc") return q.opts.filter(function (o) { return o.k; }).map(function (o) { return plain(o.h) || "[şəkil]"; }).join(" | ");
+  if (q.type === "order") return q.items.map(function (x) { return plain(x); }).join(" → ");
+  return q.pairs.map(function (p) { return plain(p.l) + " = " + p.r; }).join(" | ");
+}
+function scoreCls(f) { return f >= 1 ? "ok" : f > 0 ? "mid" : "bad"; }
+function gotPts(e) { var mx = e[4] == null ? 1 : e[4]; return Math.round(e[1] * mx * 100) / 100; }
+function ptsHTML(e) { var mx = e[4] == null ? 1 : e[4]; return '<span class="rqs ' + scoreCls(e[1]) + '">' + fmtN(gotPts(e)) + "/" + fmtN(mx) + " b.</span>"; }
+function resHint(g, rows) {   // təfərrüat yoxdur: səbəbini izah edir
+  if (CR.st === "load" && cloudOn()) return '<div class="pinfo">' + ico("cloud", 20) + "<div>Sual-sual məlumat yüklənir…</div></div>";
+  if (scriptOld()) return oldNote("Hər sualın cavabını və vaxtını görmək");
+  return '<div class="pempty">' + ico("file", 30) + "<p>Bu testin nəticələrində sual-sual təfərrüat yoxdur. Təfərrüat yalnız bu yenilənmədən <b>sonra</b> verilən testlərdə saxlanılır (köhnə nəticələrdə yalnız cəmi bal var).</p></div>";
+}
+
+function navBtn(href, back, label) {   // əvvəlki/növbəti oxu; mümkün deyilsə sönük
+  var ic = back ? ico("back", 20) : '<span style="display:block;transform:rotate(180deg)">' + ico("back", 20) + "</span>";
+  return href ? '<a class="ibtn" href="' + href + '" aria-label="' + label + '" title="' + label + '">' + ic + "</a>" : '<span class="ibtn dis" aria-hidden="true">' + ic + "</span>";
+}
+
+/* ----- Test vərəqlərinin baxışı ----- */
+function rSheet(t, g) {
+  var rows = rDated(g.id), h = rnote();
+  if (!g.rows.length) return h + '<div class="pempty">' + ico("file", 30) + "<p>Hələ bu testin nəticəsi yoxdur.</p></div>";
+  if (!rows.length) return h + '<div class="pempty sm"><p>Seçilmiş tarix aralığında nəticə yoxdur.</p></div>';
+  var i = 0; if (RS.rid) { for (var k = 0; k < rows.length; k++) if (rows[k].id === RS.rid) { i = k; break; } }
+  var r = rows[i], lim = t && t.time ? t.time * 60 : 0;
+  h += '<div class="rpick"><label class="inl"><span class="meta">Şagird:</span><select class="psel" data-p="rwho" aria-label="Şagird">' + rows.map(function (x) { return '<option value="' + esc(x.id) + '"' + (x.id === r.id ? " selected" : "") + ">" + esc((x.nm || "—") + " · " + fdate(x.t, true)) + "</option>"; }).join("") + "</select></label>" +
+    navBtn(i > 0 ? rurl("sheet", "?r=" + encodeURIComponent(rows[i - 1].id)) : "", true, "Əvvəlki (daha yeni)") + navBtn(i < rows.length - 1 ? rurl("sheet", "?r=" + encodeURIComponent(rows[i + 1].id)) : "", false, "Növbəti (daha köhnə)") +
+    '<span class="pspace"></span><button class="pbtn sm" data-p="rscsv" data-id="' + esc(r.id) + '">' + ico("download", 16) + 'Yüklə</button><button class="pbtn sm danger" data-p="rsdel" data-id="' + esc(r.id) + '">' + ico("trash", 16) + "Sil</button></div>";
+  var start = r.t - (r.d || 0) * 1000, pctT = lim ? Math.min(100, Math.round((r.d || 0) / lim * 100)) : 0;
+  h += '<div class="rgrid rg3"><div class="pcard"><h3>' + ico("users", 20) + 'Şagird</h3><ul class="rkv"><li><span>Ad, soyad</span><b>' + esc(r.nm || "—") + "</b></li>" + (r.code ? "<li><span>Giriş kodu</span><b>" + esc(r.code) + "</b></li>" : "") + "<li><span>Test</span><b>" + esc(r.tn || g.name) + "</b></li></ul></div>" +
+    '<div class="pcard"><h3>' + ico("chart", 20) + 'Nəticə</h3><div class="rst-in">' + ring(r.pc, r.pc + "%", fmtN(r.sc) + "/" + fmtN(r.mx) + " b.") + '<div><span class="atag ' + (r.ok ? "okt" : "badt") + '">' + (r.ok ? "Keçdi" : "Keçmədi") + '</span><p class="meta" style="margin:8px 0 0">Test bitib · keçid balı ' + (t && t.pass != null ? t.pass : 50) + "%</p></div></div></div>" +
+    '<div class="pcard"><h3>' + ico("clock", 20) + 'Vaxt</h3><p class="rtot">' + fdur(r.d) + (lim ? '<small> / ' + fdur(lim) + "</small>" : "") + "</p>" + (lim ? '<div class="rprog"><i style="width:' + pctT + '%"></i></div>' : "") +
+    '<ul class="rkv"><li><span>Başlama</span><b>' + fhm(start) + "</b></li><li><span>Tarix</span><b>" + fdate(r.t) + "</b></li><li><span>Bitmə</span><b>" + fhm(r.t) + "</b></li>" + (r.lp != null ? "<li><span>Səhifəni tərk etmə sayı</span><b>" + r.lp + "</b></li>" : "") + "</ul></div></div>";
+  if (!r.qd || !r.qd.length) return h + resHint(g, rows);
+  var cats = {}, ord = [];
+  r.qd.forEach(function (e) {
+    var q = qById(e[0]), c = q ? catById(W, q.cat) : null, k = c ? c.id : "_";
+    if (!cats[k]) { cats[k] = { c: c, got: 0, mx: 0 }; ord.push(k); }
+    cats[k].got += gotPts(e); cats[k].mx += e[4] == null ? 1 : e[4];
+  });
+  h += '<div class="pcard"><h3>' + ico("folder", 20) + "Kateqoriya üzrə bal <em>(" + ord.length + ')</em></h3><div class="rcb">' + ord.map(function (k) {
+    var x = cats[k], p = pctOf(x.got, x.mx), ci = x.c ? Math.max(0, W.cats.indexOf(x.c)) : 0;
+    return '<div class="rcr"><span class="rcn">' + esc(x.c ? x.c.name : "Silinmiş kateqoriya") + '</span><span class="rcbar"><i style="width:' + p + "%;background:" + RCATC[ci % RCATC.length] + '"></i></span><b>' + p + "%</b><span class=\"meta\">" + fmtN(x.got) + "/" + fmtN(x.mx) + " b.</span></div>";
+  }).join("") + "</div></div>";
+  var allOpen = !!RS.open.__all;
+  h += '<div class="pcard"><div class="rct"><h3>' + ico("list", 20) + "Suallar <em>(" + r.qd.length + ')</em></h3><div class="rcta"><button class="pbtn sm" data-p="rexp" data-v="' + (allOpen ? "0" : "1") + '">' + (allOpen ? "Hamısını yığ" : "Hamısını aç") + "</button></div></div><div class=\"rql\">";
+  r.qd.forEach(function (e, n) {
+    var q = qById(e[0]), key = r.id + ":" + e[0], open = allOpen || RS.open[key];
+    h += '<div class="rq' + (open ? " open" : "") + '"><button class="rqh" data-p="rqtog" data-k="' + esc(key) + '" aria-expanded="' + (open ? "true" : "false") + '"><span class="rqn">S' + (n + 1) + '</span><span class="rqt">' + esc(qSnip(q)) + '</span><span class="rqm">' + ico("clock", 14) + fdur(e[3]).replace(/^00:/, "0:") + "</span>" + ptsHTML(e) + catTag(q) + '<span class="rqv">' + ico("chev", 18) + "</span></button>" +
+      (open ? '<div class="rqb">' + qdBody(r, e, q) + "</div>" : "") + "</div>";
+  });
+  return h + "</div></div>";
+}
+PC.rwho = function (t) { location.hash = rurl("sheet", "?r=" + encodeURIComponent(t.value)); };
+PA.rqtog = function (t) { var k = t.getAttribute("data-k"); if (RS.open[k]) delete RS.open[k]; else RS.open[k] = 1; delete RS.open.__all; keepScroll(resPaint); };
+PA.rexp = function (t) { if (t.getAttribute("data-v") === "1") RS.open.__all = 1; else RS.open = {}; keepScroll(resPaint); };
+function keepScroll(fn) { var y = window.pageYOffset; fn(); window.scrollTo(0, y); }
+PA.rsdel = function (t) {
+  var id = t.getAttribute("data-id");
+  ask("Bu nəticə silinsin?", "Şagirdin bu cəhdi nəticələrdən silinəcək. Geri qaytarmaq olmur.", "Sil", function () { resDelete([id], function () { location.hash = rurl("table"); }); }, true);
+};
+PA.rscsv = function (t) {
+  var r = resC().filter(function (x) { return x.id === t.getAttribute("data-id"); })[0]; if (!r) return;
+  var rows = [["№", "Sual", "Şagirdin cavabı", "Düzgün cavab", "Bal", "Maksimum bal", "Vaxt (san)"]];
+  (r.qd || []).forEach(function (e, n) { var q = qById(e[0]); rows.push([n + 1, q ? plain(q.q) || "[şəkilli sual]" : "Sual silinib", q ? ansText(q, qdAns(q, e[2])) : "", corrText(q), csvNum(gotPts(e)), csvNum(e[4] == null ? 1 : e[4]), e[3]]); });
+  rows.push([]); rows.push(["Şagird", r.nm || "", "", "", "Cəmi bal", csvNum(r.sc) + " / " + csvNum(r.mx), r.pc + "%"]);
+  download("test-vereqi-" + (r.nm || "sagird").replace(/[^\wƏəİıÖöÜüÇçŞşĞğ]+/g, "-").slice(0, 40) + ".csv", "\uFEFF" + rows.map(function (x) { return x.map(csvCell).join(";"); }).join("\r\n"), "text/csv");
+  toast("CSV faylı yükləndi");
+};
+
+/* ----- Cavabların baxışı ----- */
+function rAnswers(t, g) {
+  var rows = rDated(g.id), h = rnote();
+  if (!g.rows.length) return h + '<div class="pempty">' + ico("list", 30) + "<p>Hələ bu testin nəticəsi yoxdur.</p></div>";
+  var qo = qOrder(g.id);
+  if (!qo.length) return h + resHint(g, rows);
+  var list = RS.aonly ? qo.filter(function (x) { return x.q && x.q.type === "short"; }) : qo;
+  var tog = '<label class="ck rtog"><input type="checkbox" data-p="raonly"' + (RS.aonly ? " checked" : "") + "><span>Yalnız qısa cavablı (açıq) suallar</span></label>";
+  if (!list.length) return h + '<div class="rpick">' + tog + '</div><div class="pempty sm"><p>Bu testdə qısa cavablı sual yoxdur.</p></div>';
+  var cur = list[0], i = 0; list.forEach(function (x, k) { if (x.id === RS.qid) { cur = x; i = k; } });
+  var q = cur.q;
+  h += '<div class="rpick"><label class="inl"><select class="psel rqsel" data-p="rwq" aria-label="Sual">' + list.map(function (x) { return '<option value="' + esc(x.id) + '"' + (x.id === cur.id ? " selected" : "") + ">" + esc(x.lb + ". " + qSnip(x.q, 70)) + "</option>"; }).join("") + "</select></label>" +
+    navBtn(i > 0 ? rurl("answers", "?q=" + encodeURIComponent(list[i - 1].id)) : "", true, "Əvvəlki sual") + navBtn(i < list.length - 1 ? rurl("answers", "?q=" + encodeURIComponent(list[i + 1].id)) : "", false, "Növbəti sual") + tog + "</div>";
+  h += '<div class="pcard"><div class="rct"><h3>' + ico("file", 20) + esc(cur.lb) + ". " + (q ? esc(typeName(q)) : "Sual silinib") + "</h3>" + (q ? catTag(q) : "") + "</div>" +
+    (q ? '<div class="qtx rtc">' + q.q + '</div><p class="meta" style="margin:10px 0 6px"><b>Düzgün cavab:</b></p>' + (q.type === "short" ? '<div class="rchips">' + (q.answers || []).map(function (a) { return '<span class="rchip">' + esc(a) + "<small>" + fmtN(ptsOf(q)) + " b.</small></span>"; }).join("") + "</div>" + (q.cs ? '<p class="meta">Böyük/kiçik hərf fərqləndirilir.</p>' : "") : '<div class="rqa">' + ansHTML(qdInst(q), correctAns(q), true) + "</div>") +
+      '<p style="margin:10px 0 0"><a class="plink" href="#/panel/q/' + esc(q.id) + '">Sualı redaktə et →</a></p>' : '<p class="meta">Bu sual sual bankından silinib.</p>') + "</div>";
+  var got = rows.filter(function (r) { return qdMap(r)[cur.id]; });
+  var allOpen = !!RS.open.__all;
+  h += '<div class="pcard"><div class="rct"><h3>' + ico("users", 20) + "Cavablar <em>(" + got.length + ')</em></h3><div class="rcta"><button class="pbtn sm" data-p="rexp" data-v="' + (allOpen ? "0" : "1") + '">' + (allOpen ? "Hamısını yığ" : "Hamısını aç") + "</button></div></div>";
+  if (!got.length) return h + '<div class="pempty sm"><p>Seçilmiş tarix aralığında bu suala cavab verən yoxdur.</p></div></div>';
+  h += '<div class="rql">';
+  got.forEach(function (r) {
+    var e = qdMap(r)[cur.id], key = "a:" + r.id + ":" + cur.id, open = allOpen || RS.open[key];
+    h += '<div class="rq' + (open ? " open" : "") + '"><button class="rqh" data-p="rqtog" data-k="' + esc(key) + '"><span class="rqt"><b>' + esc(r.nm || "—") + "</b>" + (q && q.type === "short" && !open ? ' <span class="meta">— ' + esc(cut(String(e[2] == null ? "" : e[2]) || "(boş)", 50)) + "</span>" : "") + '</span><span class="rqm">' + ico("clock", 14) + fdur(e[3]).replace(/^00:/, "0:") + "</span>" + ptsHTML(e) + '<span class="rqv">' + ico("chev", 18) + "</span></button>" +
+      (open ? '<div class="rqb">' + qdBody(r, e, q) + "</div>" : "") + "</div>";
+  });
+  return h + "</div></div>";
+}
+function correctAns(q) {   // sualın düzgün cavabı ansHTML üçün
+  if (q.type === "mc") return q.opts.map(function (o, i) { return o.k ? i : -1; }).filter(function (i) { return i >= 0; });
+  if (q.type === "tf") return !!q.tfAns;
+  if (q.type === "short") return (q.answers || [])[0] || "";
+  return seq(q.type === "order" ? q.items.length : q.pairs.length);
+}
+PC.rwq = function (t) { location.hash = rurl("answers", "?q=" + encodeURIComponent(t.value)); };
+PC.raonly = function (t) { RS.aonly = t.checked; RS.qid = ""; resPaint(); };
+
+/* ----- Statistika ----- */
+function rBars(vals, o) {
+  o = o || {};
+  var mx = o.max || Math.max.apply(null, vals.map(function (x) { return x.v; }).concat([1]));
+  return '<div class="rbars' + (o.fit ? " fit" : "") + '" role="img" aria-label="' + esc(o.label || "Diaqram") + '">' + vals.map(function (x) {
+    return '<div class="rbar" title="' + esc(x.tip || x.lb) + '"><span class="rbv">' + esc(x.top == null ? "" : x.top) + '</span><span class="rba"><i class="' + (x.cls || "") + '" style="height:' + Math.max(x.v > 0 ? 2 : 0, Math.round(x.v / mx * 100)) + '%"></i></span><span class="rbl">' + (x.sh != null ? '<b class="rbf">' + esc(x.lb) + '</b><b class="rbs">' + esc(x.sh) + "</b>" : esc(x.lb)) + "</span></div>";
+  }).join("") + "</div>";
+}
+function rStats(t, g) {
+  var rows = rDated(g.id), n = rows.length, h = rnote();
+  if (!g.rows.length) return h + '<div class="pempty">' + ico("stats", 30) + "<p>Hələ bu testin nəticəsi yoxdur.</p></div>";
+  if (!n) return h + '<div class="pempty sm"><p>Seçilmiş tarix aralığında nəticə yoxdur.</p></div>';
+  var ok = rows.filter(function (r) { return r.ok; }).length, passPc = Math.round(ok / n * 100), pass = t && t.pass != null ? t.pass : 50;
+  var bins = []; for (var b = 0; b < 10; b++) bins.push(0);
+  rows.forEach(function (r) { bins[Math.min(9, Math.floor((r.pc || 0) / 10))]++; });
+  h += '<div class="rgrid">' +
+    '<div class="pcard"><h3>' + ico("check", 20) + 'Testdən keçmə faizi</h3><div class="rst-in">' + ring(passPc, passPc + "%", "keçib") + '<ul class="rkv"><li><span>Keçən</span><b>' + ok + "</b></li><li><span>Keçməyən</span><b>" + (n - ok) + "</b></li><li><span>Cəmi</span><b>" + n + "</b></li><li><span>Keçid balı</span><b>" + pass + "%</b></li><li><span>Orta nəticə</span><b>" + rAvg(rows) + "%</b></li></ul></div></div>" +
+    '<div class="pcard"><h3>' + ico("stats", 20) + "Nəticələrin bölgüsü</h3>" + rBars(bins.map(function (c, i) { return { lb: String(i * 10), top: c || "", v: c, tip: i * 10 + (i === 9 ? "–100" : "–" + (i * 10 + 9)) + "%: " + c + " şagird" }; }), { label: "Nəticələrin bölgüsü (faiz aralıqları üzrə şagird sayı)", fit: true }) + '<p class="meta rax">Faiz (hər sütun 10 faizlik aralıqdır) · şagird sayı</p></div>';
+  var qo = qOrder(g.id), qs = [];
+  qo.forEach(function (x) {
+    var c = 0, f = 0, s = 0;
+    rows.forEach(function (r) { var e = qdMap(r)[x.id]; if (e) { c++; f += e[1]; s += e[3] || 0; } });
+    if (c) qs.push({ x: x, c: c, pc: Math.round(f / c * 100), sec: Math.round(s / c) });
+  });
+  if (!qs.length) return h + "</div>" + resHint(g, rows);
+  var mxT = Math.max.apply(null, qs.map(function (z) { return z.sec; }).concat([1]));
+  h += '<div class="pcard rwide"><h3>' + ico("clock", 20) + "Hər suala orta vaxt</h3>" + rBars(qs.map(function (z) { return { lb: z.x.lb.replace("S", ""), top: z.sec ? fdur(z.sec).replace(/^00:/, "0:") : "", v: z.sec, cls: "tm", tip: z.x.lb + ": orta " + fdur(z.sec) + " (" + z.c + " cavab)" }; }), { max: mxT, label: "Hər suala orta cavab vaxtı" }) + '<p class="meta rax">Sual nömrəsi (x) · orta vaxt, dəq:san (y)</p></div>';
+  var easy = [], mid = [], hard = [];
+  qs.forEach(function (z) { (z.pc >= 70 ? easy : z.pc >= 40 ? mid : hard).push(z.x.lb); });
+  h += '<div class="pcard rwide"><h3>' + ico("chart", 20) + "Suallar üzrə orta nəticə</h3>" + rBars(qs.map(function (z) { return { lb: z.x.lb.replace("S", ""), top: z.pc + "%", v: z.pc, cls: z.pc >= 70 ? "easy" : z.pc >= 40 ? "mid" : "hard", tip: z.x.lb + ": " + z.pc + "% (" + z.c + " cavab)" }; }), { max: 100, label: "Suallar üzrə orta nəticə" }) +
+    '<ul class="rleg"><li><i class="easy"></i><b>Asan</b> (70% və yuxarı): ' + (easy.join(", ") || "—") + '</li><li><i class="mid"></i><b>Orta</b> (40–69%): ' + (mid.join(", ") || "—") + '</li><li><i class="hard"></i><b>Çətin</b> (40%-dən aşağı): ' + (hard.join(", ") || "—") + "</li></ul></div>";
+  var dq = qs.filter(function (z) { return z.x.id === RS.dq; })[0] || qs[0], di = qs.indexOf(dq);
+  h += '<div class="pcard rwide"><h3>' + ico("list", 20) + "Cavabların bölgüsü</h3>" +
+    '<div class="rpick"><label class="inl"><select class="psel rqsel" data-p="rdq" aria-label="Sual">' + qs.map(function (z) { return '<option value="' + esc(z.x.id) + '"' + (z === dq ? " selected" : "") + ">" + esc(z.x.lb + ". " + qSnip(z.x.q, 70)) + "</option>"; }).join("") + "</select></label>" +
+    '<button class="ibtn" data-p="rdqn" data-d="-1"' + (di <= 0 ? " disabled" : "") + ' aria-label="Əvvəlki sual">' + ico("back", 20) + '</button><button class="ibtn" data-p="rdqn" data-d="1"' + (di >= qs.length - 1 ? " disabled" : "") + ' aria-label="Növbəti sual"><span style="display:block;transform:rotate(180deg)">' + ico("back", 20) + "</span></button>" +
+    '<a class="plink" href="' + rurl("answers", "?q=" + encodeURIComponent(dq.x.id)) + '">Hamısına bax →</a></div>' + distHTML(dq.x, rows) + "</div>";
+  return h + "</div>";
+}
+PC.rdq = function (t) { RS.dq = t.value; resPaint(); };
+PA.rdqn = function (t) {
+  var rows = rDated(RS.tid), ids = qOrder(RS.tid).filter(function (x) { return rows.some(function (r) { return qdMap(r)[x.id]; }); }).map(function (x) { return x.id; });
+  var i = Math.max(0, ids.indexOf(RS.dq)) + (+t.getAttribute("data-d") || 0); if (i >= 0 && i < ids.length) { RS.dq = ids[i]; keepScroll(resPaint); }
+};
+function distHTML(x, rows) {   // bir sualın cavab bölgüsü
+  var q = x.q, es = [];
+  rows.forEach(function (r) { var e = qdMap(r)[x.id]; if (e) es.push(e); });
+  var n = es.length;
+  if (!q) return '<p class="meta">Bu sual sual bankından silinib: bölgü göstərilmir.</p>';
+  function row(txt, c, ok, extra) { var p = n ? Math.round(c / n * 100) : 0; return '<div class="rdr' + (ok ? " ok" : "") + '"><span class="rdb"><i style="width:' + p + '%"></i></span><b class="rdp">' + p + '%</b><span class="rdt">' + txt + (extra || "") + '</span><span class="meta rdc">' + c + "</span></div>"; }
+  var h = '<div class="qtx rtc rdq">' + q.q + '</div><p class="meta" style="margin:0 0 8px">' + n + " cavab · bu suala düzgün cavab: <b>" + Math.round(es.reduce(function (s, e) { return s + e[1]; }, 0) / (n || 1) * 100) + "%</b></p>";
+  if (q.type === "mc") {
+    var cnt = q.opts.map(function () { return 0; }), none = 0;
+    es.forEach(function (e) { var a = qdAns(q, e[2]) || []; if (!a.length) none++; a.forEach(function (i) { cnt[i]++; }); });
+    q.opts.forEach(function (o, i) { h += row('<span class="lt">' + L.charAt(i) + "</span> " + (o.h || "[şəkil]"), cnt[i], o.k, o.k ? ' <span class="atag okt">düzgün</span>' : ""); });
+    h += row("Cavab seçilməyib", none, false);
+  } else if (q.type === "tf") {
+    var c = [0, 0, 0]; es.forEach(function (e) { var a = qdAns(q, e[2]); c[a === null ? 2 : a ? 0 : 1]++; });
+    h += row("Doğru", c[0], q.tfAns === true, q.tfAns === true ? ' <span class="atag okt">düzgün</span>' : "") + row("Yanlış", c[1], q.tfAns === false, q.tfAns === false ? ' <span class="atag okt">düzgün</span>' : "") + row("Cavab seçilməyib", c[2], false);
+  } else if (q.type === "short") {
+    var m = {}, key = []; es.forEach(function (e) { var s = String(e[2] == null ? "" : e[2]).replace(/\s+/g, " ").trim(), k = s.toLocaleLowerCase("az"); if (!m[k]) { m[k] = { s: s, c: 0, ok: e[1] >= 1 }; key.push(k); } m[k].c++; });
+    key.sort(function (a, b) { return m[b].c - m[a].c; });
+    key.slice(0, 12).forEach(function (k) { h += row(m[k].s ? esc(m[k].s) : "<i>Cavab yazılmayıb</i>", m[k].c, m[k].ok, m[k].ok ? ' <span class="atag okt">düzgün</span>' : ""); });
+    if (key.length > 12) h += '<p class="meta">Daha çox yayılmış 12 cavab göstərilir (cəmi ' + key.length + " fərqli cavab).</p>";
+  } else if (q.type === "order") {
+    var full = 0, part = 0, zero = 0; es.forEach(function (e) { if (e[1] >= 1) full++; else if (e[1] > 0) part++; else zero++; });
+    h += row("Ardıcıllıq tam düzgün", full, true) + row("Qismən düzgün", part, false) + row("Heç biri düzgün deyil", zero, false);
+  } else {
+    q.pairs.forEach(function (p, i) { var ok = 0; es.forEach(function (e) { var a = qdAns(q, e[2]); if (a && a[i] === i) ok++; }); h += row(esc(plain(p.l) + " = " + p.r) + " (düzgün seçənlər)", ok, true); });
+  }
+  return h;
+}
+
+/* ----- İstifadə olunmamış kodlar (kodla giriş rejimi) ----- */
+function resCodes(force) {
+  if (!cloudOn()) return;
+  var C = RS.codes;
+  if (C.st === "load" || (!force && C.tid === RS.tid && C.at && Date.now() - C.at < 20000 && (C.rows || C.st === "err"))) return;
+  var c = ccfg(); C.st = "load"; C.at = Date.now(); C.tid = RS.tid;
+  cpost(c.url, { a: "codes", p: c.pass, tid: RS.tid }, 60000).then(function (r) {
+    if (r.ok) { C.rows = r.rows || []; C.st = "ok"; C.msg = ""; } else { C.st = "err"; C.msg = r.err === "bad" ? "old" : cerrText(r); }
+    if (inRes() && RS.pg === "codes") resPaint();
+  });
+}
+function codeFmt(c) { return c.length > 4 ? c.slice(0, 4) + "-" + c.slice(4) : c; }
+function rCodes(t, g) {
+  if (!t) return '<div class="pempty sm"><p>Test silinib.</p></div>';
+  var h = "";
+  if (!cloudOn()) return '<div class="pempty">' + ico("key", 30) + '<p>Giriş kodları üçün <a href="#/panel/settings">Google bulud</a> qoşulmalıdır: kodlar Google Cədvəldə saxlanılır və hər kod yalnız bir dəfə işləyir.</p></div>';
+  if (t.access !== "code") {
+    return '<div class="pcard"><h3>' + ico("key", 20) + 'Bu test kodla giriş rejimində deyil</h3><p>İndi hər kəs şagird linkindən testə girə bilər. <b>Kodla giriş</b> seçsəniz, şagird adını yazdıqdan sonra sizin verdiyiniz <b>birdəfəlik kodu</b> da yazmalı olur: kod bir şagirdə işləyir, istifadə olunandan sonra başqası ondan istifadə edə bilməz.</p>' +
+      '<button class="pbtn primary" data-p="caccess" data-v="code">' + ico("key", 18) + "Kodla girişi aç</button>" + '<p class="meta" style="margin:12px 0 0">Qeyd: dəyişiklik şagirdlərə <b>«Yayımla»</b> basandan sonra çatır. Kod rejimi təsadüfi girişi dayandırır; texniki bilikli şagirdi dayandırmaq üçün nəzərdə tutulmayıb.</p></div>';
+  }
+  resCodes(false);
+  var C = RS.codes, un = (C.rows || []).filter(function (x) { return !x.used; }), us = (C.rows || []).filter(function (x) { return x.used; });
+  h += (scriptOld() ? oldNote("Giriş kodları") : "") + '<div class="pcard"><div class="rct"><h3>' + ico("key", 20) + 'Kodla giriş aktivdir</h3><div class="rcta"><button class="pbtn sm" data-p="caccess" data-v="link">Kodla girişi söndür</button></div></div>' +
+    '<p class="meta" style="margin-top:0">Dəyişiklik şagirdlərə <b>«Yayımla»</b> basandan sonra çatır. Aşağıda kod yaradın və şagirdlərə paylayın: hər kod bir dəfə işləyir.</p>' +
+    '<div class="cgen"><label class="inl">Kod sayı: <input class="pin sm" id="cn" type="number" min="1" max="300" value="30"></label><button class="pbtn primary" data-p="cgen">' + ico("plus", 18) + "Kod yarat</button></div></div>";
+  if (C.st === "err") return h + (C.msg === "old" ? oldNote("Giriş kodları") : '<div class="perr">' + ico("warn", 20) + "<div><b>Yüklənmədi:</b> " + esc(C.msg) + "</div></div>");
+  if (!C.rows) return h + '<div class="pinfo">' + ico("cloud", 20) + "<div>Kodlar yüklənir…</div></div>";
+  h += '<div class="pcard"><div class="rct"><h3>' + ico("list", 20) + "İstifadə olunmamış kodlar <em>(" + un.length + ')</em></h3><div class="rcta">' +
+    (un.length ? '<button class="pbtn sm" data-p="ccopy">' + ico("copy", 16) + 'Kopyala</button><button class="pbtn sm" data-p="cprint">' + ico("print", 16) + 'Çap et</button><button class="pbtn sm" data-p="ccsv">' + ico("download", 16) + 'CSV</button><button class="pbtn sm danger" data-p="cdelun">Sil</button>' : "") + "</div></div>";
+  h += un.length ? '<div class="rcodes">' + un.map(function (x) { return "<code>" + esc(codeFmt(x.c)) + "</code>"; }).join("") + "</div>" : '<div class="pempty sm"><p>Boş kod yoxdur. Yuxarıdan yeni kod yaradın.</p></div>';
+  h += "</div>";
+  if (us.length) h += '<div class="pcard"><h3>' + ico("check", 20) + "İstifadə olunmuş kodlar <em>(" + us.length + ')</em></h3><div class="tbl-wrap"><table class="rtbl"><thead><tr><th>Kod</th><th>Şagird</th><th>Vaxt</th></tr></thead><tbody>' + us.map(function (x) { return "<tr><td><code>" + esc(codeFmt(x.c)) + "</code></td><td>" + esc(x.nm || "—") + "</td><td>" + (x.ut ? fdate(x.ut, true) : "—") + "</td></tr>"; }).join("") + "</tbody></table></div></div>";
+  return h;
+}
+PA.caccess = function (el) {
+  var t = testById(W, RS.tid); if (!t) return;
+  t.access = el.getAttribute("data-v") === "code" ? "code" : "link"; t.mod = Date.now(); wSave(); setPstat();
+  toast(t.access === "code" ? "Kodla giriş açıldı. Yayımlamağı unutmayın." : "Kodla giriş söndürüldü. Yayımlamağı unutmayın."); resPaint();
+};
+PA.cgen = function () {
+  var n = Math.floor(+($("cn") || {}).value), t = testById(W, RS.tid), c = ccfg();
+  if (!t || !(n >= 1 && n <= 300)) return toast("Kod sayı 1-300 arasında olmalıdır");
+  toast("Kodlar yaradılır…");
+  cpost(c.url, { a: "gencodes", p: c.pass, tid: t.id, tn: t.name, n: n }, 90000).then(function (r) {
+    if (r.ok) { toast(n + " kod yaradıldı"); resCodes(true); } else toast(r.err === "bad" ? "Skript köhnədir: skripti yeniləyin" : "Yaradılmadı: " + cerrText(r));
+  });
+};
+function unusedCodes() { return (RS.codes.rows || []).filter(function (x) { return !x.used; }).map(function (x) { return x.c; }); }
+PA.ccopy = function () { copyText(unusedCodes().map(codeFmt).join("\n"), "Kodlar kopyalandı"); };
+PA.ccsv = function () {
+  var rows = [["Kod", "Status", "Şagird", "İstifadə vaxtı"]].concat((RS.codes.rows || []).map(function (x) { return [codeFmt(x.c), x.used ? "istifadə olunub" : "boş", x.nm || "", x.ut ? fdate(x.ut, true) : ""]; }));
+  download("giris-kodlari.csv", "\uFEFF" + rows.map(function (r) { return r.map(csvCell).join(";"); }).join("\r\n"), "text/csv"); toast("CSV faylı yükləndi");
+};
+PA.cprint = function () {
+  var t = testById(W, RS.tid), codes = unusedCodes(), link = t ? testLink(t.id) : "";
+  var w = window.open("", "_blank"); if (!w) return toast("Pəncərə açılmadı: brauzerin pəncərə bloklayıcısını söndürün");
+  w.document.write('<!DOCTYPE html><html lang="az"><head><meta charset="utf-8"><title>Giriş kodları</title><style>body{font:16px system-ui,Arial,sans-serif;margin:24px}h1{font-size:20px;margin:0 0 4px}p{margin:0 0 14px;color:#444}.g{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.c{border:1.5px dashed #888;border-radius:8px;padding:14px 8px;text-align:center;font:700 20px ui-monospace,Consolas,monospace;letter-spacing:.08em}@media print{.c{break-inside:avoid}}</style></head><body><h1>' + esc(t ? t.name : "Test") + "</h1><p>" + (link ? "Link: " + esc(link) + " · " : "") + 'Hər kod yalnız bir dəfə işləyir.</p><div class="g">' + codes.map(function (c) { return '<div class="c">' + esc(codeFmt(c)) + "</div>"; }).join("") + "</div></body></html>");
+  w.document.close(); w.focus(); setTimeout(function () { try { w.print(); } catch (e) {} }, 400);
+};
+PA.cdelun = function () {
+  var n = unusedCodes().length; if (!n) return;
+  ask("Boş kodlar silinsin?", n + " istifadə olunmamış kod silinəcək. İstifadə olunmuşlar qalır.", "Sil", function () {
+    var c = ccfg();
+    cpost(c.url, { a: "delcodes", p: c.pass, tid: RS.tid }, 90000).then(function (r) { if (r.ok) { toast((r.n || 0) + " kod silindi"); resCodes(true); } else toast("Silinmədi: " + cerrText(r)); });
+  }, true);
+};
 
 /* ===== 8. YÖNLƏNDİRMƏ və BAŞLATMA ===== */
 var inPanel = false;
@@ -3072,7 +3955,7 @@ function studentClick(e) {
       var inp = $("nm"), nm = inp ? inp.value.trim() : "", tt = testById(BK, t.getAttribute("data-id"));
       if (!nm) { toast("Ad və soyadınızı yazın"); if (inp) inp.focus(); break; }
       lsSet("tarix_user_v1", { name: nm });
-      if (tt) startTestRun(tt, nm);
+      if (tt) startTestRun(tt, nm, $("kd") ? $("kd").value : "", t);
       break;
     }
     default: gameClick(a, t);
