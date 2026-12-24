@@ -234,6 +234,12 @@ select.slc{width:100%;min-height:46px;padding:8px 10px;border:1.5px solid var(--
 
 .sinh{font-size:12.5px;font-weight:750;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:20px 4px 8px}
 
+/* açıq cavab (esse), maksimum bal */
+.qmax{margin-top:8px;font-size:13.5px;color:var(--muted);font-weight:500}
+.qmax b{color:var(--ink)}
+.inp.essay{min-height:150px;resize:vertical;line-height:1.5}
+.ecnt{text-align:right;margin:6px 2px 0}
+
 /* ===== RƏNG SXEMİ: şagird səhifələri =====
    Vurğu rəngi dəyişənlərlə verilir: --ac (ikon, xətt), --acb (düymə fonu, ağ yazı ilə ≥4.5:1), --acs (yumşaq fon), --aci (tünd mətn).
    .k0–.k5 sinfi və ya #app[data-k] atributu onları təyin edir. Rəngsiz yerdə mavi işləyir. */
@@ -721,6 +727,12 @@ textarea.pin{min-height:70px;resize:vertical}
 .lvsum{margin-top:6px;font-size:13px;font-weight:600;color:var(--muted)}
 .lvsum b{color:var(--ink)}
 
+/* bal parametrləri */
+.stg{margin-top:12px;padding-top:6px}
+.stg .ck{align-items:flex-start}
+.stg .ck input{margin-top:2px}
+.stg .ck small{display:block;color:var(--muted);font-weight:400}
+
 /* ===== RƏNG SXEMİ: müəllim paneli (yüngül toxunuş) ===== */
 .ptop:before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#12294a 0,#2155c4 30%,#0e8a94 62%,#c98a1b 100%)}
 .pbtn.primary{background:linear-gradient(180deg,#2a62d6,#1f4fb5);border-color:#1f4fb5;box-shadow:0 1px 3px rgba(33,85,196,.35)}
@@ -871,6 +883,22 @@ a.kpi:nth-child(4){border-top-color:#2a9d5c}a.kpi:nth-child(4) b{color:#146035}
 .rsa b{font-weight:700;color:var(--ink);font-size:16px;white-space:pre-wrap;overflow-wrap:anywhere}
 .rsl2{font-size:11.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
 .pwarn.rqw{margin:10px 0 0}
+/* müəllimin balı düzəltməsi */
+.rqs{display:inline-flex;align-items:center;gap:5px}
+.adjb{display:inline-flex;align-items:center;font-style:normal;color:var(--blue);line-height:1;vertical-align:middle}
+.adjb.pendb{font-size:12px;font-weight:700;color:#7a4b00;background:var(--gold-soft);border-radius:999px;padding:2px 9px;margin-left:6px;white-space:nowrap}
+.rpill+.adjb{margin-left:6px}
+.adjp{margin-top:14px;padding:12px 14px;border:1.5px dashed #c8d4ea;border-radius:12px;background:#f8faff}
+.adjp.on{border-style:solid;border-color:#bfd0f5;background:var(--blue-soft)}
+.adjh{display:flex;align-items:center;flex-wrap:wrap;gap:8px;color:var(--navy);margin-bottom:6px}
+.adjh .ic{color:var(--blue)}
+.adjref{margin:2px 0 8px;overflow-wrap:anywhere}
+.adjr{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
+.adjin{display:inline-flex;align-items:center;gap:6px;margin:0}
+.adjin .pin.sm{width:84px;min-height:38px;padding:5px 8px;text-align:center;font-weight:800}
+.adjr .pbtn{display:inline-flex;align-items:center;gap:5px}
+.adjnote{margin:10px 0 0}
+.essaytx{font-weight:600}
 .rchips{display:flex;flex-wrap:wrap;gap:8px}
 .rchip{display:inline-flex;gap:8px;align-items:center;background:var(--ok-bg);color:var(--ok);border:1px solid #bfe3cf;border-radius:999px;padding:4px 13px;font-weight:700}
 .rchip small{color:var(--muted);font-weight:600}
@@ -981,6 +1009,45 @@ a.kpi:nth-child(4){border-top-color:#2a9d5c}a.kpi:nth-child(4) b{color:#146035}
 .rtbl2 td.rnone{white-space:normal}
 
 @media print{.rfrow,.rtop{display:none!important}.rtbl2 td{white-space:normal}}
+
+/* ===== Test redaktoru (Testportal quruluşunda): sol menyu, giriş kartları, başlanğıc səhifəsi ===== */
+button.rsl{border:0;background:transparent;font-family:inherit;text-align:left;width:100%;cursor:pointer;line-height:1.25}
+button.rsl.on{background:linear-gradient(90deg,#eaf0fc,#f6f9ff)}
+.tctx .rsub .tact{margin:8px 4px 4px;width:calc(100% - 8px)}
+.tctx .rsub .tact.rsend{margin-top:8px}
+.tpage[hidden]{display:none!important}
+.accg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:6px 0 4px}
+.acc{position:relative;display:flex;gap:12px;align-items:flex-start;padding:14px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;background:#fff}
+.acc:hover{border-color:#b9c9e8}
+.acc.on{border-color:var(--blue);background:#f4f8ff;box-shadow:0 0 0 3px #d6e2fb}
+.acc input{position:absolute;opacity:0;pointer-events:none}
+.acc-i{flex:none;width:36px;height:36px;border-radius:10px;background:#eef2f9;color:#5d7096;display:grid;place-items:center}
+.acc.on .acc-i{background:var(--blue);color:#fff}
+.acc-t{display:flex;flex-direction:column;gap:3px;min-width:0}
+.acc-t b{font-size:15px}
+.acc-t small{font-size:13px;color:var(--muted);line-height:1.4}
+.acc:focus-within{outline:3px solid #d6e2fb}
+#tacx{margin-top:6px}
+#tacx .pinfo{margin:12px 0 0}
+.tst{border:1.5px dashed #c5d3ee;background:#f8faff;border-radius:14px;padding:18px;max-width:560px;pointer-events:none;user-select:none}
+.tst-h{font-size:21px;font-weight:800;color:var(--navy);overflow-wrap:anywhere}
+.tst-d{margin:6px 0 0;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere}
+.tst-c{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.tst-c span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:13px;font-weight:600;color:#3b4a66}
+.tst-f{background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 12px;margin:0 0 8px;color:#9aa9c5;font-size:14px}
+.tst .pbtn{width:100%;margin-top:6px}
+.dtw{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.dtw .pin{flex:1 1 200px;min-width:0}
+.tcf{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 14px}
+.tcrow{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:4px 4px 4px 12px;border:1px solid var(--line);border-radius:10px;margin:8px 0}
+.emb{margin-top:12px;border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:#fafcff}
+.emb summary{cursor:pointer;font-weight:650;color:var(--navy2)}
+.emb .lnk{margin-top:6px}
+@media (max-width:860px){
+  button.rsl{width:auto}
+  .tctx .rsub .tact,.tctx .rsub .tact.rsend{margin:0;width:auto;flex:none;white-space:nowrap}
+  .tctx .rsub .rsl em{display:none}
+}
 
 </style>
 </head>
@@ -1101,7 +1168,7 @@ function seq(n) { var r = []; for (var i = 0; i < n; i++) r.push(i); return r; }
 function uid(p) { return p + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
 function clone(o) { return JSON.parse(JSON.stringify(o)); }
 function yr(y) { return y < 0 ? "e.ə. " + (-y) : String(y); }
-function pctOf(a, b) { return b ? Math.round(Math.min(a, b) / b * 100) : 0; }
+function pctOf(a, b) { return b ? Math.round(Math.max(0, Math.min(a, b)) / b * 100) : 0; }
 function num(v, d) { v = parseFloat(String(v).replace(",", ".")); return isFinite(v) ? v : d; }
 var MON = ["yan", "fev", "mar", "apr", "may", "iyn", "iyl", "avq", "sen", "okt", "noy", "dek"];
 function p2(n) { return ("0" + n).slice(-2); }
@@ -1144,15 +1211,59 @@ function getUser() { return lsGet("tarix_user_v1", {}); }
 function reindex() {
   QI = {}; CI = {}; QN = {};
   BK.cats.forEach(function (c) { CI[c.id] = c; QN[c.id] = 0; });
-  BK.qs.forEach(function (q) { QI[q.id] = q; if (!q.arch && QN[q.cat] != null) QN[q.cat]++; });
+  BK.qs.forEach(function (q) { QI[q.id] = q; if (!q.arch && autoQ(q) && QN[q.cat] != null) QN[q.cat]++; });
 }
 function catKids(b, pid) { return b.cats.filter(function (c) { return c.parent === pid; }); }
 function catById(b, id) { return b.cats.filter(function (c) { return c.id === id; })[0]; }
 function catIds(b, id) { var r = [id]; b.cats.forEach(function (c) { if (c.parent === id) r.push(c.id); }); return r; }
+function qsPr(b, id) { return qsIn(b, id).filter(autoQ); }   // şagirdin sərbəst məşqi: yalnız avtomatik yoxlanılan suallar
 function qsIn(b, id, withArch) { var ids = catIds(b, id); return b.qs.filter(function (q) { return ids.indexOf(q.cat) >= 0 && (withArch || !q.arch); }); }
 function catPath(b, id) { var c = catById(b, id), p = c && c.parent ? catById(b, c.parent) : null; return c ? (p ? p.name + " / " : "") + c.name : "—"; }
 function testById(b, id) { return b.tests.filter(function (t) { return t.id === id; })[0]; }
+/* test giriş üsulları: link (açıq), code (şəxsi kod), group (qrup parolu), train (məşq) */
+var ACCN = { link: "Açıq link", code: "Şəxsi giriş kodu", group: "Qrup parolu", train: "Məşq" };
+function accOf(t) { var a = t && t.access; return a === "code" || a === "group" || a === "train" ? a : "link"; }
+/* qrup parolu üçün sadə hash: təsadüfi girişin qarşısını alır (suallar saytın kodunda olduğu üçün tam məxfilik vermir) */
+function pwHash(s, salt) {
+  s = String(salt || "") + "|" + norm(String(s == null ? "" : s), false);
+  var h1 = 0xdeadbeef, h2 = 0x41c6ce57, i, ch;
+  for (i = 0; i < s.length; i++) { ch = s.charCodeAt(i); h1 = Math.imul(h1 ^ ch, 2654435761); h2 = Math.imul(h2 ^ ch, 1597334677); }
+  h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+  h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+  return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36);
+}
+/* testin açıq olduğu vaxt aralığı (şagirdin cihaz saatına görə yoxlanılır) */
+function testClosed(t) {
+  var n = Date.now();
+  if (t && t.from && n < t.from) return { soon: true, msg: "Test hələ açılmayıb. Açılış: " + fdate(t.from, true) };
+  if (t && t.to && n > t.to) return { soon: false, msg: "Testin vaxtı bitib. Bağlanma: " + fdate(t.to, true) };
+  return null;
+}
+/* hər şagird üçün cəhd sayı: bu cihazın yaddaşında Gmail (yoxsa ad) üzrə sayılır */
+function triesOn(t) { return !!(t && t.tries > 0 && accOf(t) !== "code" && accOf(t) !== "train"); }
+function trKey(t, nm, em) { return t.id + "|" + (em ? String(em).toLowerCase() : norm(nm || "", false)); }
+function triesUsed(t, nm, em) { return +(lsGet("tarix_tries_v1", {})[trKey(t, nm, em)] || 0); }
+function triesAdd(t, nm, em) { var m = lsGet("tarix_tries_v1", {}), k = trKey(t, nm, em); m[k] = (+m[k] || 0) + 1; lsSet("tarix_tries_v1", m); }
+/* yayımlanan nüsxədə olmayan şəxsi sahələr (nəticə düzəlişləri, test qeydləri, qrup parolu) */
+function privKeep(b, from) {
+  if (!from) return b;
+  if (from.adj) b.adj = from.adj;
+  (b.tests || []).forEach(function (t) { var o = testById(from, t.id); if (o) { if (o.note) t.note = o.note; if (o.gp) t.gp = o.gp; if (o.tc) t.tc = o.tc; } });
+  return b;
+}
+function pubClone(b) {   // şagirdlərə yayımlanan nüsxə: şəxsi sahələr çıxarılır
+  var c = clone(b); delete c.note; delete c.adj; delete c.tcats;
+  (c.tests || []).forEach(function (t) { delete t.note; delete t.gp; delete t.tc; });
+  return c;
+}
 function ptsOf(q) { var p = +q.pts; return isFinite(p) && p >= 0 ? p : 1; }
+/* açıq cavab (esse) müəllim tərəfindən yoxlanılır; sorğu suallarına bal verilmir; qalanlar avtomatik yoxlanılır */
+function isEssay(q) { return !!q && q.type === "essay"; }
+function isSurvey(q) { return !!q && q.type === "mc" && !!q.sv; }
+function autoQ(q) { return !isEssay(q) && !isSurvey(q); }
+/* səhv cavab üçün çıxılan bal (mənfi ədəd, 0 = yoxdur): yalnız tək/çox seçim, doğru-yanlış və qısa cavabda */
+function negOf(q) { var n = q ? +q.neg : 0; return autoQ(q) && (q.type === "mc" || q.type === "tf" || q.type === "short") && isFinite(n) && n < 0 ? n : 0; }
+var ESSAY_MAX = 200;
 /* səviyyə (I–IV): summativ testləri səviyyəyə görə düzəltmək üçün; 0 = təyin olunmayıb */
 var LVN = { 1: "I", 2: "II", 3: "III", 4: "IV" };
 function lvOf(q) { var v = q ? +q.lv : 0; return v >= 1 && v <= 4 ? Math.floor(v) : 0; }
@@ -1212,7 +1323,7 @@ function wInit(cb) {
     if (fin) return; fin = true;
     if (!v || !v.cats || !v.qs) W = clone(BASE);
     else if (v.stamp >= BASE.stamp) W = v;
-    else if (v.rev === v.pubRev) W = clone(BASE);
+    else if (v.rev === v.pubRev) { W = privKeep(clone(BASE), v); if (v.tcats) W.tcats = v.tcats; }
     else { W = v; W.note = 1; }
     if (W.rev == null) W.rev = 0;
     if (W.pubRev == null) W.pubRev = W.rev;
@@ -1236,6 +1347,8 @@ function wPersist() {
   lsSet("tarix_work_v1", W);
 }
 function wSave() { W.rev++; wPersist(); setPstat(); if (typeof cloudChanged === "function") cloudChanged(); }
+/* nəticələrə düzəliş şagirdlərə görünmür: «yayımlanmamış dəyişiklik» sayılmasın */
+function wSaveQ() { W.rev++; W.pubRev++; wPersist(); setPstat(); if (typeof cloudChanged === "function") cloudChanged(); }
 function wDirty() { return W && W.rev !== W.pubRev; }
 
 /* pəncərə, bildiriş */
@@ -1626,8 +1739,8 @@ function RTE(host, o) {
 }
 
 /* ===== 2. SUAL NÖVLƏRİ, QİYMƏTLƏNDİRMƏ, TEST MÜHƏRRİKİ ===== */
-var TYPES = { mc: "Çoxvariantlı", tf: "Doğru / Yanlış", short: "Qısa cavab", order: "Ardıcıllıq", match: "Uyğunluq" };
-function typeName(q) { return q.type === "mc" ? (q.multi ? "Çoxvariantlı (bir neçə düzgün cavab)" : "Çoxvariantlı (tək düzgün cavab)") : TYPES[q.type]; }
+var TYPES = { mc: "Çoxvariantlı", tf: "Doğru / Yanlış", short: "Qısa cavab", order: "Ardıcıllıq", match: "Uyğunluq", essay: "Açıq cavab" };
+function typeName(q) { return q.type === "mc" && q.sv ? (q.multi ? "Sorğu (bir neçə cavab seçilir, bal verilmir)" : "Sorğu (tək cavab seçilir, bal verilmir)") : q.type === "essay" ? "Açıq cavab (müəllim yoxlayır)" : q.type === "mc" ? (q.multi ? "Çoxvariantlı (bir neçə düzgün cavab)" : "Çoxvariantlı (tək düzgün cavab)") : TYPES[q.type]; }
 function fmtN(x) { return String(Math.round(x * 100) / 100); }
 
 function ring(p, label, sub) {
@@ -1649,16 +1762,18 @@ function mkInst(q) {
 }
 function emptyAns(it) {
   var q = it.q;
-  return q.type === "mc" ? [] : q.type === "tf" ? null : q.type === "short" ? "" : q.type === "order" ? it.ord.slice() : q.pairs.map(function () { return -1; });
+  return q.type === "mc" ? [] : q.type === "tf" ? null : q.type === "short" || q.type === "essay" ? "" : q.type === "order" ? it.ord.slice() : q.pairs.map(function () { return -1; });
 }
 function hasAns(it, a) {
   var t = it.q.type;
-  return t === "mc" ? a.length > 0 : t === "tf" ? a !== null : t === "short" ? !!String(a).trim() : t === "order" ? true : a.some(function (x) { return x >= 0; });
+  return t === "mc" ? a.length > 0 : t === "tf" ? a !== null : t === "short" || t === "essay" ? !!String(a).trim() : t === "order" ? true : a.some(function (x) { return x >= 0; });
 }
 function norm(s, cs) { s = String(s).replace(/\s+/g, " ").trim().replace(/[.!?]+$/, ""); return cs ? s : s.toLocaleLowerCase("az").replace(/ı/g, "i"); }
 function shortOK(q, a) { var x = norm(a, q.cs); return x !== "" && (q.answers || []).some(function (r) { return norm(r, q.cs) === x; }); }
 function gradeQ(it, a) {
   var q = it.q, i, ok;
+  if (q.type === "essay") return 0;   // müəllim yoxlayır
+  if (q.type === "mc" && q.sv) return a.length ? 1 : 0;   // sorğu: bal yoxdur, cavab verildi
   if (q.type === "mc") {
     var sel = a.slice().sort(function (x, y) { return x - y; }), cor = [];
     q.opts.forEach(function (o, k) { if (o.k) cor.push(k); });
@@ -1683,7 +1798,7 @@ function ansHTML(it, a, lock) {
   if (q.type === "mc") {
     it.ord.forEach(function (oi, k) {
       var o = q.opts[oi], sel = a.indexOf(oi) >= 0, c = "opt" + (q.multi ? " mu" : ""), mk = "";
-      if (lock) { if (o.k) { c += sel ? " ok" : " miss"; mk = ico("check", 22); } else if (sel) { c += " bad"; mk = ico("x", 22); } }
+      if (lock && !q.sv) { if (o.k) { c += sel ? " ok" : " miss"; mk = ico("check", 22); } else if (sel) { c += " bad"; mk = ico("x", 22); } }
       else if (sel) c += " sel";
       h += '<button class="' + c + '" data-act="opt" data-o="' + oi + '"' + (lock ? " disabled" : "") + '><span class="lt">' + L.charAt(k) + '</span><span class="tx rtc">' + o.h + '</span><span class="mk">' + mk + "</span></button>";
     });
@@ -1697,6 +1812,8 @@ function ansHTML(it, a, lock) {
   } else if (q.type === "short") {
     h = '<input class="inp' + (lock ? (f ? " ok" : " bad") : "") + '" id="sa" data-act="sa" type="text" value="' + esc(a) + '" placeholder="Cavabı yazın" autocomplete="off" autocapitalize="off" spellcheck="false"' + (lock ? " disabled" : "") + ">";
     if (lock && !f) h += '<div class="meta" style="margin:8px 2px 0">Düzgün cavab: <b>' + esc(q.answers.join(" / ")) + "</b></div>";
+  } else if (q.type === "essay") {
+    h = '<textarea class="inp essay" id="sa" data-act="sa" rows="6" maxlength="' + ESSAY_MAX + '" placeholder="Cavabınızı yazın" autocomplete="off" spellcheck="true"' + (lock ? " disabled" : "") + ">" + esc(a) + '</textarea><div class="meta ecnt" id="ecn">' + String(a).length + " / " + ESSAY_MAX + " simvol</div>";
   } else if (q.type === "order") {
     a.forEach(function (ii, pos) {
       var c = "ord", n = a.length;
@@ -1718,6 +1835,8 @@ function ansHTML(it, a, lock) {
 }
 function fbHTML(it, f, a) {
   var q = it.q, h, ct;
+  if (q.type === "essay") return '<div class="fb info">' + ico("check", 20) + "<span>" + (hasAns(it, a) ? "Cavabınız qəbul edildi. Balı müəllim yoxladıqdan sonra əlavə olunacaq." : "Cavab verilməyib.") + "</span></div>";
+  if (q.type === "mc" && q.sv) return '<div class="fb info">' + ico("check", 20) + "<span>" + (hasAns(it, a) ? "Cavabınız qeydə alındı. Bu sorğu sualıdır, bal verilmir." : "Cavab verilməyib.") + "</span></div>";
   if (f >= 1) h = '<div class="fb ok">' + ico("check", 20) + "<span>Düzdür!</span></div>";
   else if (f > 0) h = '<div class="fb info">' + ico("check", 20) + "<span>Qismən düzgündür (" + Math.round(f * 100) + "%)</span></div>";
   else { ct = correctText(it); h = '<div class="fb bad">' + ico("x", 20) + "<span>" + (hasAns(it, a) ? "Səhvdir." : "Cavab verilməyib.") + (ct ? " Düzgün cavab: " + esc(ct) : "") + "</span></div>"; }
@@ -1748,7 +1867,7 @@ function tick() {
   if (S.limit - Math.floor((Date.now() - S.t0) / 1000) <= 0) { clearTimer(); toast("Vaxt bitdi"); finish(); return; }
   tickUI();
 }
-var HINT = { short: "Cavabı yazın", order: "Düymələrlə elementləri düzgün ardıcıllıqla düzün", match: "Hər sətir üçün uyğun cavabı seçin" };
+var HINT = { short: "Cavabı yazın", essay: "Cavabı öz sözlərinizlə yazın (" + ESSAY_MAX + " simvola qədər). Balı müəllim verəcək", order: "Düymələrlə elementləri düzgün ardıcıllıqla düzün", match: "Hər sətir üçün uyğun cavabı seçin" };
 /* hər sualın üzərində keçirilən vaxt (ms) və test zamanı səhifədən çıxma sayı — müəllim panelində «Test vərəqi» və statistika üçün */
 function tqFlush() { if (S && S.qt && S.qa != null) S.qt[S.qa] = (S.qt[S.qa] || 0) + Math.max(0, Date.now() - S.qat); if (S) S.qa = null; }
 function tqStart() { if (S && S.qt) { S.qa = S.i; S.qat = Date.now(); } }
@@ -1763,16 +1882,18 @@ function ansPack(it, a) {
   var t = it.q.type;
   if (t === "mc") return a.slice().sort(function (x, y) { return x - y; });
   if (t === "tf") return a === null ? null : a ? 1 : 0;
-  if (t === "short") return String(a).slice(0, 200);
+  if (t === "short" || t === "essay") return String(a).slice(0, ESSAY_MAX);
   return a.slice();
 }
 function qscreen() {
   tqFlush(); tqStart();
   var n = S.items.length, it = S.items[S.i], q = it.q;
-  var hint = q.type === "mc" && q.multi ? "Bir neçə düzgün cavabı seçin" : HINT[q.type] || "";
+  var hint = q.type === "mc" && q.sv ? (q.multi ? "Bir neçə cavab seçə bilərsiniz" : "Cavabı seçin") : q.type === "mc" && q.multi ? "Bir neçə düzgün cavabı seçin" : HINT[q.type] || "";
+  if (q.type === "mc" && q.multi && q.mxa > 0) hint += " (ən çox " + q.mxa + ")";
+  var mxl = q.showMax && ptsOf(q) > 0 ? '<div class="qmax">Maksimum bal: <b>' + fmtN(ptsOf(q)) + "</b></div>" : "";
   var back = S.kind === "prev" ? "" : S.kind === "test" || S.kind === "tprev" || S.kind === "exam" ? '<button class="back" data-act="quit">' + ico("back", 18) + "Çıxış</button>" : '<a class="back" href="' + S.back + '">' + ico("back", 18) + "Çıxış</a>";
   render(back + '<div class="qhead"><span class="eyebrow">' + esc(S.title) + '</span><span class="count">' + (S.limit ? '<em class="tm" id="tm"></em>' : "") + (S.i + 1) + " / " + n + "</span></div>" +
-    '<div class="pbar"><i style="width:' + Math.round(S.i / n * 100) + '%"></i></div><div class="qcard"><div class="qtx rtc">' + q.q + "</div>" + (hint ? '<div class="qhint">' + hint + "</div>" : "") +
+    '<div class="pbar"><i style="width:' + Math.round(S.i / n * 100) + '%"></i></div><div class="qcard"><div class="qtx rtc">' + q.q + "</div>" + (hint ? '<div class="qhint">' + hint + "</div>" : "") + mxl +
     '</div><div id="ans"></div><div id="fbk"></div><div id="act"></div>', S.kind === "prev");
   paintAns(); tickUI();
 }
@@ -1786,7 +1907,7 @@ function paintAct() {
   var i = S.i, it = S.items[i], q = it.q, a = S.ans[i], lock = !!S.chk[i], last = i + 1 >= S.items.length, h = "";
   var needChk = !(q.type === "tf" || (q.type === "mc" && !q.multi));
   if (S.show === "each") {
-    if (!lock) { if (needChk) h = '<button class="btn primary" data-act="chk"' + (hasAns(it, a) ? "" : " disabled") + ">Cavabı yoxla</button>"; }
+    if (!lock) { if (needChk) h = '<button class="btn primary" data-act="chk"' + (hasAns(it, a) ? "" : " disabled") + ">" + (q.type === "essay" ? "Cavabı təsdiqlə" : "Cavabı yoxla") + "</button>"; }
     else if (S.kind === "prev") h = '<button class="btn" data-act="preset">' + ico("repeat", 18) + "Yenidən sına</button>";
     else h = '<button class="btn primary" data-act="nxt">' + (last ? "Nəticəyə bax" : "Növbəti sual") + "</button>";
   } else {
@@ -1798,7 +1919,7 @@ function onOpt(o) {
   var it = S.items[S.i], q = it.q, a = S.ans[S.i];
   if (S.chk[S.i]) return;
   if (q.type === "tf") S.ans[S.i] = !!o;
-  else if (q.multi) { var j = a.indexOf(o); if (j >= 0) a.splice(j, 1); else a.push(o); }
+  else if (q.multi) { var j = a.indexOf(o); if (j >= 0) a.splice(j, 1); else if (q.mxa > 0 && a.length >= q.mxa) { toast("Ən çox " + q.mxa + " cavab seçə bilərsiniz"); return; } else a.push(o); }
   else S.ans[S.i] = [o];
   if (S.show === "each" && (q.type === "tf" || !q.multi)) return lockQ();
   paintAns();
@@ -1820,7 +1941,7 @@ function note(i) {
   if (S.noted[i] || S.kind === "prev" || S.kind === "tprev") return;
   S.noted[i] = true;
   var it = S.items[i], f = S.fr[i], m = load(), id = it.q.id;
-  if (!hasAns(it, S.ans[i])) return;
+  if (!autoQ(it.q) || !hasAns(it, S.ans[i])) return;
   m.stats.a++;
   if (f >= 1) { m.stats.c++; if (S.kind === "mist") m.mistakes = m.mistakes.filter(function (x) { return x !== id; }); }
   else if (m.mistakes.indexOf(id) < 0) m.mistakes.push(id);
@@ -1830,6 +1951,18 @@ function note(i) {
 function nextQ() {
   if (S.show === "each" && !S.chk[S.i]) return;
   S.i++; if (S.i < S.items.length) qscreen(); else finish();
+}
+/* «səhv cavabda testi dayandır» */
+function stopNow(i) {
+  var it = S.items[i], q = it.q;
+  if (!q.stop || !autoQ(q) || S.kind === "prev") return false;
+  if (!S.chk[i]) S.fr[i] = hasAns(it, S.ans[i]) ? gradeQ(it, S.ans[i]) : 0;
+  return S.fr[i] < 1;
+}
+function stopTest(i) {
+  S.stop = i;
+  for (var j = i + 1; j < S.items.length; j++) { S.ans[j] = emptyAns(S.items[j]); S.chk[j] = false; S.fr[j] = 0; }
+  finish();
 }
 function finishAsk() {
   var un = S.items.filter(function (it, i) { return !hasAns(it, S.ans[i]); }).length;
@@ -1841,21 +1974,25 @@ function finishAsk() {
 function finish() {
   if (!S || S.done) return;
   clearTimer(); tqFlush();
-  var sc = 0, mx = 0, full = 0, bad = 0, blank = 0;
+  var sc = 0, mx = 0, full = 0, bad = 0, blank = 0, pend = 0;
   S.items.forEach(function (it, i) {
-    if (!S.chk[i]) S.fr[i] = hasAns(it, S.ans[i]) ? gradeQ(it, S.ans[i]) : 0;
+    var q = it.q, has = hasAns(it, S.ans[i]);
+    if (!S.chk[i]) S.fr[i] = has ? gradeQ(it, S.ans[i]) : 0;
     note(i);
-    var p = ptsOf(it.q); mx += p; sc += p * S.fr[i];
-    if (!hasAns(it, S.ans[i])) blank++; else if (S.fr[i] >= 1) full++; else bad++;
+    var p = ptsOf(q); mx += p; sc += p * S.fr[i];
+    if (has && S.fr[i] === 0 && negOf(q)) sc += negOf(q);   // səhv cavab üçün çıxılan bal
+    if (isEssay(q)) { if (has) pend++; else blank++; }
+    else if (isSurvey(q)) { /* sorğu: nə düzgün, nə səhv */ }
+    else if (!has) blank++; else if (S.fr[i] >= 1) full++; else bad++;
   });
-  sc = Math.round(sc * 100) / 100; mx = Math.round(mx * 100) / 100;
+  sc = Math.max(0, Math.round(sc * 100) / 100); mx = Math.round(mx * 100) / 100;
   var pc = pctOf(sc, mx), n = S.items.length, dur = Math.round((Date.now() - S.t0) / 1000);
   S.done = true;
-  S.sum = { sc: sc, mx: mx, pc: pc, full: full, bad: bad, blank: blank, dur: dur, pass: S.test ? pc >= (S.test.pass || 0) : null };
+  S.sum = { sc: sc, mx: mx, pc: pc, full: full, bad: bad, blank: blank, pend: pend, dur: dur, pass: S.test && !pend ? pc >= (S.test.pass || 0) : null };
   if (S.kind === "topic") { var m = load(), p = m.progress[S.cat] || {}; p.last = full; p.total = n; p.best = Math.max(p.best || 0, full); m.progress[S.cat] = p; save(); }
   if (S.kind === "test") {
     var det = S.items.map(function (it, i) { return [it.q.id, Math.round(S.fr[i] * 1000) / 1000, ansPack(it, S.ans[i]), Math.round((S.qt[i] || 0) / 1000), ptsOf(it.q)]; });
-    var rec = { id: S.rid, tid: S.test.id, tn: S.test.name, nm: S.nm, t: Date.now(), sc: sc, mx: mx, pc: pc, ok: S.sum.pass ? 1 : 0, d: dur, n: n, det: det, lp: S.lp, code: S.code };
+    var rec = { id: S.rid, tid: S.test.id, tn: S.test.name, nm: S.nm, t: Date.now(), sc: sc, mx: mx, pc: pc, ok: S.test && !pend && pc >= (S.test.pass || 0) ? 1 : 0, d: dur, n: n, det: det, lp: S.lp, code: S.code };
     if (S.em) rec.em = S.em;
     addRes(rec);
   }
@@ -1868,8 +2005,10 @@ function result() {
     ring(s.pc, fmtN(s.sc) + " / " + fmtN(s.mx), s.pc + "%") +
     (s.pass != null ? '<div class="verdict ' + (s.pass ? "good" : "low") + '">' + (s.pass ? "Keçdiniz" : "Keçmədiniz") + " · keçid balı " + S.test.pass + "%</div>" : "") +
     (S.kind === "test" && cloudUrl() ? '<p class="sendst ' + OB.st + '" id="sendst">' + sendMsg() + "</p>" : "") +
+    (s.pend ? '<div class="fb info" style="text-align:left">' + ico("check", 20) + "<span>" + s.pend + " açıq cavabın balı müəllim yoxladıqdan sonra əlavə olunacaq. Yuxarıdakı nəticə yalnız avtomatik yoxlanan suallar üçündür.</span></div>" : "") +
+    (S.stop != null ? '<p class="muted">Test dayandırıldı: ' + (S.stop + 1) + "-ci suala düzgün cavab verilmədiyi üçün sonrakı suallar qiymətləndirilmədi.</p>" : "") +
     '<p class="muted">' + msg + '</p><div class="rs-row"><div class="rs g"><b>' + s.full + "</b><span>düzgün</span></div><div class=\"rs r\"><b>" + s.bad + "</b><span>səhv</span></div>" +
-    (s.blank ? '<div class="rs"><b>' + s.blank + "</b><span>cavabsız</span></div>" : "") + '<div class="rs"><b>' + p2(Math.floor(s.dur / 60)) + ":" + p2(s.dur % 60) + "</b><span>vaxt</span></div></div></div>";
+    (s.pend ? '<div class="rs"><b>' + s.pend + "</b><span>yoxlanılacaq</span></div>" : "") + (s.blank ? '<div class="rs"><b>' + s.blank + "</b><span>cavabsız</span></div>" : "") + '<div class="rs"><b>' + p2(Math.floor(s.dur / 60)) + ":" + p2(s.dur % 60) + "</b><span>vaxt</span></div></div></div>";
   if (S.show !== "none" && S.kind !== "prev") h += '<button class="btn" data-act="review">' + ico("eye", 20) + "Cavablara bax</button>";
   if (S.kind === "mist") { if (left) h += '<button class="btn primary" data-act="startm">Qalan səhvləri təkrar et (' + left + ")</button>"; }
   else if (S.redo) h += '<button class="btn primary" data-act="again">Yenidən başla</button>';
@@ -1880,7 +2019,7 @@ function result() {
 function review() {
   var h = '<button class="back" data-act="rback">' + ico("back", 18) + "Nəticəyə qayıt</button><h1>Cavablara baxış</h1>";
   S.items.forEach(function (it, i) {
-    var a = S.ans[i], f = S.fr[i], st = !hasAns(it, a) ? ["Cavabsız", ""] : f >= 1 ? ["Düzgün", "good"] : f > 0 ? ["Qismən", "mid"] : ["Səhv", "badp"];
+    var a = S.ans[i], f = S.fr[i], st = !hasAns(it, a) ? ["Cavabsız", ""] : isEssay(it.q) ? ["Yoxlanılacaq", "mid"] : isSurvey(it.q) ? ["Cavab verildi", ""] : f >= 1 ? ["Düzgün", "good"] : f > 0 ? ["Qismən", "mid"] : ["Səhv", "badp"];
     h += '<div class="card rv"><div class="rv-h"><b>Sual ' + (i + 1) + '</b><span class="pill ' + st[1] + '">' + st[0] + '</span></div><div class="qtx rtc">' + it.q.q + '</div><div class="rv-a">' + ansHTML(it, a, true) + "</div>" + fbHTML(it, f, a) + "</div>";
   });
   render(h + '<button class="btn" data-act="rback">Nəticəyə qayıt</button>');
@@ -1895,7 +2034,13 @@ function quizClick(a, t) {
     case "opt": onOpt(+t.getAttribute("data-o")); return true;
     case "omv": omv(+t.getAttribute("data-i"), +t.getAttribute("data-d")); return true;
     case "chk": lockQ(); return true;
-    case "nxt": if (S.show !== "each" && S.i + 1 >= S.items.length) finishAsk(); else nextQ(); return true;
+    case "nxt": {
+      var cit = S.items[S.i];
+      if (cit.q.force && !hasAns(cit, S.ans[S.i])) { toast("Bu suala cavab verməlisiniz"); return true; }
+      if (stopNow(S.i)) { stopTest(S.i); return true; }
+      if (S.show !== "each" && S.i + 1 >= S.items.length) finishAsk(); else nextQ();
+      return true;
+    }
     case "prv": if (S.i > 0) { S.i--; qscreen(); } return true;
     case "quit": if (confirm("Test yarımçıq qalacaq və nəticə yazılmayacaq. Çıxmaq istəyirsiniz?")) { if (S.kind === "tprev") mclose(); else location.hash = S.back; } return true;
     case "preset": { var q = S.items[0].q; startPreview(q, root); return true; }
@@ -1907,7 +2052,7 @@ function quizClick(a, t) {
 }
 function quizInput(e) {
   var t = e.target;
-  if (S && S.items && t.getAttribute && t.getAttribute("data-act") === "sa") { S.ans[S.i] = t.value; paintAct(); }
+  if (S && S.items && t.getAttribute && t.getAttribute("data-act") === "sa") { S.ans[S.i] = t.value; paintAct(); var ec = $("ecn"); if (ec) ec.textContent = t.value.length + " / " + ESSAY_MAX + " simvol"; }
 }
 function quizChange(e) {
   var t = e.target;
@@ -1932,7 +2077,7 @@ function kOf(id) {
 function phead(icon, title, sub) {
   return '<div class="phead"><span class="sec-ic">' + ico(icon, 26) + "</span><div><h1>" + title + "</h1>" + (sub ? '<p class="muted">' + sub + "</p>" : "") + "</div></div>";
 }
-function pubTests() { return BK.tests.filter(function (t) { return t.pub !== false && !t.sinaq && testSize(t, BK) > 0; }); }
+function pubTests() { return BK.tests.filter(function (t) { return t.pub !== false && !t.sinaq && !t.unl && testSize(t, BK) > 0; }); }
 /* «Ümumi sınaq» bölməsində göstərilən müəllim testləri (testin redaktorunda işarələnir) */
 function sinaqTests() { return BK.tests.filter(function (t) { return t.pub !== false && t.sinaq && testSize(t, BK) > 0; }); }
 function sections() { return BK.cats.filter(function (c) { return !c.parent && c.pub !== false && topicsOf(c.id).length; }); }
@@ -1985,7 +2130,7 @@ function viewSection(id) {
 }
 
 function startTopic(id) {
-  var c = CI[id], qs = shuffle(qsIn(BK, id)).slice(0, 25);
+  var c = CI[id], qs = shuffle(qsPr(BK, id)).slice(0, 25);
   if (!qs.length) return viewHome();
   startSession({ kind: "topic", title: c.name, back: c.parent ? "#/s/" + c.parent : "#/", cat: id, qs: qs, show: "each", redo: function () { startTopic(id); } });
 }
@@ -1995,8 +2140,8 @@ var EXAM_N = 30, EXAM_ALL = 40;
 function examGroups(secId) {
   var secs = secId === "all" ? sections() : sections().filter(function (s) { return s.id === secId; }), g = [];
   secs.forEach(function (s) {
-    topicsOf(s.id).forEach(function (t) { var a = qsIn(BK, t.id); if (a.length) g.push(a); });
-    var own = BK.qs.filter(function (q) { return q.cat === s.id && !q.arch; });
+    topicsOf(s.id).forEach(function (t) { var a = qsPr(BK, t.id); if (a.length) g.push(a); });
+    var own = BK.qs.filter(function (q) { return q.cat === s.id && !q.arch && autoQ(q); });
     if (own.length) g.push(own);
   });
   return g;
@@ -2026,7 +2171,7 @@ function viewSinaq() {
     st.forEach(function (t) {
       var last = res.filter(function (r) { return r.tid === t.id; }).slice(-1)[0];
       h += '<a class="topic" href="#/t/' + esc(t.id) + '"><span class="num">' + ico("file", 20) + '</span><span class="tb"><b>' + esc(t.name) + '</b><span class="meta">' + testSize(t, BK) + " sual" +
-        (t.time ? " · " + t.time + " dəq" : "") + " · keçid " + (t.pass || 0) + '%</span></span>' + (last ? '<span class="pill ' + (last.ok ? "good" : "mid") + '">' + last.pc + "%</span>" : '<span class="pill">Yeni</span>') + "</a>";
+        (t.time ? " · " + t.time + " dəq" : "") + " · keçid " + (t.pass || 0) + '%</span></span>' + (last ? '<span class="pill ' + (last.ok ? "good" : "mid") + '">' + last.pc + "%</span>" : testClosed(t) ? '<span class="pill">' + (testClosed(t).soon ? "Tezliklə" : "Bağlıdır") + "</span>" : accOf(t) === "train" ? '<span class="pill">Məşq</span>' : '<span class="pill">Yeni</span>') + "</a>";
     });
     h += '<h2 class="sinh">Qarışıq sınaqlar</h2>';
   }
@@ -2050,7 +2195,7 @@ function viewTests() {
   pubTests().forEach(function (t) {
     var last = res.filter(function (r) { return r.tid === t.id; }).slice(-1)[0];
     h += '<a class="topic" href="#/t/' + esc(t.id) + '"><span class="num">' + ico("file", 20) + '</span><span class="tb"><b>' + esc(t.name) + '</b><span class="meta">' + testSize(t, BK) + " sual" +
-      (t.time ? " · " + t.time + " dəq" : "") + " · keçid " + (t.pass || 0) + '%</span></span>' + (last ? '<span class="pill ' + (last.ok ? "good" : "mid") + '">' + last.pc + "%</span>" : '<span class="pill">Yeni</span>') + "</a>";
+      (t.time ? " · " + t.time + " dəq" : "") + " · keçid " + (t.pass || 0) + '%</span></span>' + (last ? '<span class="pill ' + (last.ok ? "good" : "mid") + '">' + last.pc + "%</span>" : testClosed(t) ? '<span class="pill">' + (testClosed(t).soon ? "Tezliklə" : "Bağlıdır") + "</span>" : accOf(t) === "train" ? '<span class="pill">Məşq</span>' : '<span class="pill">Yeni</span>') + "</a>";
   });
   render(h);
 }
@@ -2065,14 +2210,22 @@ function viewTestIntro(id) {
   var t = testById(BK, id);
   if (!t || t.pub === false) return render('<a class="back" href="#/tests">' + ico("back", 18) + 'Testlər</a><div class="empty"><p>Bu test tapılmadı və ya şagirdlər üçün bağlıdır.</p></div><a class="btn primary" href="#/">Ana səhifə</a>');
   var n = testSize(t, BK), u = userNames(), last = getRes().filter(function (r) { return r.tid === t.id; }).slice(-1)[0], bk = t.sinaq ? "#/sinaq" : "#/tests";
-  render('<a class="back" href="' + bk + '">' + ico("back", 18) + (t.sinaq ? "Ümumi sınaq" : "Testlər") + "</a><h1>" + esc(t.name) + "</h1>" + (t.desc ? '<p class="muted">' + esc(t.desc) + "</p>" : "") +
-    '<div class="chips"><span class="chip">' + n + " sual</span><span class=\"chip\">" + (t.time ? t.time + " dəqiqə" : "Vaxt məhdudiyyəti yoxdur") + '</span><span class="chip">Keçid balı ' + (t.pass || 0) + "%</span></div>" +
-    '<div class="card"><label class="lbl" for="fn">Ad</label><input class="inp" id="fn" type="text" value="' + esc(u.fn) + '" placeholder="Məs: Əli" autocomplete="given-name" maxlength="40">' +
+  var ac = accOf(t), tr = ac === "train", cl = testClosed(t), lim = triesOn(t) && !codeMode(t), used = lim && u.em ? triesUsed(t, "", u.em) : 0, noLeft = lim && used >= t.tries;
+  var form;
+  if (tr) form = '<div class="card"><p class="muted" style="margin:0">Məşq rejimi: ad və Gmail soruşulmur, hər sualdan sonra düzgün cavab göstərilir, nəticə müəllimə göndərilmir. İstədiyiniz qədər təkrar edə bilərsiniz.</p></div>';
+  else form = '<div class="card"><label class="lbl" for="fn">Ad</label><input class="inp" id="fn" type="text" value="' + esc(u.fn) + '" placeholder="Məs: Əli" autocomplete="given-name" maxlength="40">' +
     '<label class="lbl" for="ln" style="margin-top:14px">Soyad</label><input class="inp" id="ln" type="text" value="' + esc(u.ln) + '" placeholder="Məs: Əliyev" autocomplete="family-name" maxlength="40">' +
     '<label class="lbl" for="em" style="margin-top:14px">Gmail</label><input class="inp" id="em" type="email" inputmode="email" value="' + esc(u.em) + '" placeholder="Məs: ad@gmail.com" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="60">' +
-    (codeMode(t) ? '<label class="lbl" for="kd" style="margin-top:14px">Giriş kodu</label><input class="inp kdin" id="kd" type="text" placeholder="Müəllimin verdiyi kod" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="14">' : "") + '</div>' +
-    (last ? '<p class="meta">Son nəticəniz: <b>' + last.pc + "%</b> (" + fdate(last.t, true) + ")</p>" : "") +
-    '<button class="btn primary" data-act="tstart" data-id="' + esc(t.id) + '">Testə başla</button>');
+    (ac === "group" ? '<label class="lbl" for="gp" style="margin-top:14px">Parol</label><input class="inp" id="gp" type="text" placeholder="Müəllimin dediyi parol" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="40">' : "") +
+    (codeMode(t) ? '<label class="lbl" for="kd" style="margin-top:14px">Giriş kodu</label><input class="inp kdin" id="kd" type="text" placeholder="Müəllimin verdiyi kod" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="14">' : "") + "</div>";
+  var note = cl ? '<div class="fb ' + (cl.soon ? "info" : "bad") + '" style="text-align:left">' + ico(cl.soon ? "clock" : "warn", 20) + "<span>" + esc(cl.msg) + "</span></div>" :
+    noLeft ? '<div class="fb bad" style="text-align:left">' + ico("warn", 20) + "<span>Bu test üçün cəhd limiti bitib (" + t.tries + " cəhd).</span></div>" :
+    lim && u.em ? '<p class="meta">Qalan cəhd: <b>' + (t.tries - used) + " / " + t.tries + "</b></p>" : "";
+  render('<a class="back" href="' + bk + '">' + ico("back", 18) + (t.sinaq ? "Ümumi sınaq" : "Testlər") + "</a><h1>" + esc(t.name) + "</h1>" + (t.desc ? '<p class="muted">' + esc(t.desc) + "</p>" : "") +
+    '<div class="chips"><span class="chip">' + n + " sual</span><span class=\"chip\">" + (t.time ? t.time + " dəqiqə" : "Vaxt məhdudiyyəti yoxdur") + '</span><span class="chip">Keçid balı ' + (t.pass || 0) + "%</span>" +
+    (tr ? '<span class="chip">Məşq rejimi</span>' : "") + (lim ? '<span class="chip">' + t.tries + " cəhd</span>" : "") + "</div>" + form + note +
+    (last && !tr ? '<p class="meta">Son nəticəniz: <b>' + last.pc + "%</b> (" + fdate(last.t, true) + ")</p>" : "") +
+    '<button class="btn primary" data-act="tstart" data-id="' + esc(t.id) + '"' + (cl || noLeft ? " disabled" : "") + ">" + (tr ? "Məşqə başla" : "Testə başla") + "</button>");
 }
 /* test kodla açılır (müəllim «Kodla giriş» seçibsə və skript bağlıdırsa) */
 function codeMode(t) { return !!(t && t.access === "code" && cloudUrl()); }
@@ -2080,11 +2233,20 @@ function startMsg(r) { return { a: "start", r: r }; }
 function startTestRun(t, nm, code, btn, em) {
   var qs = resolveTest(t, BK);
   if (!qs.length) return toast("Bu testdə sual yoxdur");
+  var cl = testClosed(t); if (cl) return toast(cl.msg);
+  var tr = accOf(t) === "train", lim = triesOn(t) && !codeMode(t);
+  if (lim && triesUsed(t, nm, em) >= t.tries) return toast("Bu test üçün cəhd limiti bitib (" + t.tries + " cəhd)");
   code = String(code || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
   var url = cloudUrl();
   function begin(rid) {
+    if (tr) {   // məşq: nəticə yazılmır və göndərilmir, cavablar hər sualdan sonra, istənilən qədər təkrar
+      startSession({ kind: "exam", title: t.name, back: t.sinaq ? "#/sinaq" : "#/tests", test: t, name: "", qs: qs, show: "each", time: t.time || 0, redo: function () { startTestRun(t, "", "", null, ""); } });
+      return;
+    }
+    if (lim) triesAdd(t, nm, em);
+    var left = lim ? t.tries - triesUsed(t, nm, em) : 1;
     startSession({ kind: "test", title: t.name, back: t.sinaq ? "#/sinaq" : "#/tests", test: t, name: nm, em: em || "", qs: qs, show: t.sinaq && t.show === "each" ? "end" : t.show || "end", time: t.time || 0, code: code, rid: rid,
-      redo: function () { if (codeMode(t)) viewTestIntro(t.id); else startTestRun(t, nm, "", null, em); } });
+      redo: left > 0 ? function () { if (codeMode(t)) viewTestIntro(t.id); else startTestRun(t, nm, "", null, em); } : null });
     // müəllimin «Respondent monitorinqi» səhifəsi üçün: test başladı (cavab gözlənilmir, alınmasa test yenə işləyir)
     if (url && S && S.rid && !rid) {
       var m = startMsg({ id: S.rid, tid: t.id, tn: t.name, nm: nm, t: S.t0, n: S.items.length, lim: t.time || 0, code: code });
@@ -2321,6 +2483,7 @@ function qText(q) {
   if (c && c.m === m) return c.s;
   var s = plain(q.q);
   if (q.type === "mc") q.opts.forEach(function (o) { s += " " + plain(o.h); });
+  else if (q.type === "essay") s += " " + (q.ref || "");
   else if (q.type === "short") s += " " + q.answers.join(" ");
   else if (q.type === "order") q.items.forEach(function (x) { s += " " + plain(x); });
   else if (q.type === "match") q.pairs.forEach(function (p) { s += " " + plain(p.l) + " " + p.r; });
@@ -2353,13 +2516,13 @@ function pBank() {
     '<form class="sbox" data-p="bsearch"><input id="bq" data-p="bq" type="search" placeholder="Sual axtar…" value="' + esc(PF.q) + '" autocomplete="off"><button type="submit" aria-label="Axtar">' + ico("search", 18) + "</button></form>" +
     '<span class="bcnt" id="bcnt"></span><span class="bsp"></span><button class="ibtn' + (PF.open ? " on" : "") + '" data-p="bfilter" title="Filtr" aria-label="Filtr">' + ico("filter", 20) + '</button><button class="ibtn" data-p="bfilter" title="Çeşidləmə" aria-label="Çeşidləmə">' + ico("sortud", 20) + "</button></div>" +
     '<div class="fpanel" id="fp"' + (PF.open ? "" : " hidden") + '><label>Kateqoriya<select class="psel" data-p="fcat">' + catOpts(W, PF.cat, "Hamısı") + '</select></label>' +
-    '<label>Sual növü<select class="psel" data-p="ftype"><option value="">Hamısı</option>' + [["mc", "Çoxvariantlı (tək cavab)"], ["mcm", "Çoxvariantlı (çox cavab)"], ["tf", "Doğru / Yanlış"], ["short", "Qısa cavab"], ["order", "Ardıcıllıq"], ["match", "Uyğunluq"]].map(function (x) { return '<option value="' + x[0] + '"' + (PF.type === x[0] ? " selected" : "") + ">" + x[1] + "</option>"; }).join("") + "</select></label>" +
+    '<label>Sual növü<select class="psel" data-p="ftype"><option value="">Hamısı</option>' + [["mc", "Çoxvariantlı (tək cavab)"], ["mcm", "Çoxvariantlı (çox cavab)"], ["tf", "Doğru / Yanlış"], ["short", "Qısa cavab"], ["essay", "Açıq cavab (esse)"], ["sv", "Sorğu (bal verilmir)"], ["order", "Ardıcıllıq"], ["match", "Uyğunluq"]].map(function (x) { return '<option value="' + x[0] + '"' + (PF.type === x[0] ? " selected" : "") + ">" + x[1] + "</option>"; }).join("") + "</select></label>" +
     '<label>Səviyyə<select class="psel" data-p="flv">' + lvOpts(PF.lv, ["", "Hamısı"], "Təyin olunmayıb") + '</select></label>' +
     '<label>Status<select class="psel" data-p="fst">' + [["act", "Aktiv suallar"], ["arch", "Arxiv"], ["all", "Hamısı"]].map(function (x) { return '<option value="' + x[0] + '"' + (PF.st === x[0] ? " selected" : "") + ">" + x[1] + "</option>"; }).join("") + "</select></label>" +
     '<label>Çeşidləmə<select class="psel" data-p="fsort">' + [["new", "Ən yenilər əvvəl"], ["old", "Ən köhnələr əvvəl"], ["az", "Mətn üzrə (A–Z)"], ["cat", "Kateqoriya üzrə"]].map(function (x) { return '<option value="' + x[0] + '"' + (PF.sort === x[0] ? " selected" : "") + ">" + x[1] + "</option>"; }).join("") + '</select></label><button class="pbtn" data-p="freset">Sıfırla</button>' + '<div class="lvbulk"><span>Göstərilən suallara səviyyə təyin et:</span><select class="psel" data-p="lvbsel" aria-label="Təyin ediləcək səviyyə">' + lvOpts(PF.lvb, ["", "Səviyyəni seçin…"], "Səviyyəni sil") + '</select><button type="button" class="pbtn" data-p="lvbulk">Tətbiq et</button></div>' + '</div><div id="blist"></div>');
   paintBank();
 }
-function typeKey(q) { return q.type === "mc" ? (q.multi ? "mcm" : "mc") : q.type; }
+function typeKey(q) { return q.type === "mc" ? (q.sv ? "sv" : q.multi ? "mcm" : "mc") : q.type; }
 function bankRows() {
   var s = PF.q.trim().toLowerCase();
   var r = W.qs.filter(function (x) {
@@ -2390,17 +2553,27 @@ function paintBank() {
 }
 function qBody(q) {
   var i;
+  if (q.type === "essay") return '<div class="bo-s">Şagird cavabı yazır (' + ESSAY_MAX + " simvola qədər), balı müəllim verir." + (q.ref ? "<br><b>Nümunə cavab:</b> " + esc(q.ref) : "") + "</div>";
   if (q.type === "mc") return '<ol class="bo">' + q.opts.map(function (o, k) { return '<li class="' + (o.k ? "ok" : "") + '"><b>' + L.charAt(k) + '.</b><div class="rtc">' + o.h + "</div>" + (o.k ? '<span class="okic">' + ico("check", 20) + "</span>" : "") + "</li>"; }).join("") + "</ol>";
   if (q.type === "tf") return '<ol class="bo">' + [[true, "Doğru"], [false, "Yanlış"]].map(function (x, k) { var ok = q.tfAns === x[0]; return '<li class="' + (ok ? "ok" : "") + '"><b>' + L.charAt(k) + '.</b><div>' + x[1] + "</div>" + (ok ? '<span class="okic">' + ico("check", 20) + "</span>" : "") + "</li>"; }).join("") + "</ol>";
   if (q.type === "short") return '<div class="bo-s">Qəbul edilən cavablar: ' + q.answers.map(function (a) { return '<span class="tag">' + esc(a) + "</span>"; }).join("") + (q.cs ? " <small>(böyük/kiçik hərf fərqlənir)</small>" : "") + "</div>";
   if (q.type === "order") { i = 0; return '<div class="meta" style="margin:0 0 4px">Düzgün ardıcıllıq:</div><ol class="bo">' + q.items.map(function (x) { i++; return '<li class="ok"><b>' + i + '.</b><div class="rtc">' + x + "</div></li>"; }).join("") + "</ol>"; }
   return '<table class="bo-m">' + q.pairs.map(function (p) { return '<tr><td class="rtc">' + p.l + "</td><td>→</td><td><b>" + esc(p.r) + "</b></td></tr>"; }).join("") + "</table>";
 }
+function qExtra(q) {   // bal parametrləri (yalnız təyin olunmuşlar)
+  var a = [];
+  if (negOf(q)) a.push("səhv cavab: " + fmtN(negOf(q)) + " bal");
+  if (q.mxa > 0) a.push("ən çox " + q.mxa + " cavab");
+  if (q.showMax) a.push("maksimum bal göstərilir");
+  if (q.force) a.push("cavab məcburidir");
+  if (q.stop) a.push("səhv cavabda test dayanır");
+  return a.length ? "<dt>Parametrlər:</dt><dd>" + esc(a.join(" · ")) + "</dd>" : "";
+}
 function qCard(q) {
   var u = usedIn(q.id), nu = u.fixed.length + u.maybe.length;
-  return '<article class="qc' + (q.arch ? " arch" : "") + '" data-id="' + esc(q.id) + '"><header><b>Sual' + (q.arch ? ' <span class="atag">arxivdə</span>' : "") + '</b><span class="cp">' + esc(catPath(W, q.cat)) + '</span><span class="pts">' + fmtN(ptsOf(q)) + ' bal</span><select class="psel lvs l' + lvOf(q) + '" data-p="qlv" data-id="' + esc(q.id) + '" aria-label="Səviyyə">' + lvOpts(lvOf(q), ["0", "Səviyyə —"]) + "</select></header>" +
+  return '<article class="qc' + (q.arch ? " arch" : "") + '" data-id="' + esc(q.id) + '"><header><b>Sual' + (q.arch ? ' <span class="atag">arxivdə</span>' : "") + '</b><span class="cp">' + esc(catPath(W, q.cat)) + '</span><span class="pts">' + (isSurvey(q) ? "bal yoxdur" : fmtN(ptsOf(q)) + " bal") + '</span><select class="psel lvs l' + lvOf(q) + '" data-p="qlv" data-id="' + esc(q.id) + '" aria-label="Səviyyə">' + lvOpts(lvOf(q), ["0", "Səviyyə —"]) + "</select></header>" +
     '<div class="qc-b"><div class="qc-q rtc">' + (q.q || "<i>[boş]</i>") + "</div>" + (PF.compact ? "" : qBody(q)) + "</div>" +
-    '<dl class="qm"><dt>Sual növü:</dt><dd>' + typeName(q) + "</dd><dt>Variantları qarışdır:</dt><dd>" + (q.type === "mc" ? (q.rnd ? "Bəli" : "Xeyr") : "—") + "</dd><dt>Əlavə edilib:</dt><dd>" + fdate(q.added) + "</dd><dt>Son dəyişiklik:</dt><dd>" + (q.mod ? fdate(q.mod, true) : "—") + "</dd><dt>ID:</dt><dd>" + esc(q.id) + "</dd></dl>" +
+    '<dl class="qm"><dt>Sual növü:</dt><dd>' + typeName(q) + "</dd><dt>Variantları qarışdır:</dt><dd>" + (q.type === "mc" ? (q.rnd ? "Bəli" : "Xeyr") : "—") + "</dd>" + qExtra(q) + "<dt>Əlavə edilib:</dt><dd>" + fdate(q.added) + "</dd><dt>Son dəyişiklik:</dt><dd>" + (q.mod ? fdate(q.mod, true) : "—") + "</dd><dt>ID:</dt><dd>" + esc(q.id) + "</dd></dl>" +
     '<footer class="qa"><button data-p="qans" data-id="' + esc(q.id) + '">Cavablar</button><button data-p="qedit" data-id="' + esc(q.id) + '">Redaktə</button><button data-p="qdup" data-id="' + esc(q.id) + '">Dublikat</button><button data-p="qarch" data-id="' + esc(q.id) + '">' + (q.arch ? "Arxivdən çıxar" : "Arxiv") + '</button><button class="dng" data-p="qdel" data-id="' + esc(q.id) + '">Sil</button><button data-p="qused" data-id="' + esc(q.id) + '">Harada istifadə olunub' + (nu ? " (" + nu + ")" : "") + "</button></footer></article>";
 }
 function qById(id) { return W.qs.filter(function (x) { return x.id === id; })[0]; }
@@ -2467,19 +2640,32 @@ PA.qused = function (t) {
 };
 
 /* ===== 6. MÜƏLLİM PANELİ: sual redaktoru (6 addım) ===== */
-var QTYPES = [
-  ["mc", "Çoxvariantlı", "Variantlardan birini və ya bir neçəsini seçmək"],
+var QKINDS = [
+  ["mc1", "Tək seçimli", "Variantlardan yalnız birini seçmək (bir düzgün cavab)"],
+  ["mcm", "Çoxseçimli", "Variantlardan bir neçəsini seçmək (bir neçə düzgün cavab)"],
+  ["essay", "Açıq cavab (esse)", "Şagird cavabı özü yazır, balı nəticələrdən sonra siz verirsiniz"],
   ["tf", "Doğru / Yanlış", "İfadənin doğru olub-olmadığını seçmək"],
-  ["short", "Qısa cavab", "Şagird cavabı özü yazır (ad, il, termin)"],
+  ["short", "Qısa cavab", "Şagird cavabı özü yazır (ad, il, termin), avtomatik yoxlanılır"],
   ["order", "Ardıcıllıq", "Hadisələri düzgün sıraya düzmək"],
-  ["match", "Uyğunluq", "Cütləri uyğunlaşdırmaq (hadisə – tarix)"]
+  ["match", "Uyğunluq", "Cütləri uyğunlaşdırmaq (hadisə – tarix)"],
+  ["sv", "Sorğu", "Düzgün cavab yoxdur, bal verilmir (fikir toplamaq üçün)"]
 ];
+function kindOf(d) { return d.type === "mc" ? (d.sv ? "sv" : d.multi ? "mcm" : "mc1") : d.type; }
+function applyKind(d, k) {
+  if (k === "mc") k = "mc1";
+  if (k === "mc1" || k === "mcm") { d.type = "mc"; d.sv = false; d.multi = k === "mcm"; }
+  else if (k === "sv") { d.type = "mc"; d.sv = true; }
+  else if (TYPES[k]) { d.type = k; d.sv = false; }
+  if (d.type === "mc" && !d.multi && !d.sv) { var seen = false; d.opts.forEach(function (o) { if (o.k) { if (seen) o.k = false; seen = true; } }); }
+}
 function hasContent(h) { return !!(h && (plain(h) || /<(img|table)/i.test(h))); }
 function defaultCat() { var k = W.cats.filter(function (c) { return c.parent; })[0]; return k ? k.id : ""; }
 function newQ(type, cat) {
   var c = cat && catById(W, cat) && catById(W, cat).parent ? cat : defaultCat();
-  return { id: uid("q"), type: type || "mc", q: "", opts: [0, 1, 2, 3].map(function () { return { h: "", k: false }; }), multi: false, tfAns: true, answers: [""], cs: false, items: ["", "", ""],
-    pairs: [{ l: "", r: "" }, { l: "", r: "" }, { l: "", r: "" }], rnd: false, fbOk: "", fbBad: "", cat: c, pts: 1, lv: 0, added: Date.now(), mod: 0, arch: 0 };
+  var d = { id: uid("q"), type: "mc", q: "", opts: [0, 1, 2, 3].map(function () { return { h: "", k: false }; }), multi: false, sv: false, tfAns: true, answers: [""], cs: false, items: ["", "", ""],
+    pairs: [{ l: "", r: "" }, { l: "", r: "" }, { l: "", r: "" }], rnd: false, fbOk: "", fbBad: "", cat: c, pts: 1, neg: "", mxa: 0, showMax: false, force: false, stop: false, ref: "", lv: 0, added: Date.now(), mod: 0, arch: 0 };
+  applyKind(d, type || "mc1");
+  return d;
 }
 var pvLater = debounce(function () { if (ED && ED.prev && $("eprev")) refreshPreview(); }, 500);
 
@@ -2492,12 +2678,12 @@ function pEditor(id, qp) {
   pset(pHead(src ? "Sualı redaktə et" : "Yeni sual", "", ["#/panel/bank", "Sual bankı"]) +
     (used.length ? '<div class="pimp">' + ico("warn", 22) + "<div><b>Vacib</b><ul><li>Bu sualdakı dəyişikliklər onu istifadə edən bütün testlərə tətbiq olunacaq (" + used.length + " test).</li><li>Variantları dəyişmək əvvəlki nəticələrin uyğunsuz görünməsinə səbəb ola bilər. Əvvəlki nəticələri qorumaq üçün sualı <b>dublikat</b> edib testdə onunla əvəz edin.</li></ul></div></div>" : "") +
     '<div id="eerr"></div><div class="ecard">' +
-    '<section class="step"><h3><i class="sn">1</i>Sual növü</h3><div id="s1"></div></section>' +
-    '<section class="step"><h3><i class="sn">2</i>Sualı yazın</h3><p class="hint">Yalnız sualı yazın, cavab variantlarını yox. Cədvəl, şəkil, xəritə və qrafik əlavə edə bilərsiniz.</p><div id="rq"></div></section>' +
-    '<section class="step"><h3><i class="sn">3</i><span id="s3t"></span></h3><p class="hint" id="s3h"></p><div id="s3"></div></section>' +
-    '<section class="step"><h3><i class="sn">4</i>Rəy bildir <small>isteğe bağlı</small></h3><label class="fl ok">Düzgün cavab verildikdə</label><div id="rfo"></div><label class="fl bad">Səhv cavab verildikdə</label><div id="rfb"></div></section>' +
-    '<section class="step"><h3><i class="sn">5</i>Kateqoriya</h3><p class="hint">Kateqoriyalar sualları təşkil etməyə kömək edir. Şagirdlər mövzu testlərini kateqoriyalar üzrə görür.</p><div id="s5"></div></section>' +
-    '<section class="step"><h3><i class="sn">6</i>Sual parametrləri</h3><div id="s6"></div></section></div>' +
+    '<section class="step"><h3><i class="sn">1</i>Kateqoriya</h3><p class="hint">Kateqoriyalar sualları təşkil etməyə kömək edir. Şagirdlər mövzu testlərini kateqoriyalar üzrə görür.</p><div id="s5"></div></section>' +
+    '<section class="step"><h3><i class="sn">2</i>Cavab növü</h3><div id="s1"></div></section>' +
+    '<section class="step"><h3><i class="sn">3</i>Sualı yazın</h3><p class="hint">Yalnız sualı yazın, cavab variantlarını yox. Cədvəl, şəkil, xəritə və qrafik əlavə edə bilərsiniz.</p><div id="rq"></div></section>' +
+    '<section class="step"><h3><i class="sn">4</i><span id="s3t"></span></h3><p class="hint" id="s3h"></p><div id="s3"></div></section>' +
+    '<section class="step"><h3><i class="sn">5</i>Bal parametrləri</h3><div id="s6"></div></section>' +
+    '<section class="step"><h3><i class="sn">6</i>Rəy bildir <small>isteğe bağlı</small></h3><label class="fl ok">Düzgün cavab verildikdə</label><div id="rfo"></div><label class="fl bad">Səhv cavab verildikdə</label><div id="rfb"></div></section></div>' +
     '<div id="eprev" class="eprev" hidden></div>' +
     '<div class="ebar"><button class="pbtn primary big" data-p="esave">' + ico("save", 18) + "Yadda saxla</button>" + (src ? "" : '<button class="pbtn" data-p="esave2">Saxla və yeni sual</button>') +
     '<label class="tgl"><input type="checkbox" data-p="eprev"><span class="tk"></span>Önizləmə</label><span class="pspace"></span><button class="pbtn" data-p="ecancel">Ləğv et</button></div>');
@@ -2515,30 +2701,32 @@ function syncDraft() {
   if (d.type === "match") R.pl.forEach(function (r, i) { if (d.pairs[i]) d.pairs[i].l = r.get(); });
 }
 function paintS1() {
-  var d = ED.d, h = "";
-  if (ED.isNew) {
-    h = '<div class="tcards">' + QTYPES.map(function (x) { return '<label class="tcard' + (d.type === x[0] ? " on" : "") + '"><input type="radio" name="qt" value="' + x[0] + '" data-p="etype"' + (d.type === x[0] ? " checked" : "") + "><b>" + x[1] + "</b><span>" + x[2] + "</span></label>"; }).join("") + "</div>";
-  } else h = '<div class="tline">Sual növü: <b>' + esc(typeName(d)) + '</b></div><p class="hint">Sual növü dəyişdirilə bilməz.</p>';
-  $("s1").innerHTML = h;
+  var d = ED.d, k = kindOf(d), cur = QKINDS.filter(function (x) { return x[0] === k; })[0] || QKINDS[0];
+  $("s1").innerHTML = '<label class="fl" for="etypesel">Cavab növü</label><select class="psel" id="etypesel" data-p="etype" aria-label="Cavab növü" style="max-width:420px"' + (ED.isNew ? "" : " disabled") + ">" +
+    QKINDS.map(function (x) { return '<option value="' + x[0] + '"' + (x[0] === k ? " selected" : "") + ">" + x[1] + "</option>"; }).join("") + "</select>" +
+    '<p class="hint" id="etypehint">' + esc(cur[2]) + (ED.isNew ? "" : ". Mövcud sualın növü dəyişdirilə bilməz (yalnız tək və çox seçim arasında keçid var).") + "</p>";
 }
+function syncKind() { var se = $("etypesel"); if (se) { se.value = kindOf(ED.d); var cur = QKINDS.filter(function (x) { return x[0] === kindOf(ED.d); })[0]; if ($("etypehint") && cur) $("etypehint").textContent = cur[2] + (ED.isNew ? "" : ". Mövcud sualın növü dəyişdirilə bilməz (yalnız tək və çox seçim arasında keçid var)."); } }
 function optRow(i, o) {
-  return '<div class="orow' + (o.k ? " ok" : "") + '"><span class="oltr">' + L.charAt(i) + '</span><div class="obody"><div class="otop"><label class="ck"><input type="checkbox" data-p="eok" data-i="' + i + '"' + (o.k ? " checked" : "") + "><span>Düzgün cavab kimi işarələ</span></label>" +
+  return '<div class="orow' + (o.k && !ED.d.sv ? " ok" : "") + '"><span class="oltr">' + L.charAt(i) + '</span><div class="obody"><div class="otop">' + (ED.d.sv ? '<span class="muted">Sorğu variantı</span>' : '<label class="ck"><input type="checkbox" data-p="eok" data-i="' + i + '"' + (o.k ? " checked" : "") + "><span>Düzgün cavab kimi işarələ</span></label>") +
     '<button type="button" class="ibtn" data-p="eodel" data-i="' + i + '" title="Variantı sil" aria-label="Variantı sil">' + ico("trash", 18) + '</button></div><div id="orte' + i + '"></div></div></div>';
 }
 function paintS3() {
   var d = ED.d, R = ED.r, t = d.type, h = "", i;
   R.o = []; R.it = []; R.pl = [];
-  $("s3t").textContent = { mc: "Cavab variantlarını əlavə edin", tf: "Düzgün cavabı seçin", short: "Qəbul edilən cavabları yazın", order: "Elementləri düzgün ardıcıllıqla yazın", match: "Uyğun cütləri yazın" }[t];
-  $("s3h").textContent = { mc: "Şagirdlər bu variantlardan seçəcək.", tf: "Şagird «Doğru» və ya «Yanlış» seçəcək.", short: "Cavab yoxlanarkən sözlər arasındakı artıq boşluqlar və sondakı nöqtə nəzərə alınmır. Eyni cavabın yazılış variantlarını da əlavə edin.", order: "Elementləri düzgün sırada yazın. Şagirdə qarışıq göstəriləcək. Qismən düzgün sıraya qismən bal verilir.", match: "Sol tərəf hadisə (şəkil də ola bilər), sağ tərəf düzgün uyğun mətndir. Sağ tərəflər şagirdə qarışıq siyahı kimi göstəriləcək. Hər düzgün cütə qismən bal verilir." }[t];
+  $("s3t").textContent = { mc: "Cavab variantlarını əlavə edin", tf: "Düzgün cavabı seçin", short: "Qəbul edilən cavabları yazın", order: "Elementləri düzgün ardıcıllıqla yazın", match: "Uyğun cütləri yazın", essay: "Açıq cavab" }[t];
+  $("s3h").textContent = { mc: d.sv ? "Düzgün cavab yoxdur: şagirdin seçimi qeydə alınır, bal verilmir. Cavabların bölgüsü Nəticələr → Statistika bölməsində görünür." : "Cavab variantlarını yazdıqdan sonra düzgün olanları işarələyin. Şagirdlər bu variantlardan seçəcək.", essay: "Şagird cavabı özü yazır (" + ESSAY_MAX + " simvola qədər). Bu növ avtomatik yoxlanılmır: test bitdikdən sonra Nəticələr → Test vərəqlərinin baxışı bölməsində hər cavaba bal verirsiniz.", tf: "Şagird «Doğru» və ya «Yanlış» seçəcək.", short: "Qəbul edilən cavabları əlavə edin. Şagird yalnız cavabı sizin yazdığınızla eyni olduqda bal alır (sözlər arasındakı artıq boşluqlar və sondakı nöqtə nəzərə alınmır). Eyni cavabın yazılış variantlarını da əlavə edin.", order: "Elementləri düzgün sırada yazın. Şagirdə qarışıq göstəriləcək. Qismən düzgün sıraya qismən bal verilir.", match: "Sol tərəf hadisə (şəkil də ola bilər), sağ tərəf düzgün uyğun mətndir. Sağ tərəflər şagirdə qarışıq siyahı kimi göstəriləcək. Hər düzgün cütə qismən bal verilir." }[t];
   if (t === "mc") {
     h = '<div class="mode"><button type="button" class="' + (!d.multi ? "on" : "") + '" data-p="emode" data-v="0"><span class="rd"></span>Radio düymələri<small>tək düzgün cavab</small></button><button type="button" class="' + (d.multi ? "on" : "") + '" data-p="emode" data-v="1"><span class="cb">' + ico("check", 14) + "</span>Seçim qutuları<small>bir neçə düzgün cavab</small></button></div><div id=\"olist\">";
     d.opts.forEach(function (o, k) { h += optRow(k, o); });
     h += '</div><button type="button" class="pbtn" data-p="eoadd">' + ico("plus", 18) + "Variant əlavə et</button>";
+  } else if (t === "essay") {
+    h = '<label class="fl">Nümunə cavab və ya qiymətləndirmə meyarı <small>yalnız sizə görünür, məcburi deyil</small></label><textarea class="pin" rows="4" data-p="eref" maxlength="600" placeholder="Bal verərkən baxacağınız nümunə cavab">' + esc(d.ref || "") + "</textarea>";
   } else if (t === "tf") {
     h = '<div class="tfrow">' + [[true, "Doğru"], [false, "Yanlış"]].map(function (x) { return '<label class="tfo' + (d.tfAns === x[0] ? " on" : "") + '"><input type="radio" name="tf" data-p="etf" value="' + (x[0] ? 1 : 0) + '"' + (d.tfAns === x[0] ? " checked" : "") + "><span>" + x[1] + "</span></label>"; }).join("") + "</div>";
   } else if (t === "short") {
     h = '<div id="alist">' + d.answers.map(function (a, k) { return '<div class="arow"><input class="pin" data-p="eans" data-i="' + k + '" value="' + esc(a) + '" placeholder="Düzgün cavab"><button type="button" class="ibtn" data-p="eadel" data-i="' + k + '" title="Sil" aria-label="Sil">' + ico("trash", 18) + "</button></div>"; }).join("") +
-      '</div><button type="button" class="pbtn" data-p="eaadd">' + ico("plus", 18) + 'Başqa düzgün cavab əlavə et</button><label class="ck" style="margin-top:12px"><input type="checkbox" data-p="ecs"' + (d.cs ? " checked" : "") + "><span>Böyük/kiçik hərf fərqlənsin</span></label>";
+      '</div><button type="button" class="pbtn" data-p="eaadd">' + ico("plus", 18) + 'Cavab əlavə et</button><label class="ck" style="margin-top:12px"><input type="checkbox" data-p="ecs"' + (d.cs ? " checked" : "") + "><span>Böyük/kiçik hərf fərqlənsin</span></label>";
   } else if (t === "order") {
     h = '<div id="ilist">';
     d.items.forEach(function (x, k) {
@@ -2568,20 +2756,28 @@ function paintS5() {
     '</select><select class="psel" id="cchd" data-p="ecchd" aria-label="Kateqoriya">' + kidsOpts(par, d.cat) + '</select><button type="button" class="plink" data-p="ecnew">Yeni kateqoriya</button></div>';
 }
 function paintS6() {
-  var d = ED.d, h = '<div class="f2"><div><label class="fl">Sualın balı</label><input class="pin sm" type="number" min="0.5" step="0.5" value="' + esc(d.pts) + '" data-p="epts"></div><div><label class="fl">Səviyyə</label><select class="psel" data-p="elv">' + lvOpts(lvOf(d), ["0", "Təyin olunmayıb"]) + '</select><p class="hint">Summativ testi səviyyəyə görə düzəltmək üçündür.</p></div>';
-  if (d.type === "mc") h += '<div><div class="fl">Variantları qarışdır</div><label class="ck"><input type="radio" name="rn" value="0" data-p="ernd"' + (!d.rnd ? " checked" : "") + "><span>Xeyr</span></label><label class=\"ck\"><input type=\"radio\" name=\"rn\" value=\"1\" data-p=\"ernd\"" + (d.rnd ? " checked" : "") + "><span>Bəli</span></label></div>";
+  var d = ED.d, t = d.type, sv = !!d.sv, es = t === "essay", auto = !es && !sv, h = '<div class="f2">';
+  if (!sv) h += '<div><label class="fl">Maksimum bal</label><input class="pin sm" type="number" min="0.5" step="0.5" value="' + esc(d.pts) + '" data-p="epts"><p class="hint">' + (es ? "Bu suala verə biləcəyiniz ən yüksək bal." : "Düzgün cavab üçün verilən bal. Order və uyğunluqda qismən düzgün cavaba qismən bal verilir.") + "</p></div>";
+  if ((t === "mc" && !sv) || t === "tf" || t === "short") h += '<div><label class="fl">Səhv cavab üçün bal <small>məcburi deyil</small></label><input class="pin sm" type="text" inputmode="decimal" value="' + esc(d.neg == null ? "" : d.neg) + '" data-p="eneg" placeholder="0" autocomplete="off"><p class="hint">Səhv cavab verənin balından çıxmaq üçün mənfi işarə ilə yazın (məs. <b>-1</b>). Boş və ya 0 — cəza yoxdur. Cavab verməyənə cəza verilmir, testin ümumi balı sıfırdan aşağı düşmür.</p></div>';
+  if (t === "mc" && d.multi) h += '<div><label class="fl">Maksimum seçilə bilən cavab sayı <small>məcburi deyil</small></label><input class="pin sm" type="number" min="0" max="10" step="1" value="' + esc(d.mxa || "") + '" data-p="emxa" placeholder="0"><p class="hint">0 və ya boş — məhdudiyyət yoxdur.</p></div>';
+  h += '<div><label class="fl">Səviyyə</label><select class="psel" data-p="elv">' + lvOpts(lvOf(d), ["0", "Təyin olunmayıb"]) + '</select><p class="hint">Summativ testi səviyyəyə görə düzəltmək üçündür.</p></div>';
+  if (t === "mc") h += '<div><div class="fl">Variantları qarışdır</div><label class="ck"><input type="radio" name="rn" value="0" data-p="ernd"' + (!d.rnd ? " checked" : "") + "><span>Xeyr</span></label><label class=\"ck\"><input type=\"radio\" name=\"rn\" value=\"1\" data-p=\"ernd\"" + (d.rnd ? " checked" : "") + "><span>Bəli</span></label></div>";
+  h += '</div><div class="stg">';
+  if (!sv) h += '<label class="ck"><input type="checkbox" data-p="eshowmax"' + (d.showMax ? " checked" : "") + "><span>Sualda maksimum balı göstər</span></label>";
+  h += '<label class="ck"><input type="checkbox" data-p="eforce"' + (d.force ? " checked" : "") + "><span>Sual ilk dəfə göstəriləndə cavab verməyə məcbur et <small>(cavabsız növbəti suala keçmək olmur)</small></span></label>";
+  if (auto) h += '<label class="ck"><input type="checkbox" data-p="estop"' + (d.stop ? " checked" : "") + "><span>Bu suala düzgün cavab verilməzsə testi dayandır <small>(sonrakı suallar qiymətləndirilmir)</small></span></label>";
   h += "</div>";
-  if (d.type === "mc") h += '<p class="hint">«Bəli» seçilsə, şagirdə variantlar hər dəfə fərqli sırada göstərilir.</p>';
-  else if (d.type === "order" || d.type === "match") h += '<p class="hint">Bu növdə elementlər şagirdə həmişə qarışıq göstərilir.</p>';
+  if (t === "mc" && d.rnd !== undefined) h += '<p class="hint">«Bəli» seçilsə, şagirdə variantlar hər dəfə fərqli sırada göstərilir.</p>';
+  else if (t === "order" || t === "match") h += '<p class="hint">Bu növdə elementlər şagirdə həmişə qarışıq göstərilir.</p>';
   $("s6").innerHTML = h;
 }
 
 /* düymə və sahələr */
-PC.etype = function (t) { syncDraft(); ED.d.type = t.value; paintS1(); paintS3(); paintS6(); pvLater(); };
+PC.etype = function (t) { syncDraft(); applyKind(ED.d, t.value); syncKind(); paintS3(); paintS6(); pvLater(); };
 PA.emode = function (t) {
   syncDraft(); var d = ED.d; d.multi = t.getAttribute("data-v") === "1";
-  if (!d.multi) { var seen = false; d.opts.forEach(function (o) { if (o.k) { if (seen) o.k = false; seen = true; } }); }
-  paintS3(); ED.dirty = true; pvLater();
+  if (!d.multi) { var seen = false; d.opts.forEach(function (o) { if (o.k) { if (seen) o.k = false; seen = true; } }); d.mxa = 0; }
+  syncKind(); paintS3(); paintS6(); ED.dirty = true; pvLater();
 };
 PC.eok = function (t) {
   var d = ED.d, i = +t.getAttribute("data-i"), on = t.checked;
@@ -2611,6 +2807,12 @@ PA.epadd = function () { syncDraft(); if (ED.d.pairs.length >= 10) return toast(
 PA.epdel = function (t) { syncDraft(); if (ED.d.pairs.length <= 2) return toast("Ən azı 2 cüt olmalıdır"); ED.d.pairs.splice(+t.getAttribute("data-i"), 1); paintS3(); ED.dirty = true; pvLater(); };
 PI.epr = function (t) { ED.d.pairs[+t.getAttribute("data-i")].r = t.value; pvLater(); };
 PI.epts = function (t) { ED.d.pts = t.value; };
+PI.eneg = function (t) { ED.d.neg = t.value; };
+PI.emxa = function (t) { ED.d.mxa = t.value; };
+PI.eref = function (t) { ED.d.ref = t.value; };
+PC.eshowmax = function (t) { ED.d.showMax = t.checked; };
+PC.eforce = function (t) { ED.d.force = t.checked; };
+PC.estop = function (t) { ED.d.stop = t.checked; };
 PC.elv = function (t) { ED.d.lv = +t.value || 0; ED.dirty = true; };
 PC.ernd = function (t) { ED.d.rnd = t.value === "1"; pvLater(); };
 PC.ecpar = function (t) { var k = catKids(W, t.value); ED.d.cat = k[0] ? k[0].id : ""; $("cchd").innerHTML = kidsOpts(t.value, ED.d.cat); };
@@ -2648,11 +2850,16 @@ function refreshPreview() {
 function finalizeQ(d) {
   var err = [], q = { id: d.id, type: d.type, q: cleanHTML(d.q), rnd: d.type === "mc" ? !!d.rnd : false, fbOk: cleanHTML(d.fbOk), fbBad: cleanHTML(d.fbBad), cat: d.cat, pts: 1, added: d.added, mod: d.mod, arch: d.arch ? 1 : 0 };
   if (!hasContent(q.q)) err.push("Sualın mətnini yazın.");
+  var sv = d.type === "mc" && !!d.sv;
   if (d.type === "mc") {
     q.multi = !!d.multi;
-    q.opts = d.opts.filter(function (o) { return hasContent(o.h); }).map(function (o) { return { h: cleanHTML(o.h), k: !!o.k }; });
+    q.opts = d.opts.filter(function (o) { return hasContent(o.h); }).map(function (o) { return { h: cleanHTML(o.h), k: !sv && !!o.k }; });
+    if (sv) q.sv = 1;
     if (q.opts.length < 2) err.push("Ən azı 2 cavab variantını doldurun.");
-    else if (!q.opts.some(function (o) { return o.k; })) err.push("Düzgün cavabı işarələyin (variantın yanındakı xana).");
+    else if (!sv && !q.opts.some(function (o) { return o.k; })) err.push("Düzgün cavabı işarələyin (variantın yanındakı xana).");
+    var mxa = clampI(d.mxa, 0, 10, 0), nk = q.opts.filter(function (o) { return o.k; }).length;
+    if (q.multi && mxa > 0) { if (!sv && mxa < nk) err.push("Maksimum seçilə bilən cavab sayı düzgün cavabların sayından (" + nk + ") az ola bilməz."); else q.mxa = mxa; }
+  } else if (d.type === "essay") { q.ref = String(d.ref || "").trim().slice(0, 600);
   } else if (d.type === "tf") q.tfAns = !!d.tfAns;
   else if (d.type === "short") {
     q.answers = d.answers.map(function (a) { return String(a).trim(); }).filter(Boolean); q.cs = !!d.cs;
@@ -2666,7 +2873,18 @@ function finalizeQ(d) {
   }
   if (!d.cat || !catById(W, d.cat)) err.push("Kateqoriya seçin.");
   var pt = num(d.pts, 1);
-  if (!(pt > 0)) err.push("Sualın balı 0-dan böyük olmalıdır."); else q.pts = pt;
+  if (sv) q.pts = 0;
+  else if (!(pt > 0)) err.push("Sualın balı 0-dan böyük olmalıdır."); else q.pts = pt;
+  var ngt = String(d.neg == null ? "" : d.neg).replace(/[\u2212\u2013\u2014]/g, "-").replace(",", ".").trim();
+  if (ngt && (d.type === "tf" || d.type === "short" || (d.type === "mc" && !sv))) {
+    var ng = parseFloat(ngt);
+    if (!isFinite(ng) || !/^[-+]?\d+(\.\d+)?$/.test(ngt)) err.push("Səhv cavab üçün bal rəqəmlə yazılmalıdır (məs. -1).");
+    else if (ng > 0) err.push("Səhv cavab üçün bal 0 və ya mənfi olmalıdır (məs. -1).");
+    else if (ng < 0) q.neg = Math.max(-1000, Math.round(ng * 100) / 100);
+  }
+  if (d.showMax && !sv) q.showMax = 1;
+  if (d.force) q.force = 1;
+  if (d.stop && d.type !== "essay" && !sv) q.stop = 1;
   if (lvOf(d)) q.lv = lvOf(d);
   return { q: q, err: err };
 }
@@ -2683,7 +2901,7 @@ function saveQ(again) {
   else { q.mod = Date.now(); W.qs = W.qs.map(function (x) { return x.id === q.id ? q : x; }); }
   delete SC[q.id];
   ED.done = true; wSave(); toast("Sual yadda saxlanıldı");
-  location.hash = again ? "#/panel/q/new?cat=" + encodeURIComponent(q.cat) + "&type=" + q.type + "&r=" + Date.now() : "#/panel/bank";
+  location.hash = again ? "#/panel/q/new?cat=" + encodeURIComponent(q.cat) + "&type=" + kindOf(q) + "&r=" + Date.now() : "#/panel/bank";
 }
 PA.esave = function () { saveQ(false); };
 PA.esave2 = function () { saveQ(true); };
@@ -2734,20 +2952,36 @@ function copyText(s, msg) {
   }
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(s).then(ok, fb); else fb();
 }
-function tmeta(t) { return testSize(t, W) + " sual · " + (t.time ? t.time + " dəq" : "vaxt limiti yoxdur") + " · keçid balı " + (t.pass || 0) + "% · " + SHOWN[t.show || "end"] + (t.sinaq ? " · ümumi sınaq bölməsində" : ""); }
+function accLabel(t) {
+  var a = accOf(t), s = a === "code" ? "Şəxsi giriş kodu (hər şagirdə ayrıca kod)" : a === "train" ? "Məşq (nəticə saxlanmır)" : ACCN[a];
+  return s + (triesOn(t) ? " · " + t.tries + " cəhd" : "");
+}
+function placeOf(t) { return t.sinaq ? "sinaq" : t.unl ? "link" : "list"; }
+function winLabel(t) { return t.from || t.to ? (t.from ? fdate(t.from, true) : "…") + " — " + (t.to ? fdate(t.to, true) : "…") : ""; }
+function tmeta(t) {
+  return testSize(t, W) + " sual · " + (t.time ? t.time + " dəq" : "vaxt limiti yoxdur") + " · keçid balı " + (t.pass || 0) + "% · " + SHOWN[t.show || "end"] + (t.sinaq ? " · ümumi sınaq bölməsində" : t.unl ? " · yalnız linklə açılır" : "") +
+    (accOf(t) !== "link" ? " · " + ACCN[accOf(t)].toLowerCase() : "") + (triesOn(t) ? " · " + t.tries + " cəhd" : "") + (t.from || t.to ? " · açıq vaxt: " + winLabel(t) : "");
+}
 function clampI(v, a, b, d) { v = parseInt(v, 10); if (!isFinite(v)) v = d; return Math.max(a, Math.min(b, v)); }
 
+/* test kateqoriyaları: yalnız panelin qruplaşdırması üçün (şagirdlər görmür) */
+var TCF = "";
+function tcName(id) { var c = (W.tcats || []).filter(function (x) { return x.id === id; })[0]; return c ? c.name : ""; }
 function pTests() {
-  var h = pHead("Testlər", '<a class="pbtn primary" href="#/panel/test/new">' + ico("plus", 18) + "Yeni test</a>");
+  var tc = W.tcats || [];
+  var h = pHead("Testlər", '<button type="button" class="pbtn" data-p="tcman">' + ico("folder", 18) + 'Kateqoriyalar</button><a class="pbtn primary" href="#/panel/test/new">' + ico("plus", 18) + "Yeni test</a>");
+  if (TCF && TCF !== "-" && !tcName(TCF)) TCF = "";
   if (!W.tests.length) h += '<div class="pempty">' + ico("file", 30) + "<p>Hələ test yoxdur. Test sual bankından seçdiyiniz suallardan və ya kateqoriyadan təsadüfi seçilən suallardan ibarət olur.</p><a class=\"pbtn primary\" href=\"#/panel/test/new\">Test yarat</a></div>";
-  W.tests.forEach(function (t) {
-    var open = t.pub !== false;
-    h += '<article class="tc"><div class="tc-h"><b>' + esc(t.name || "Adsız test") + '</b><span class="atag ' + (open ? "okt" : "") + '">' + (open ? "Şagirdlərə açıq" : "Gizli") + "</span></div>" +
+  else if (tc.length) h += '<div class="tcf"><label class="fl" for="tcf" style="margin:0">Kateqoriya</label><select class="psel" id="tcf" data-p="tcf"><option value="">Hamısı</option>' + tc.map(function (c) { return '<option value="' + esc(c.id) + '"' + (TCF === c.id ? " selected" : "") + ">" + esc(c.name) + "</option>"; }).join("") + '<option value="-"' + (TCF === "-" ? " selected" : "") + ">Kateqoriyasız</option></select></div>";
+  W.tests.filter(function (t) { return !TCF || (TCF === "-" ? !tcName(t.tc) : t.tc === TCF); }).forEach(function (t) {
+    var open = t.pub !== false, cn = tcName(t.tc);
+    h += '<article class="tc"><div class="tc-h"><b>' + esc(t.name || "Adsız test") + "</b>" + (cn ? '<span class="atag">' + esc(cn) + "</span>" : "") + '<span class="atag ' + (open ? "okt" : "") + '">' + (open ? "Şagirdlərə açıq" : "Gizli") + "</span></div>" +
       (t.desc ? '<p class="muted">' + esc(cut(t.desc, 150)) + "</p>" : "") + '<div class="meta">' + esc(tmeta(t)) + "</div>" +
       '<footer class="qa"><button data-p="tedit" data-id="' + esc(t.id) + '">Redaktə</button><button data-p="tprevw" data-id="' + esc(t.id) + '">Önizləmə</button><button data-p="tlink" data-id="' + esc(t.id) + '">Linki kopyala</button><button data-p="tdup" data-id="' + esc(t.id) + '">Dublikat</button><button class="dng" data-p="tdel" data-id="' + esc(t.id) + '">Sil</button></footer></article>';
   });
   pset(h);
 }
+PC.tcf = function (t) { TCF = t.value; pTests(); };
 PA.tedit = function (t) { location.hash = "#/panel/test/" + t.getAttribute("data-id"); };
 PA.tprevw = function (t) { var x = testById(W, t.getAttribute("data-id")); if (x) startTestPreview(x); };
 PA.tlink = function (t) {
@@ -2758,6 +2992,7 @@ PA.tlink = function (t) {
 PA.tdup = function (t) {
   var x = testById(W, t.getAttribute("data-id")); if (!x) return;
   var c = clone(x); c.id = uid("t"); c.name = (x.name || "Test") + " (nüsxə)"; c.pub = false; c.added = Date.now(); c.mod = 0;
+  if (c.gp) c.gh = pwHash(c.gp, c.id); else delete c.gh;   // parol hash-ı testin nömrəsindən asılıdır
   W.tests.push(c); wSave(); toast("Test kopyalandı"); location.hash = "#/panel/test/" + c.id;
 };
 PA.tdel = function (t) {
@@ -2768,63 +3003,208 @@ PA.tdel = function (t) {
   }, true);
 };
 
-/* ----- test redaktoru ----- */
+/* ----- test redaktoru (Testportal quruluşunda: sol menyu + 7 səhifə) ----- */
+var TPG = [["basic", "gear", "Əsas parametrlər"], ["qs", "bank", "Suallar meneceri"], ["sets", "repeat", "Test dəstləri"], ["access", "key", "Test girişi"], ["start", "play", "Başlanğıc səhifəsi"], ["grade", "check", "Qiymətləndirmə və yekun"], ["time", "clock", "Vaxt parametrləri"]];
+function dtVal(ms) { if (!(+ms > 0)) return ""; var d = new Date(+ms); return d.getFullYear() + "-" + p2(d.getMonth() + 1) + "-" + p2(d.getDate()) + "T" + p2(d.getHours()) + ":" + p2(d.getMinutes()); }
+function dtMs(v) { var m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(v || ""); return m ? new Date(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]).getTime() : 0; }
+function tstep(title, body) { return '<section class="step"><h3>' + title + "</h3>" + body + "</section>"; }
+function tpage(pg, secs) { return '<div class="ecard tpage" data-pg="' + pg + '" hidden>' + secs + "</div>"; }
+function tinfo(ic, h) { return '<div class="pinfo">' + ico(ic, 20) + "<div>" + h + "</div></div>"; }
+function embedCode(l) { return '<iframe src="' + l + '" width="100%" height="720" style="border:0" loading="lazy" title="Test"></iframe>'; }
+
 function pTestEditor(id) {
   var src = id ? testById(W, id) : null;
   if (id && !src) return pset(pHead("Test tapılmadı", "", ["#/panel/tests", "Testlər"]) + '<div class="pempty"><p>Bu test silinib və ya mövcud deyil.</p></div>');
   var d = src ? clone(src) : { id: uid("t"), name: "", desc: "", items: [], time: 15, pass: 50, shuffleQ: true, show: "end", pub: true, access: "link", added: Date.now(), mod: 0 };
   if (!d.items) d.items = [];
-  ED = { kind: "test", d: d, isNew: !src, dirty: false, done: false, hash: location.hash };
-  pset(pHead(src ? "Testi redaktə et" : "Yeni test", "", ["#/panel/tests", "Testlər"]) + '<div id="eerr"></div><div class="ecard">' +
-    '<section class="step"><h3><i class="sn">1</i>Əsas məlumat</h3><label class="fl">Testin adı</label><input class="pin" data-p="tname" value="' + esc(d.name) + '" placeholder="Məs: 7-ci sinif, I yarımil sınağı" maxlength="120">' +
-    '<label class="fl">Təsvir <small>məcburi deyil</small></label><textarea class="pin" rows="2" data-p="tdesc" placeholder="Şagirdlər testə başlamazdan əvvəl görəcək qısa qeyd" maxlength="400">' + esc(d.desc || "") + "</textarea></section>" +
-    '<section class="step"><h3><i class="sn">2</i>Suallar</h3><p class="hint">Suallar bankdan seçilir (səviyyəyə görə süzmək olar). «Təsadüfi» sətri hər şagirdə seçilmiş kateqoriyadan və səviyyədən fərqli suallar verir. Summativ üçün hər səviyyəyə ayrıca sətir əlavə edin.</p><div id="titems"></div>' +
-    '<div class="addrow"><button type="button" class="pbtn" data-p="tpick">' + ico("bank", 18) + 'Bankdan sual seç</button><button type="button" class="pbtn" data-p="trand">' + ico("repeat", 18) + 'Təsadüfi (kateqoriya, səviyyə)</button></div><div id="tsum" class="tsum"></div></section>' +
-    '<section class="step"><h3><i class="sn">3</i>Parametrlər</h3><div class="f2"><div><label class="fl">Vaxt limiti (dəqiqə)</label><input class="pin sm" type="number" min="0" max="300" data-p="ttime" value="' + esc(d.time || 0) + '"><p class="hint">0 yazsanız, vaxt məhdudiyyəti olmur.</p></div>' +
-    '<div><label class="fl">Keçid balı (%)</label><input class="pin sm" type="number" min="0" max="100" data-p="tpass" value="' + esc(d.pass == null ? 50 : d.pass) + '"></div></div>' +
-    '<label class="fl">Cavabların göstərilməsi</label><select class="psel" data-p="tshow" style="max-width:360px"><option value="each"' + (d.show === "each" ? " selected" : "") + '>Hər sualdan sonra düzgün cavab göstərilsin</option><option value="end"' + (!d.show || d.show === "end" ? " selected" : "") + '>Test bitəndə baxış göstərilsin</option><option value="none"' + (d.show === "none" ? " selected" : "") + ">Düzgün cavablar göstərilməsin</option></select>" +
-    '<label class="fl">Giriş üsulu</label><select class="psel" data-p="tacc" style="max-width:360px"><option value="link"' + (d.access === "code" ? "" : " selected") + '>Link ilə (kodsuz)</option><option value="code"' + (d.access === "code" ? " selected" : "") + '>Kodla (hər şagirdə birdəfəlik kod)</option></select><p class="hint">Kodları «Nəticələr → İstifadə olunmamış kodlar» səhifəsində yaradırsınız (Google bulud lazımdır).</p>' +
-    '<label class="ck" style="margin-top:14px"><input type="checkbox" data-p="tshuf"' + (d.shuffleQ ? " checked" : "") + "><span>Suallar qarışıq sırada verilsin</span></label>" +
-    '<label class="ck"><input type="checkbox" data-p="tpub"' + (d.pub !== false ? " checked" : "") + "><span>Şagirdlərə açıq olsun (testlər siyahısında görünsün)</span></label>" +
-    '<label class="ck"><input type="checkbox" data-p="tsinaq"' + (d.sinaq ? " checked" : "") + "><span>«Ümumi sınaq» bölməsində göstərilsin <small>(cavablar həmişə sonda çıxır, «Testlər» siyahısında görünmür)</small></span></label></section>" +
-    '<section class="step"><h3><i class="sn">4</i>Şagird linki</h3><div id="tlink"></div></section></div>' +
+  d.access = accOf(d);
+  ED = { kind: "test", d: d, isNew: !src, dirty: false, done: false, hash: location.hash, pg: "basic" };
+  $("pmain").className = "pmain wide";
+  var basic = tstep("Əsas parametrlər",
+    '<label class="fl">Testin adı</label><input class="pin" data-p="tname" value="' + esc(d.name) + '" placeholder="Məs: 7-ci sinif, I yarımil sınağı" maxlength="120">' +
+    '<label class="fl">Test kateqoriyası <small>testləri paneldə qruplaşdırmaq üçün, şagirdlər görmür</small></label><div class="lnk"><select class="psel" id="ttc" data-p="ttc" aria-label="Test kateqoriyası"></select><button type="button" class="pbtn" data-p="tcatnew">' + ico("plus", 18) + "Kateqoriya yarat</button></div>" +
+    '<label class="fl">Qeyd <small>yalnız sizə görünür, şagirdlərə çatmır</small></label><textarea class="pin" rows="3" data-p="tnote" placeholder="Məs: 7B sinfi üçün, mart ayında keçirilir" maxlength="600">' + esc(d.note || "") + "</textarea>");
+  var qs = tstep("Suallar meneceri",
+    '<p class="hint">Hər şagirdə eyni olan sabit suallar. Suallar bankdan seçilir (kateqoriyaya, səviyyəyə və mətnə görə süzmək olar).</p><div id="titems"></div>' +
+    '<div class="addrow"><button type="button" class="pbtn" data-p="tpick">' + ico("bank", 18) + 'Bankdan sual seç</button></div><div id="tsum" class="tsum"></div>' +
+    '<label class="ck" style="margin-top:14px"><input type="checkbox" data-p="tshuf"' + (d.shuffleQ ? " checked" : "") + "><span>Suallar qarışıq sırada verilsin</span></label>");
+  var sets = tstep("Test dəstləri",
+    '<p class="hint">«Təsadüfi dəst» hər şagirdə seçilmiş kateqoriyadan və səviyyədən fərqli suallar verir. Summativ üçün hər səviyyəyə ayrıca dəst əlavə edin (məs. I səviyyə: 5, II səviyyə: 5).</p><div id="tsets"></div>' +
+    '<div class="addrow"><button type="button" class="pbtn" data-p="trand">' + ico("repeat", 18) + 'Təsadüfi dəst əlavə et</button></div><div id="tsum2" class="tsum"></div>');
+  var access = tstep("Test girişi", '<label class="fl">Giriş üsulu</label><div class="accg" id="tacg" role="radiogroup" aria-label="Giriş üsulu"></div><div id="tacx"></div>' +
+      '<div id="ttrw"><label class="fl">Hər respondent üçün cəhd sayı</label><input class="pin sm" type="number" min="0" max="50" data-p="ttries" value="' + (+d.tries > 0 ? esc(d.tries) : 0) + '"><p class="hint">0 yazsanız, limit olmur. Cəhdlər şagirdin cihazında Gmail ünvanına görə sayılır; başqa cihaz və ya brauzerdən girən şagird yenidən cəhd edə bilər. Ciddi limit üçün «Şəxsi giriş kodu» seçin: hər kod bir dəfə işləyir.</p></div>') +
+    tstep("Testin yeri", '<select class="psel" data-p="tplace" id="tplace" style="max-width:min(520px,100%)" aria-label="Testin yeri"><option value="list">«Testlər» siyahısında görünsün</option><option value="sinaq">«Ümumi sınaq» bölməsində göstərilsin (cavablar həmişə sonda çıxır)</option><option value="link">Siyahıda görünməsin, yalnız linklə açılsın</option></select>') +
+    tstep("Şagird linki", '<div id="tlink"></div>');
+  var start = tstep("Başlanğıc səhifəsi", '<p class="hint">Şagird linki açanda ilk bu səhifəni görür.</p><label class="fl">Şagirdə göstərilən təsvir <small>məcburi deyil</small></label><textarea class="pin" rows="3" data-p="tdesc" placeholder="Şagirdlər testə başlamazdan əvvəl görəcək qısa qeyd" maxlength="400">' + esc(d.desc || "") + '</textarea><label class="fl">Şagirdin görəcəyi səhifə</label><div id="tprev" class="tst"></div>');
+  var grade = tstep("Qiymətləndirmə və yekun",
+    '<label class="fl">Keçid balı (%)</label><input class="pin sm" type="number" min="0" max="100" data-p="tpass" value="' + esc(d.pass == null ? 50 : d.pass) + '">' +
+    '<label class="fl">Cavabların göstərilməsi</label><select class="psel" data-p="tshow" style="max-width:min(420px,100%)"><option value="each">Hər sualdan sonra düzgün cavab göstərilsin</option><option value="end">Test bitəndə baxış göstərilsin</option><option value="none">Düzgün cavablar göstərilməsin</option></select><div id="tgnote"></div>' +
+    '<p class="hint" style="margin-top:14px">Hər sualın balı sualın özündə («Bal parametrləri») təyin edilir. Açıq cavabları və səhv cavabları nəticələr səhifəsində sonradan düzəltmək olar.</p>');
+  var time = tstep("Vaxt parametrləri",
+    '<label class="fl">Vaxt limiti (dəqiqə)</label><input class="pin sm" type="number" min="0" max="300" data-p="ttime" value="' + esc(d.time || 0) + '"><p class="hint">0 yazsanız, vaxt məhdudiyyəti olmur.</p>' +
+    '<div class="f2"><div><label class="fl">Testin açılış vaxtı <small>məcburi deyil</small></label><div class="dtw"><input class="pin" type="datetime-local" id="tfrom" data-p="tfrom" value="' + dtVal(d.from) + '" aria-label="Açılış vaxtı"><button type="button" class="pbtn sm" data-p="tfromx">Təmizlə</button></div></div>' +
+    '<div><label class="fl">Testin bağlanma vaxtı <small>məcburi deyil</small></label><div class="dtw"><input class="pin" type="datetime-local" id="tto" data-p="tto" value="' + dtVal(d.to) + '" aria-label="Bağlanma vaxtı"><button type="button" class="pbtn sm" data-p="ttox">Təmizlə</button></div></div></div>' +
+    '<p class="hint">Bu aralıqdan kənarda şagird testi başlada bilmir. Vaxt şagirdin cihazının saatına görə yoxlanılır: saatı dəyişən şagird bunu keçə bilər.</p>');
+  pset(pHead(src ? "Testi redaktə et" : "Yeni test", "", ["#/panel/tests", "Testlər"]) + '<div id="eerr"></div><div class="rctx tctx"><aside class="rsub" id="tsub"></aside><section class="rmain" id="tmain">' +
+    tpage("basic", basic) + tpage("qs", qs) + tpage("sets", sets) + tpage("access", access) + tpage("start", start) + tpage("grade", grade) + tpage("time", time) + "</section></div>" +
     '<div class="ebar"><button class="pbtn primary big" data-p="tsave">' + ico("save", 18) + 'Yadda saxla</button><button class="pbtn" data-p="tpreview">' + ico("eye", 18) + 'Önizləmə</button><span class="pspace"></span><button class="pbtn" data-p="tcancel">Ləğv et</button></div>');
-  paintItems(); paintLink();
+  paintTcats(); paintItems(); paintAcc(); paintLink(); paintStart(); paintGrade(); setPlace(); tShowPg("basic");
 }
+function paintTsub() {
+  var d = ED.d, open = !ED.isNew && d.pub !== false, sl = $("tsub").scrollLeft;
+  var h = '<div class="rsub-top"><span class="rst ' + (open ? "on" : "off") + '">' + (ED.isNew ? "YENİ" : open ? "AÇIQ" : "BAĞLI") + "</span></div>" +
+    '<button type="button" class="pbtn sm tact ' + (open ? "rsend" : "primary") + '" data-p="tact">' + (open ? "Testi bağla" : "Testi aktivləşdir") + "</button>" + '<div class="rsg">Test konfiqurasiyası</div>';
+  TPG.forEach(function (x) {
+    h += '<button type="button" class="rsl' + (ED.pg === x[0] ? " on" : "") + '" data-p="tpg" data-v="' + x[0] + '"' + (ED.pg === x[0] ? ' aria-current="page"' : "") + ">" + ico(x[1], 18) + "<span>" + x[2] + "</span>" + (x[0] === "qs" || x[0] === "sets" ? '<em data-c="' + x[0] + '"></em>' : "") + "</button>";
+  });
+  if (!ED.isNew) h += '<div class="rsg">Test gedişi və nəticələr</div><a class="rsl" href="#/panel/results/' + esc(d.id) + '/info">' + ico("stats", 18) + "<span>Nəticələr və məlumat</span>" + ico("chev", 16) + "</a>";
+  $("tsub").innerHTML = h; $("tsub").scrollLeft = sl; cntPaint();
+}
+function cntPaint() {
+  var a = ED.d.items, nq = a.filter(function (x) { return x.q; }).length, e1 = document.querySelector("#tsub em[data-c=qs]"), e2 = document.querySelector("#tsub em[data-c=sets]");
+  if (e1) e1.textContent = nq; if (e2) e2.textContent = a.length - nq;
+}
+function tShowPg(pg) {
+  ED.pg = pg;
+  [].forEach.call(document.querySelectorAll("#tmain .tpage"), function (e) { e.hidden = e.getAttribute("data-pg") !== pg; });
+  [].forEach.call(document.querySelectorAll("#tsub [data-p=tpg]"), function (b) { var on = b.getAttribute("data-v") === pg; b.classList.toggle("on", on); if (on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
+  if ($("tsub") && !document.querySelector("#tsub .rsl")) paintTsub();
+}
+PA.tpg = function (t) { tShowPg(t.getAttribute("data-v")); };
+function paintTcats() {
+  var s = $("ttc"); if (!s) return;
+  var l = W.tcats || [], v = l.some(function (c) { return c.id === ED.d.tc; }) ? ED.d.tc : "";
+  if (!v) delete ED.d.tc;
+  s.innerHTML = '<option value="">Kateqoriyasız</option>' + l.map(function (c) { return '<option value="' + esc(c.id) + '"' + (c.id === v ? " selected" : "") + ">" + esc(c.name) + "</option>"; }).join("");
+}
+PC.ttc = function (t) { if (t.value) ED.d.tc = t.value; else delete ED.d.tc; };
+/* kateqoriyalar pəncərəsi */
+function tcatModal() {
+  modal('<h3>Test kateqoriyaları</h3><p class="muted" style="margin-top:0">Kateqoriya testləri paneldə qruplaşdırmaq üçündür, şagirdlər görmür.</p><div class="lnk"><input class="pin" id="tcn" maxlength="40" placeholder="Yeni kateqoriyanın adı" autocomplete="off"><button type="button" class="pbtn primary" data-p="tcadd">' + ico("plus", 18) + 'Yarat</button></div><div id="tclist"></div><div class="md-act"><button type="button" class="pbtn" data-act="mclose">Bağla</button></div>');
+  tcPaint();
+}
+function tcPaint() {
+  var l = W.tcats || [], el = $("tclist"); if (!el) return;
+  el.innerHTML = l.length ? l.map(function (c) {
+    var n = W.tests.filter(function (t) { return t.tc === c.id; }).length;
+    return '<div class="tcrow"><span>' + esc(c.name) + " <small class=\"muted\">· " + n + ' test</small></span><button type="button" class="ibtn" data-p="tcdel" data-id="' + esc(c.id) + '" aria-label="Sil">' + ico("trash", 18) + "</button></div>";
+  }).join("") : '<p class="muted" style="margin:12px 0 0">Hələ kateqoriya yoxdur.</p>';
+}
+PA.tcatnew = function () { tcatModal(); };
+PA.tcman = function () { tcatModal(); };
+PA.tcadd = function () {
+  var inp = $("tcn"), nm = inp ? inp.value.replace(/\s+/g, " ").trim() : "";
+  if (!nm) return toast("Kateqoriyanın adını yazın");
+  if (!W.tcats) W.tcats = [];
+  if (W.tcats.some(function (c) { return norm(c.name, false) === norm(nm, false); })) return toast("Bu adda kateqoriya artıq var");
+  var c = { id: uid("tc"), name: nm.slice(0, 40) };
+  W.tcats.push(c); wSaveQ();
+  if (ED && ED.d && $("ttc")) { ED.d.tc = c.id; ED.dirty = true; paintTcats(); }
+  inp.value = ""; tcPaint(); if ($("tcf") || !ED) pTests();
+  toast("Kateqoriya yaradıldı");
+};
+PA.tcdel = function (t) {
+  var id = t.getAttribute("data-id"), c = (W.tcats || []).filter(function (x) { return x.id === id; })[0]; if (!c) return;
+  W.tcats = W.tcats.filter(function (x) { return x.id !== id; });
+  W.tests.forEach(function (x) { if (x.tc === id) delete x.tc; });
+  wSaveQ();
+  if (ED && ED.d) { if (ED.d.tc === id) delete ED.d.tc; paintTcats(); }
+  if (TCF === id) TCF = "";
+  tcPaint(); if (!ED) pTests();
+  toast("Kateqoriya silindi (testlər qalır)");
+};
+/* giriş üsulu kartları */
+function accCard(v, ic, title, text, on) {
+  return '<label class="acc' + (on ? " on" : "") + '"><input type="radio" name="tacc" value="' + v + '" data-p="tacc"' + (on ? " checked" : "") + '><span class="acc-i">' + ico(ic, 20) + '</span><span class="acc-t"><b>' + title + "</b><small>" + text + "</small></span></label>";
+}
+function paintAcc() {
+  var d = ED.d, ac = accOf(d), cl = cloudOn(), x = "";
+  $("tacg").innerHTML = accCard("link", "link", "Açıq link", "Linki bilən hər kəs ad, soyad və Gmail yazıb testi həll edir.", ac === "link") +
+    accCard("code", "key", "Şəxsi giriş kodu", "Hər şagirdə birdəfəlik kod verirsiniz. Ən sərt üsuldur.", ac === "code") +
+    accCard("group", "users", "Qrup parolu", "Bütün sinif üçün bir parol. Parolu yalnız şagirdlərə deyirsiniz.", ac === "group") +
+    accCard("train", "repeat", "Məşq", "Ad və Gmail soruşulmur, hər sualdan sonra düzgün cavab göstərilir, nəticə yazılmır.", ac === "train");
+  if (ac === "code") x = tinfo("key", (cl ? "" : "<b>Google bulud qoşulmayıb</b>: kodlar bulud olmadan işləmir. ") + "Kodlar «Nəticələr» bölməsində " + (ED.isNew ? "(əvvəlcə testi yadda saxlayın) «İstifadə olunmamış kodlar» səhifəsində" : '<a href="#/panel/results/' + esc(d.id) + '/codes">«İstifadə olunmamış kodlar» səhifəsində</a>') + " yaradılır. Hər kod yalnız bir dəfə işləyir.");
+  else if (ac === "group") x = '<label class="fl">Parol</label><div class="lnk"><input class="pin" id="tgp" data-p="tgp" value="' + esc(d.gp || "") + '" maxlength="40" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Məs: tarix7b"><button type="button" class="pbtn" data-p="tgen">' + ico("refresh", 18) + "Yarat</button></div>" +
+    '<p class="hint">Şagird testə girəndə bu parolu yazır (böyük-kiçik hərf fərqi yoxdur). Parol saytın faylında hash şəklində saxlanır: təsadüfi girişin qarşısını alır, lakin texniki bilikli şagirdi dayandırmaq üçün nəzərdə tutulmayıb.</p>';
+  else if (ac === "train") x = tinfo("info", "Məşq rejimi: şagirddən ad və Gmail istənmir, cavab hər sualdan sonra göstərilir, nəticə müəllimə göndərilmir və cədvələ düşmür. Şagird testi istədiyi qədər təkrar edə bilər.");
+  $("tacx").innerHTML = x;
+  $("ttrw").hidden = !(ac === "link" || ac === "group");
+}
+PC.tacc = function (t) {
+  var d = ED.d, v = t.value === "code" || t.value === "group" || t.value === "train" ? t.value : "link";
+  d.access = v;
+  if (v === "train" && d.sinaq) { d.sinaq = false; setPlace(); toast("Məşq testi «Testlər» siyahısında göstərilir"); }
+  paintAcc(); paintStart(); paintGrade();
+};
+PI.tgp = function (t) { ED.d.gp = t.value; };
+PA.tgen = function () {
+  var c = "abcdefghjkmnpqrstuvwxyz23456789", p = "", i;
+  for (i = 0; i < 6; i++) p += c.charAt(Math.floor(Math.random() * c.length));
+  ED.d.gp = p; var el = $("tgp"); if (el) el.value = p; ED.dirty = true;
+};
+function setPlace() { var s = $("tplace"); if (s) s.value = placeOf(ED.d); }
+PC.tplace = function (t) {
+  var v = t.value, d = ED.d;
+  if (v === "sinaq" && accOf(d) === "train") { toast("Məşq testi «Ümumi sınaq» bölməsində ola bilməz"); setPlace(); return; }
+  d.sinaq = v === "sinaq"; if (v === "link") d.unl = 1; else delete d.unl;
+  if (d.sinaq && d.show === "each") { d.show = "end"; toast("Ümumi sınaqda cavablar yalnız sonda göstərilir"); }
+  paintGrade();
+};
 function paintLink() {
-  var l = testLink(ED.d.id);
-  $("tlink").innerHTML = l ? '<div class="lnk"><input class="pin" readonly value="' + esc(l) + '" aria-label="Test linki"><button type="button" class="pbtn" data-p="tcopy">' + ico("copy", 18) + 'Kopyala</button></div><p class="hint">Test yadda saxlanıb <a href="#/panel/settings">yayımlandıqdan</a> sonra bu link şagirdlərdə açılacaq.</p>' + siteWarn() :
+  var l = testLink(ED.d.id), el = $("tlink"); if (!el) return;
+  el.innerHTML = l ? '<div class="lnk"><input class="pin" readonly value="' + esc(l) + '" aria-label="Test linki"><button type="button" class="pbtn" data-p="tcopy">' + ico("copy", 18) + 'Kopyala</button></div><p class="hint">Test yadda saxlanıb <a href="#/panel/settings">yayımlandıqdan</a> sonra bu link şagirdlərdə açılacaq.</p>' + siteWarn() +
+    '<details class="emb"><summary>Testi saytda necə yerləşdirmək olar?</summary><p class="hint">Bu kodu saytınızın (Google Sites, WordPress, Wix və s.) «HTML / Embed» blokuna yapışdırın:</p><div class="lnk"><input class="pin" readonly value="' + esc(embedCode(l)) + '" aria-label="Yerləşdirmə kodu"><button type="button" class="pbtn" data-p="tembcopy">' + ico("copy", 18) + "Kopyala</button></div></details>" :
     '<p class="hint">Link üçün sayt ünvanı lazımdır. <a href="#/panel/settings">Yayımla və ayarlar</a> səhifəsində sayt ünvanını (məs. <b>adiniz.github.io/sayt-adi</b>) yazın.</p>';
 }
 PA.tcopy = function () { copyText(testLink(ED.d.id), "Link kopyalandı"); };
+PA.tembcopy = function () { var l = testLink(ED.d.id); if (l) copyText(embedCode(l), "Yerləşdirmə kodu kopyalandı"); };
+/* başlanğıc səhifəsinin canlı nümunəsi */
+function paintStart() {
+  var el = $("tprev"); if (!el) return;
+  var d = ED.d, ac = accOf(d), n = testSize(d, W), tm = clampI(d.time, 0, 300, 0), tr = clampI(d.tries, 0, 50, 0);
+  function fk(s) { return '<div class="tst-f">' + s + "</div>"; }
+  el.innerHTML = '<div class="tst-h">' + esc(String(d.name || "").trim() || "Testin adı") + "</div>" + (String(d.desc || "").trim() ? '<p class="tst-d">' + esc(d.desc) + "</p>" : "") +
+    '<div class="tst-c"><span>' + n + " sual</span><span>" + (tm ? tm + " dəqiqə" : "Vaxt məhdudiyyəti yoxdur") + "</span><span>Keçid balı " + clampI(d.pass, 0, 100, 50) + "%</span>" + (ac === "train" ? "<span>Məşq rejimi</span>" : "") + (tr > 0 && (ac === "link" || ac === "group") ? "<span>" + tr + " cəhd</span>" : "") + "</div>" +
+    (ac === "train" ? '<p class="meta">Məşq rejimi: şagirddən heç bir məlumat istənmir.</p>' : fk("Ad") + fk("Soyad") + fk("Gmail") + (ac === "group" ? fk("Parol") : "") + (ac === "code" ? fk("Giriş kodu") : "")) +
+    '<button type="button" class="pbtn primary" tabindex="-1">' + (ac === "train" ? "Məşqə başla" : "Testə başla") + "</button>";
+}
+function paintGrade() {
+  var d = ED.d, ac = accOf(d), s = document.querySelector("#tmain [data-p=tshow]"), n = $("tgnote");
+  if (s) s.value = d.show === "each" || d.show === "none" ? d.show : "end";
+  if (n) n.innerHTML = ac === "train" ? tinfo("info", "Məşq rejimində cavablar həmişə <b>hər sualdan sonra</b> göstərilir, bu seçim nəzərə alınmır.") : d.sinaq ? tinfo("info", "«Ümumi sınaq» bölməsində cavablar yalnız test bitəndə göstərilir.") : "";
+}
+/* sual siyahıları: sabit suallar və təsadüfi dəstlər ayrı səhifələrdə, hər ikisi eyni massivdədir */
+function sibIdx(i, dir) { var a = ED.d.items, kind = !!a[i].q, j = i + dir; while (j >= 0 && j < a.length && !!a[j].q !== kind) j += dir; return j >= 0 && j < a.length ? j : -1; }
+function sumPaint() { var h = sumHTML(ED.d); if ($("tsum")) $("tsum").innerHTML = h; if ($("tsum2")) $("tsum2").innerHTML = h; }
 function paintItems() {
-  var d = ED.d, h = "";
+  var d = ED.d, hf = "", hs = "", nq = 0;
   d.items.forEach(function (it, i) {
-    var mv = '<span class="otools"><button type="button" class="ibtn" data-p="timv" data-i="' + i + '" data-d="-1" aria-label="Yuxarı"' + (i === 0 ? " disabled" : "") + ">" + ico("up", 18) + '</button><button type="button" class="ibtn" data-p="timv" data-i="' + i + '" data-d="1" aria-label="Aşağı"' + (i === d.items.length - 1 ? " disabled" : "") + ">" + ico("down", 18) + '</button><button type="button" class="ibtn" data-p="tidel" data-i="' + i + '" aria-label="Sil">' + ico("trash", 18) + "</button></span>";
+    var mv = '<span class="otools"><button type="button" class="ibtn" data-p="timv" data-i="' + i + '" data-d="-1" aria-label="Yuxarı"' + (sibIdx(i, -1) < 0 ? " disabled" : "") + ">" + ico("up", 18) + '</button><button type="button" class="ibtn" data-p="timv" data-i="' + i + '" data-d="1" aria-label="Aşağı"' + (sibIdx(i, 1) < 0 ? " disabled" : "") + ">" + ico("down", 18) + '</button><button type="button" class="ibtn" data-p="tidel" data-i="' + i + '" aria-label="Sil">' + ico("trash", 18) + "</button></span>";
     if (it.q) {
-      var q = qById(it.q);
-      h += '<div class="irow"><span class="in">' + (i + 1) + '</span><div class="ib">' + (q ? "<div>" + esc(cut(plain(q.q) || "[şəkilli sual]", 120)) + "</div><small>" + esc(typeName(q)) + " · " + esc(catPath(W, q.cat)) + (q.arch ? ' · <b class="bad">arxivdədir, testə düşməyəcək</b>' : "") + "</small>" : '<i class="bad">Bu sual bankdan silinib</i>') + "</div>" + mv + "</div>";
+      var q = qById(it.q); nq++;
+      hf += '<div class="irow"><span class="in">' + nq + '</span><div class="ib">' + (q ? "<div>" + esc(cut(plain(q.q) || "[şəkilli sual]", 120)) + "</div><small>" + esc(typeName(q)) + " · " + esc(catPath(W, q.cat)) + (q.arch ? ' · <b class="bad">arxivdədir, testə düşməyəcək</b>' : "") + "</small>" : '<i class="bad">Bu sual bankdan silinib</i>') + "</div>" + mv + "</div>";
     } else {
       var n = it.n | 0;
-      h += '<div class="irow rnd"><span class="in">' + ico("repeat", 16) + '</span><div class="ib"><div class="rrow"><select class="psel" data-p="tcat" data-i="' + i + '" aria-label="Kateqoriya"><option value="*"' + (it.cat === "*" ? " selected" : "") + '>Bütün kateqoriyalar</option>' + catOpts(W, it.cat) + '</select><select class="psel lvsel" data-p="tlv" data-i="' + i + '" aria-label="Səviyyə">' + lvOpts(lvOf(it), ["0", "Hər səviyyə"]) + '</select><label class="rn">Təsadüfi <input class="pin sm" type="number" min="1" max="200" value="' + n + '" data-p="tn" data-i="' + i + '"> sual</label></div>' +
+      hs += '<div class="irow rnd"><span class="in">' + ico("repeat", 16) + '</span><div class="ib"><div class="rrow"><select class="psel" data-p="tcat" data-i="' + i + '" aria-label="Kateqoriya"><option value="*"' + (it.cat === "*" ? " selected" : "") + '>Bütün kateqoriyalar</option>' + catOpts(W, it.cat) + '</select><select class="psel lvsel" data-p="tlv" data-i="' + i + '" aria-label="Səviyyə">' + lvOpts(lvOf(it), ["0", "Hər səviyyə"]) + '</select><label class="rn">Təsadüfi <input class="pin sm" type="number" min="1" max="200" value="' + n + '" data-p="tn" data-i="' + i + '"> sual</label></div>' +
         rndHint(it) + "</div>" + mv + "</div>";
     }
   });
-  $("titems").innerHTML = h || '<div class="pempty sm"><p>Hələ sual əlavə edilməyib.</p></div>';
-  $("tsum").innerHTML = sumHTML(d);
+  $("titems").innerHTML = hf || '<div class="pempty sm"><p>Hələ sabit sual əlavə edilməyib.</p></div>';
+  $("tsets").innerHTML = hs || '<div class="pempty sm"><p>Hələ təsadüfi dəst əlavə edilməyib.</p></div>';
+  sumPaint(); cntPaint();
 }
-PI.tname = function (t) { ED.d.name = t.value; };
-PI.tdesc = function (t) { ED.d.desc = t.value; };
-PI.ttime = function (t) { ED.d.time = t.value; };
-PI.tpass = function (t) { ED.d.pass = t.value; };
+PI.tname = function (t) { ED.d.name = t.value; paintStart(); };
+PI.tdesc = function (t) { ED.d.desc = t.value; paintStart(); };
+PI.tnote = function (t) { ED.d.note = t.value; };
+PI.ttime = function (t) { ED.d.time = t.value; paintStart(); };
+PI.tpass = function (t) { ED.d.pass = t.value; paintStart(); };
+PI.ttries = function (t) { ED.d.tries = t.value; paintStart(); };
+PI.tfrom = PC.tfrom = function (t) { var v = dtMs(t.value); if (v) ED.d.from = v; else delete ED.d.from; };
+PI.tto = PC.tto = function (t) { var v = dtMs(t.value); if (v) ED.d.to = v; else delete ED.d.to; };
+PA.tfromx = function () { delete ED.d.from; $("tfrom").value = ""; ED.dirty = true; };
+PA.ttox = function () { delete ED.d.to; $("tto").value = ""; ED.dirty = true; };
 PC.tshow = function (t) { if (ED.d.sinaq && t.value === "each") { t.value = "end"; toast("Ümumi sınaqda cavablar yalnız sonda göstərilir"); } ED.d.show = t.value; };
-PC.tsinaq = function (t) {
-  ED.d.sinaq = t.checked;
-  if (t.checked && ED.d.show === "each") { ED.d.show = "end"; var se = document.querySelector("[data-p=tshow]"); if (se) se.value = "end"; toast("Cavablar sonda göstərilir"); }
-};
-PC.tacc = function (t) { ED.d.access = t.value === "code" ? "code" : "link"; };
 PC.tshuf = function (t) { ED.d.shuffleQ = t.checked; };
-PC.tpub = function (t) { ED.d.pub = t.checked; };
 PC.tcat = function (t) { ED.d.items[+t.getAttribute("data-i")].cat = t.value; paintItems(); };
 function rndHint(it) {
   var av = poolOf(W, it).length, n = it.n | 0;
@@ -2851,11 +3231,11 @@ function sumHTML(d) {
 PI.tn = function (t) {
   var it = ED.d.items[+t.getAttribute("data-i")]; it.n = clampI(t.value, 1, 200, 1);
   var sm = t.closest(".ib").querySelector("small"); if (sm) sm.outerHTML = rndHint(it);
-  $("tsum").innerHTML = sumHTML(ED.d);
+  sumPaint();
 };
 PA.timv = function (t) {
-  var i = +t.getAttribute("data-i"), j = i + +t.getAttribute("data-d"), a = ED.d.items;
-  if (j < 0 || j >= a.length) return;
+  var i = +t.getAttribute("data-i"), j = sibIdx(i, +t.getAttribute("data-d")), a = ED.d.items;
+  if (j < 0) return;
   var x = a[i]; a[i] = a[j]; a[j] = x; paintItems(); ED.dirty = true;
 };
 PA.tidel = function (t) { ED.d.items.splice(+t.getAttribute("data-i"), 1); paintItems(); ED.dirty = true; };
@@ -2904,29 +3284,69 @@ PA.pkadd = function () {
   mclose(); paintItems(); ED.dirty = true; toast(ids.length + " sual əlavə edildi");
 };
 
-/* yadda saxla, önizləmə */
+/* yadda saxla, aktivləşdir, önizləmə */
 function finalizeTest(d) {
-  var err = [], t = { id: d.id, name: String(d.name || "").trim(), desc: String(d.desc || "").trim(), items: [], time: clampI(d.time, 0, 300, 0), pass: clampI(d.pass, 0, 100, 50), shuffleQ: !!d.shuffleQ, show: d.show === "each" || d.show === "none" ? d.show : "end", pub: d.pub !== false, added: d.added, mod: d.mod };
-  if (d.access === "code") t.access = "code";
-  if (d.sinaq) { t.sinaq = true; if (t.show === "each") t.show = "end"; }
+  var err = [], pg = "", ac = accOf(d);
+  function bad(m, p) { err.push(m); if (!pg) pg = p; }
+  var t = { id: d.id, name: String(d.name || "").trim(), desc: String(d.desc || "").trim(), items: [], time: clampI(d.time, 0, 300, 0), pass: clampI(d.pass, 0, 100, 50), shuffleQ: !!d.shuffleQ, show: d.show === "each" || d.show === "none" ? d.show : "end", pub: d.pub !== false, added: d.added, mod: d.mod };
+  if (ac !== "link") t.access = ac;
+  if (d.sinaq && ac !== "train") { t.sinaq = true; if (t.show === "each") t.show = "end"; } else if (d.unl) t.unl = 1;
   d.items.forEach(function (it) {
     if (it.q) { if (qById(it.q)) t.items.push({ q: it.q }); }
     else if (it.cat && (it.cat === "*" || catById(W, it.cat))) { var ri = { cat: it.cat, n: clampI(it.n, 1, 200, 1) }; if (lvOf(it)) ri.lv = lvOf(it); t.items.push(ri); }
   });
-  if (!t.name) err.push("Testin adını yazın.");
-  if (!t.items.length || testSize(t, W) < 1) err.push("Testə ən azı bir aktiv sual əlavə edin.");
-  return { t: t, err: err };
+  if (!t.name) bad("Testin adını yazın (Əsas parametrlər).", "basic");
+  if (!t.items.length || testSize(t, W) < 1) bad("Testə ən azı bir aktiv sual əlavə edin (Suallar meneceri və ya Test dəstləri).", "qs");
+  if (ac === "group") {
+    var gp = String(d.gp || "").trim();
+    if (!gp) bad("Qrup parolunu yazın (Test girişi).", "access"); else { t.gp = gp.slice(0, 40); t.gh = pwHash(t.gp, t.id); }
+  }
+  var tr = clampI(d.tries, 0, 50, 0); if (tr > 0 && (ac === "link" || ac === "group")) t.tries = tr;
+  if (+d.from > 0) t.from = +d.from;
+  if (+d.to > 0) t.to = +d.to;
+  if (t.from && t.to && t.to <= t.from) bad("Bağlanma vaxtı açılış vaxtından sonra olmalıdır (Vaxt parametrləri).", "time");
+  var nt = String(d.note || "").trim(); if (nt) t.note = nt.slice(0, 600);
+  if (d.tc && tcName(d.tc)) t.tc = d.tc;
+  return { t: t, err: err, pg: pg };
 }
-PA.tsave = function () {
+/* ortaq saxlama: stay=true olanda redaktor açıq qalır (Testi aktivləşdir / bağla) */
+function tSave(stay) {
   var r = finalizeTest(ED.d), box = $("eerr");
   if (r.err.length) {
     box.innerHTML = '<div class="perr">' + ico("warn", 20) + "<div><b>Test yadda saxlanılmadı:</b><ul>" + r.err.map(function (e) { return "<li>" + esc(e) + "</li>"; }).join("") + "</ul></div></div>";
+    if (r.pg) tShowPg(r.pg);
     box.scrollIntoView({ behavior: "smooth", block: "center" });
-    return;
+    return false;
   }
+  box.innerHTML = "";
   var t = r.t;
   if (ED.isNew) W.tests.push(t); else { t.mod = Date.now(); W.tests = W.tests.map(function (x) { return x.id === t.id ? t : x; }); }
-  ED.done = true; wSave(); toast("Test yadda saxlanıldı"); location.hash = "#/panel/tests";
+  wSave();
+  if (!stay) { ED.done = true; return true; }
+  ED.dirty = false;
+  if (ED.isNew) {   // yeni test ilk dəfə saxlanılır: ünvan testin öz ünvanına keçir, səhifə yenilənmir
+    ED.isNew = false; ED.hash = "#/panel/test/" + t.id; ED.stay = 1; location.hash = ED.hash;
+    var h1 = document.querySelector("#pmain .ph h1"); if (h1) h1.textContent = "Testi redaktə et";
+    paintAcc();
+  }
+  paintTsub();
+  return true;
+}
+PA.tsave = function () { if (tSave(false)) { toast("Test yadda saxlanıldı"); location.hash = "#/panel/tests"; } };
+PA.tact = function () {
+  var d = ED.d, open = !ED.isNew && d.pub !== false;
+  if (open) {
+    ask("Test bağlansın?", "Şagirdlər bu testi siyahıda görməyəcək və aça bilməyəcək. Mövcud nəticələr silinmir. Dəyişiklik <b>«Yayımla»</b> basandan sonra şagirdlərə çatır.", "Testi bağla", function () {
+      d.pub = false;
+      if (!tSave(true)) { d.pub = true; return; }
+      toast("Test bağlandı. Şagirdlərə çatması üçün yayımlayın");
+    }, true);
+    return;
+  }
+  var was = d.pub; d.pub = true;
+  if (!tSave(true)) { d.pub = was; return; }
+  if (cloudOn()) ask("Test aktivləşdirildi", "Şagirdlərin görməsi üçün indi <b>yayımlayaq</b>?", "Yayımla", function () { PA.pub(); });
+  else toast("Test aktivləşdirildi. «Yayımla və ayarlar» səhifəsindən yayımlayın");
 };
 PA.tcancel = function () {
   if (ED.dirty && !confirm("Dəyişikliklər saxlanılmayıb. Çıxmaq istəyirsiniz?")) return;
@@ -2934,14 +3354,14 @@ PA.tcancel = function () {
 };
 PA.tpreview = function () {
   var r = finalizeTest(ED.d);
-  if (r.err.length) return toast(r.err[0]);
+  if (r.err.length) { if (r.pg) tShowPg(r.pg); return toast(r.err[0]); }
   startTestPreview(r.t);
 };
 function startTestPreview(t) {
   var qs = resolveTest(t, W);
   if (!qs.length) return toast("Testdə aktiv sual yoxdur");
   modal('<div id="tpv" class="tpv"></div>', "full");
-  startSession({ kind: "tprev", title: t.name || "Test", back: "", test: t, name: "Önizləmə", show: t.show || "end", time: t.time || 0, qs: qs, host: $("tpv") });
+  startSession({ kind: "tprev", title: t.name || "Test", back: "", test: t, name: "Önizləmə", show: accOf(t) === "train" ? "each" : t.show || "end", time: t.time || 0, qs: qs, host: $("tpv") });
 }
 
 /* ===== 7b. MÜƏLLİM PANELİ: kateqoriyalar, nəticələr, yayımlama ===== */
@@ -3044,7 +3464,7 @@ function csvNum(x) { return String(x).replace(".", ","); }
 
 /* ----- yayımla və ayarlar ----- */
 function dataJS() {
-  var b = clone(W); delete b.note; b.v = 2;
+  var b = pubClone(W); b.v = 2;
   return "window.TARIX_BANK = " + JSON.stringify(b).replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029") + ";\n";
 }
 function kb(n) { return n >= 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB"; }
@@ -3080,7 +3500,7 @@ PA.bkdl = function () {
 };
 PA.wreset = function () {
   ask("Dəyişikliklər ləğv edilsin?", "Panelin iş nüsxəsi son yayımlanmış versiyaya qaytarılacaq. Yayımlanmamış bütün dəyişikliklər itəcək.", "Ləğv et və qayıt", function () {
-    var b = clone(BASE); if (b.rev == null) b.rev = 0; b.pubRev = b.rev; if (!b.settings) b.settings = {}; if (!b.tests) b.tests = [];
+    var b = clone(BASE); if (b.rev == null) b.rev = 0; b.pubRev = b.rev; if (!b.settings) b.settings = {}; if (!b.tests) b.tests = []; privKeep(b, W); if (W && W.tcats) b.tcats = W.tcats;
     W = b; wPersist(); setPstat(); cloudChanged(); paintSide("settings"); toast("Yayımlanmış versiyaya qayıdıldı"); pSettings();
   }, true);
 };
@@ -3088,16 +3508,19 @@ PA.wreset = function () {
 /* idxal: bütün HTML təmizlənir, səhv suallar atlanır */
 function sanQ(q, def) {
   if (!q || typeof q !== "object" || !TYPES[q.type]) return null;
-  var pt = num(q.pts, 1), o = { id: String(q.id || uid("q")).slice(0, 60), type: q.type, q: cleanHTML(q.q), fbOk: cleanHTML(q.fbOk), fbBad: cleanHTML(q.fbBad), cat: String(q.cat || def), pts: pt > 0 ? pt : 1, added: +q.added || Date.now(), mod: +q.mod || 0, arch: q.arch ? 1 : 0, rnd: false };
+  var sv = q.type === "mc" && !!q.sv, pt = num(q.pts, 1), o = { id: String(q.id || uid("q")).slice(0, 60), type: q.type, q: cleanHTML(q.q), fbOk: cleanHTML(q.fbOk), fbBad: cleanHTML(q.fbBad), cat: String(q.cat || def), pts: sv ? 0 : pt > 0 ? pt : 1, added: +q.added || Date.now(), mod: +q.mod || 0, arch: q.arch ? 1 : 0, rnd: false };
   if (!hasContent(o.q)) return null;
   if (lvOf(q)) o.lv = lvOf(q);
   if (q.type === "mc") {
     if (!Array.isArray(q.opts)) return null;
     o.opts = q.opts.map(function (x) { return { h: cleanHTML(x && x.h), k: !!(x && x.k) }; }).filter(function (x) { return hasContent(x.h); });
     var nk = o.opts.filter(function (x) { return x.k; }).length;
-    if (o.opts.length < 2 || !nk) return null;
-    o.multi = !!q.multi || nk > 1; o.rnd = !!q.rnd;
-  } else if (q.type === "tf") o.tfAns = !!q.tfAns;
+    if (o.opts.length < 2 || (!sv && !nk)) return null;
+    o.multi = !!q.multi || (!sv && nk > 1); o.rnd = !!q.rnd;
+    if (sv) { o.sv = 1; o.opts.forEach(function (x) { x.k = false; }); }
+    var mxa = clampI(q.mxa, 0, 10, 0); if (o.multi && mxa) o.mxa = mxa;
+  } else if (q.type === "essay") o.ref = String(q.ref || "").slice(0, 600);
+  else if (q.type === "tf") o.tfAns = !!q.tfAns;
   else if (q.type === "short") {
     o.answers = (Array.isArray(q.answers) ? q.answers : []).map(function (a) { return String(a).trim(); }).filter(Boolean);
     if (!o.answers.length) return null; o.cs = !!q.cs;
@@ -3108,6 +3531,10 @@ function sanQ(q, def) {
     o.pairs = (Array.isArray(q.pairs) ? q.pairs : []).filter(function (p) { return p && hasContent(cleanHTML(p.l)) && String(p.r || "").trim(); }).map(function (p) { return { l: cleanHTML(p.l), r: String(p.r).trim() }; });
     if (o.pairs.length < 2) return null;
   }
+  var ng = num(q.neg, 0); if (ng < 0 && negOf({ type: o.type, sv: o.sv, neg: ng })) o.neg = Math.max(-1000, ng);
+  if (q.showMax && !sv) o.showMax = 1;
+  if (q.force) o.force = 1;
+  if (q.stop && autoQ(o)) o.stop = 1;
   return o;
 }
 function sanitizeBank(b) {
@@ -3130,10 +3557,31 @@ function sanitizeBank(b) {
     if (!t || !t.name) return;
     var it = [];
     (Array.isArray(t.items) ? t.items : []).forEach(function (i) { if (i && i.q && qid[i.q]) it.push({ q: String(i.q) }); else if (i && i.cat && (i.cat === "*" || cid[i.cat])) { var ri = { cat: String(i.cat), n: clampI(i.n, 1, 200, 1) }; if (lvOf(i)) ri.lv = lvOf(i); it.push(ri); } });
-    o.tests.push({ id: String(t.id || uid("t")), name: String(t.name).slice(0, 120), desc: String(t.desc || "").slice(0, 400), items: it, time: clampI(t.time, 0, 300, 0), pass: clampI(t.pass, 0, 100, 50), shuffleQ: !!t.shuffleQ, show: (t.show === "each" && !t.sinaq) || t.show === "none" ? t.show : "end", pub: t.pub !== false, access: t.access === "code" ? "code" : "link", added: +t.added || Date.now(), mod: +t.mod || 0 });
-    if (t.sinaq) o.tests[o.tests.length - 1].sinaq = true;
+    o.tests.push({ id: String(t.id || uid("t")), name: String(t.name).slice(0, 120), desc: String(t.desc || "").slice(0, 400), items: it, time: clampI(t.time, 0, 300, 0), pass: clampI(t.pass, 0, 100, 50), shuffleQ: !!t.shuffleQ, show: (t.show === "each" && !t.sinaq) || t.show === "none" ? t.show : "end", pub: t.pub !== false, access: accOf(t), added: +t.added || Date.now(), mod: +t.mod || 0 });
+    var nt = o.tests[o.tests.length - 1];
+    if (nt.access === "link") delete nt.access;
+    if (t.sinaq) nt.sinaq = true; else if (t.unl) nt.unl = 1;
+    if (nt.access === "group") { if (t.gp) nt.gp = String(t.gp).slice(0, 40); if (t.gp) nt.gh = pwHash(nt.gp, nt.id); else if (t.gh) nt.gh = String(t.gh).slice(0, 24); }
+    if (+t.tries > 0 && nt.access !== "code" && nt.access !== "train") nt.tries = clampI(t.tries, 1, 50, 1);
+    if (+t.from > 0) nt.from = +t.from;
+    if (+t.to > 0) nt.to = +t.to;
+    if (t.note) nt.note = String(t.note).slice(0, 600);
+    if (t.tc) nt.tc = String(t.tc).slice(0, 60);
   });
+  if (Array.isArray(b.tcats)) {   // test kateqoriyaları (yalnız panelin qruplaşdırması üçün)
+    o.tcats = []; var tcid = {};
+    b.tcats.slice(0, 60).forEach(function (c) { if (c && c.name && c.id && !tcid[c.id]) { tcid[c.id] = 1; o.tcats.push({ id: String(c.id).slice(0, 60), name: String(c.name).trim().slice(0, 40) }); } });
+    o.tests.forEach(function (t) { if (t.tc && !tcid[t.tc]) delete t.tc; });
+  } else o.tests.forEach(function (t) { delete t.tc; });
   (Array.isArray(b.events) ? b.events : []).forEach(function (e) { if (Array.isArray(e) && isFinite(+e[0]) && typeof e[1] === "string") o.events.push([+e[0], e[1].slice(0, 300), e[2] === "world" ? "world" : "az"]); });
+  if (b.adj && typeof b.adj === "object") {   // nəticələrə müəllim düzəlişləri: {nəticə id: {sual id: bal}}
+    o.adj = {};
+    Object.keys(b.adj).slice(0, 5000).forEach(function (rid) {
+      var m = b.adj[rid]; if (!m || typeof m !== "object") return;
+      var z = {}, n = 0; Object.keys(m).slice(0, 400).forEach(function (qid) { var v = +m[qid]; if (isFinite(v) && v >= -1000 && v <= 1000) { z[String(qid).slice(0, 60)] = Math.round(v * 100) / 100; n++; } });
+      if (n) o.adj[String(rid).slice(0, 60)] = z;
+    });
+  }
   if (b.settings && typeof b.settings === "object") { o.settings.heading = String(b.settings.heading || "").slice(0, 80); o.settings.site = String(b.settings.site || "").slice(0, 200); if (gsOk(b.settings.cloud)) o.settings.cloud = b.settings.cloud; }
   return o;
 }
@@ -3385,8 +3833,8 @@ PA.pub = function () {
   if (PB.v === 1) { toast("Skript köhnədir: əvvəlcə yeni skripti yapışdırın"); location.hash = "#/panel/settings"; return; }
   if (ED && ED.dirty && !ED.done) return toast("Əvvəlcə sualı saxlayın, sonra yayımlayın");
   if (CL.st === "conflict") return toast("Əvvəlcə bulud fərqini həll edin (yuxarıda «Bulud: seçim lazımdır»)");
-  var c = ccfg(), rev0 = W.rev, T = Date.now(), b = clone(W);
-  delete b.note; b.v = 2; b.stamp = T; b.pubRev = rev0; if (!b.settings) b.settings = {}; b.settings.cloud = c.url;
+  var c = ccfg(), rev0 = W.rev, T = Date.now(), b = pubClone(W);
+  b.v = 2; b.stamp = T; b.pubRev = rev0; if (!b.settings) b.settings = {}; b.settings.cloud = c.url;
   PB.busy = true; PB.err = ""; setPstat(); pubBoxPaint();
   cpost(c.url, { a: "publish", p: c.pass, bank: b }, 180000).then(function (r) {
     PB.busy = false;
@@ -3478,7 +3926,7 @@ function resAll() {
     out.push(r);
   });
   mine.forEach(function (r) { if (!seen[r.id]) { if (r.det && !r.qd) r.qd = r.det; out.push(r); } });
-  return out.sort(function (a, b) { return (b.t || 0) - (a.t || 0); });
+  return out.map(resAdjust).sort(function (a, b) { return (b.t || 0) - (a.t || 0); });
 }
 function resLive(force) {
   if (!cloudOn()) return;
@@ -3645,7 +4093,8 @@ function rInfo(t, g) {
     '<div class="pcard"><h3>' + ico("chart", 20) + "Statistika</h3>" + (n ? '<div class="rst-in">' + ring(rAvg(rows), rAvg(rows) + "%", "orta nəticə") + '<ul class="rkv"><li><span>Keçən</span><b>' + ok + " (" + Math.round(ok / n * 100) + "%)</b></li><li><span>Keçməyən</span><b>" + (n - ok) + "</b></li><li><span>Orta vaxt</span><b>" + fdur(avgT) + "</b></li><li><span>Tamamlanıb</span><b>" + n + '</b></li></ul></div><p style="margin:10px 0 0"><a class="plink" href="' + rurl("stats") + '">Ətraflı statistika →</a></p>' : '<div class="pempty sm"><p>Hələ nəticə yoxdur.</p></div>') + "</div>" +
     '<div class="pcard"><h3>' + ico("pulse", 20) + "Şagirdlərin monitorinqi</h3>" + (cloudOn() ? '<div class="rbig">' + (RS.live.rows ? run : RS.live.st === "load" ? "…" : "—") + "</div><p class=\"meta\">indi testi işləyən şagird</p>" + (RS.live.st === "err" ? (RS.live.msg === "old" ? '<p class="meta">Monitorinq üçün skripti yeniləyin.</p>' : '<p class="meta bad">' + esc(RS.live.msg) + "</p>") : "") : '<p class="meta">Monitorinq üçün <a href="#/panel/settings">Google bulud</a> qoşulmalıdır.</p>') + '<p style="margin:10px 0 0"><a class="plink" href="' + rurl("monitor") + '">Monitorinqi aç →</a></p></div>' +
     '<div class="pcard rwide"><h3>' + ico("gear", 20) + "Konfiqurasiya xülasəsi</h3>" + (t ? '<ul class="rkv rkv2"><li><span>Vəziyyət</span><b>' + (t.pub !== false ? '<span class="rst on">Açıq</span>' : '<span class="rst off">Bağlı</span>') + "</b></li>" +
-      "<li><span>Giriş üsulu</span><b>" + (t.access === "code" ? "Kodla (hər şagirdə ayrıca kod)" : "Link ilə (kodsuz)") + "</b></li>" +
+      "<li><span>Giriş üsulu</span><b>" + esc(accLabel(t)) + "</b></li>" +
+      (t.from || t.to ? "<li><span>Açıq vaxt</span><b>" + esc(winLabel(t)) + "</b></li>" : "") + (t.sinaq ? "<li><span>Yeri</span><b>Ümumi sınaq bölməsi</b></li>" : t.unl ? "<li><span>Yeri</span><b>Yalnız linklə açılır</b></li>" : "") +
       "<li><span>Suallar</span><b>" + testSize(t, W) + "</b></li><li><span>Vaxt limiti</span><b>" + (t.time ? t.time + " dəqiqə" : "yoxdur") + "</b></li><li><span>Keçid balı</span><b>" + (t.pass == null ? 50 : t.pass) + "%</b></li>" +
       "<li><span>Cavablar</span><b>" + ({ each: "hər sualdan sonra", end: "test bitəndə", none: "göstərilmir" }[t.show || "end"]) + "</b></li></ul>" +
       '<label class="fl">Şagird linki</label>' + (link ? '<div class="lnk"><input class="pin" readonly value="' + esc(link) + '" aria-label="Test linki"><button type="button" class="pbtn" data-p="rcopy" data-v="' + esc(link) + '">' + ico("copy", 18) + "Kopyala</button></div>" : '<p class="meta">Link üçün <a href="#/panel/settings">sayt ünvanını</a> yazın.</p>') +
@@ -3727,7 +4176,7 @@ var RCOL = {
   fn: { t: "Ad", v: function (r) { return esc(nameParts(r.nm)[0] || "—"); }, s: function (r) { return nameParts(r.nm)[0].toLocaleLowerCase("az"); }, x: function (r) { return nameParts(r.nm)[0]; } },
   ln: { t: "Soyad", v: function (r) { return esc(nameParts(r.nm)[1] || "—"); }, s: function (r) { return nameParts(r.nm)[1].toLocaleLowerCase("az"); }, x: function (r) { return nameParts(r.nm)[1]; } },
   em: { t: "Gmail", v: function (r) { return r.em ? esc(r.em) : "—"; }, s: function (r) { return (r.em || "").toLowerCase(); }, x: function (r) { return r.em || ""; } },
-  tot: { t: "Ümumi bal", v: function (r) { return '<span class="rpill ' + (r.ok ? "ok" : "bad") + '">' + esc(rTot(r)) + "</span>"; }, s: function (r) { return r.pc; }, x: rTot },
+  tot: { t: "Ümumi bal", v: function (r) { return '<span class="rpill ' + (r.ok ? "ok" : "bad") + '">' + esc(rTot(r)) + "</span>" + (r.o ? '<em class="adjb" title="Müəllim balı düzəldib">' + ico("edit", 13) + "</em>" : "") + (r.pend ? '<em class="adjb pendb" title="Açıq cavablar yoxlanılmalıdır">yoxlanılmalıdır</em>' : ""); }, s: function (r) { return r.pc; }, x: rTot },
   cats: { t: "Kateqoriya üzrə bal", ns: 1, v: function (r) { var c = rCatScores(r); return c.length ? c.map(function (x) { return '<span class="rcs"><i>' + esc(cut(x.name, 26)) + "</i> <b>" + fmtN(x.got) + "/" + fmtN(x.mx) + "</b></span>"; }).join("") : "—"; }, s: function (r) { return r.pc; }, x: rCatTxt },
   lvl: { t: "Səviyyə üzrə bal", ns: 1, v: function (r) { var c = rLvScores(r); return c.length ? c.map(function (x) { return '<span class="rcs"><i>' + esc(x.name) + "</i> <b>" + fmtN(x.got) + "/" + fmtN(x.mx) + "</b></span>"; }).join("") : "—"; }, s: function (r) { return r.pc; }, x: rLvTxt },
   st: { t: "Başlama tarixi", v: function (r) { return fdt(rStart(r)); }, s: rStart, x: function (r) { return fdt(rStart(r)); } },
@@ -3737,7 +4186,7 @@ var RCOL = {
   day: { t: "Tarix", v: function (r) { return fday(r.t); }, s: function (r) { return r.t; }, x: function (r) { return fday(r.t); } },
   sc: { t: "Bal", v: function (r) { return fmtN(r.sc) + " / " + fmtN(r.mx); }, s: function (r) { return r.sc; }, x: function (r) { return fmtN(r.sc) + "/" + fmtN(r.mx); } },
   pc: { t: "Faiz", v: function (r) { return "<b>" + r.pc + "%</b>"; }, s: function (r) { return r.pc; }, x: function (r) { return r.pc + "%"; } },
-  ok: { t: "Nəticə", sel: [["Keçdi", "Keçdi"], ["Keçmədi", "Keçmədi"]], v: function (r) { return '<span class="atag ' + (r.ok ? "okt" : "badt") + '">' + (r.ok ? "Keçdi" : "Keçmədi") + "</span>"; }, s: function (r) { return r.ok ? 1 : 0; }, x: function (r) { return r.ok ? "Keçdi" : "Keçmədi"; } },
+  ok: { t: "Nəticə", sel: [["Keçdi", "Keçdi"], ["Keçmədi", "Keçmədi"], ["Yoxlanılmalıdır", "Yoxlanılmalıdır"]], v: function (r) { return r.pend ? '<span class="atag">Yoxlanılmalıdır</span>' : '<span class="atag ' + (r.ok ? "okt" : "badt") + '">' + (r.ok ? "Keçdi" : "Keçmədi") + "</span>"; }, s: function (r) { return r.pend ? 2 : r.ok ? 1 : 0; }, x: function (r) { return r.pend ? "Yoxlanılmalıdır" : r.ok ? "Keçdi" : "Keçmədi"; } },
   code: { t: "Giriş kodu", v: function (r) { return r.code ? esc(r.code) : "—"; }, s: function (r) { return r.code || ""; }, x: function (r) { return r.code || ""; } }
 };
 var RCOLK = ["fn", "ln", "em", "tot", "cats", "lvl", "st", "end", "time", "lp", "day", "sc", "pc", "ok", "code"];
@@ -3874,7 +4323,7 @@ PA.rcsv = function () {
   qo.forEach(function (x) { head.push(qlab(x) + " (bal)"); });
   qo.forEach(function (x) { head.push(qlab(x) + " (vaxt, san)"); });
   var data = [head].concat(rows.map(function (r) {
-    var nm = nameParts(r.nm), m = qdMap(r), cs = {}, line = [nm[0], nm[1], r.em || "", r.tn || g.name, rTot(r), csvNum(r.sc), csvNum(r.mx), r.pc, r.ok ? "Keçdi" : "Keçmədi"], ls = {};
+    var nm = nameParts(r.nm), m = qdMap(r), cs = {}, line = [nm[0], nm[1], r.em || "", r.tn || g.name, rTot(r), csvNum(r.sc), csvNum(r.mx), r.pc, r.pend ? "Yoxlanılmalıdır" : r.ok ? "Keçdi" : "Keçmədi"], ls = {};
     rCatScores(r).forEach(function (c) { cs[c.id] = c; });
     cats.forEach(function (c) { var x = cs[c.id]; line.push(x ? csvNum(x.got) : "", x ? csvNum(x.mx) : ""); });
     rLvScores(r).forEach(function (c) { ls[c.id] = c; });
@@ -3915,35 +4364,37 @@ function catTag(q) {
 }
 function qdAns(q, a) {   // saxlanılmış cavabı sualın formatına qaytarır; sual dəyişibsə null
   if (q.type === "tf") return a === null || a === undefined ? null : !!a;
-  if (q.type === "short") return String(a == null ? "" : a);
+  if (q.type === "short" || q.type === "essay") return String(a == null ? "" : a);
   if (q.type === "mc") return Array.isArray(a) ? a.filter(function (x) { return q.opts[x]; }) : [];
   if (q.type === "order") return Array.isArray(a) && a.length === q.items.length ? a : null;
   return Array.isArray(a) && a.length === q.pairs.length ? a : null;
 }
 function qdInst(q) { var it = { q: q }; if (q.type === "mc") it.ord = seq(q.opts.length); else if (q.type === "order") it.ord = seq(q.items.length); else if (q.type === "match") it.rord = seq(q.pairs.length); return it; }
-function qdBody(r, e, q) {   // cavabın göstərilməsi (variantlar, düzgün cavab işarələnir)
+function qdBase(r, e, q) {   // cavabın göstərilməsi (variantlar, düzgün cavab işarələnir)
   if (!q) return '<p class="meta">Bu sual sual bankından silinib. Yalnız bal və vaxt saxlanılıb.</p>';
   var a = qdAns(q, e[2]), h = '<div class="qtx rtc">' + q.q + "</div>";
   if ((q.mod || 0) > (r.t || 0)) h += '<div class="pwarn rqw">' + ico("warn", 18) + "<div>Bu sual testdən sonra dəyişdirilib, göstərilən cavab dəqiq olmaya bilər.</div></div>";
   if (a === null && q.type !== "tf") return h + '<p class="meta">Sual dəyişdirildiyi üçün cavabı göstərmək mümkün olmadı.</p>';
   var it = qdInst(q);
   if (!hasAns(it, a)) h += '<p class="meta rqna">Şagird bu suala cavab verməyib.</p>';
+  if (q.type === "essay") return h + (hasAns(it, a) ? '<div class="rsa"><span class="rsl2">Şagirdin cavabı</span><b class="essaytx">' + esc(a) + "</b></div>" : "");
   if (q.type === "short") {   // qısa cavab: tam mətn görünsün (bir sətirlik sahə uzun cavabı kəsir)
     var good = e[1] >= 1;
     return h + (hasAns(it, a) ? '<div class="rsa ' + (good ? "ok" : "bad") + '"><span class="rsl2">Şagirdin cavabı</span><b>' + esc(a) + "</b></div>" : "") + (good ? "" : '<p class="meta" style="margin:8px 0 0">Düzgün cavab: <b>' + esc((q.answers || []).join(" / ")) + "</b></p>");
   }
   return h + '<div class="rqa">' + ansHTML(it, a, true) + "</div>";
 }
+function qdBody(r, e, q) { return qdBase(r, e, q) + (q && !isSurvey(q) ? adjUI(r, e, q) : ""); }
 function ansText(q, a) {
   if (!q) return "";
   if (q.type === "tf") return a === null || a === undefined ? "" : a ? "Doğru" : "Yanlış";
-  if (q.type === "short") return String(a == null ? "" : a);
+  if (q.type === "short" || q.type === "essay") return String(a == null ? "" : a);
   if (q.type === "mc") return (Array.isArray(a) ? a : []).map(function (i) { return q.opts[i] ? plain(q.opts[i].h) || "[şəkil]" : ""; }).filter(Boolean).join(" | ");
   if (q.type === "order") return Array.isArray(a) ? a.map(function (i) { return plain(q.items[i] || ""); }).join(" → ") : "";
   return Array.isArray(a) ? q.pairs.map(function (p, i) { return plain(p.l) + " = " + (a[i] >= 0 && q.pairs[a[i]] ? q.pairs[a[i]].r : "—"); }).join(" | ") : "";
 }
 function corrText(q) {
-  if (!q) return "";
+  if (!q || q.type === "essay") return "";
   if (q.type === "tf") return q.tfAns ? "Doğru" : "Yanlış";
   if (q.type === "short") return (q.answers || []).join(" / ");
   if (q.type === "mc") return q.opts.filter(function (o) { return o.k; }).map(function (o) { return plain(o.h) || "[şəkil]"; }).join(" | ");
@@ -3951,8 +4402,102 @@ function corrText(q) {
   return q.pairs.map(function (p) { return plain(p.l) + " = " + p.r; }).join(" | ");
 }
 function scoreCls(f) { return f >= 1 ? "ok" : f > 0 ? "mid" : "bad"; }
-function gotPts(e) { var mx = e[4] == null ? 1 : e[4]; return Math.round(e[1] * mx * 100) / 100; }
-function ptsHTML(e) { var mx = e[4] == null ? 1 : e[4]; return '<span class="rqs ' + scoreCls(e[1]) + '">' + fmtN(gotPts(e)) + "/" + fmtN(mx) + " b.</span>"; }
+/* verilən bal: müəllim düzəlişi (e[5]) → qismən/tam bal → səhv cavab üçün çıxılan bal (neg) */
+function packedAns(q, a) { if (q.type === "tf") return a !== null && a !== undefined; if (q.type === "mc") return Array.isArray(a) && a.length > 0; return !!String(a == null ? "" : a).trim(); }
+function gotPts(e) {
+  if (e[5] != null) return Math.round(e[5] * 100) / 100;
+  var mx = e[4] == null ? 1 : e[4];
+  if (e[1] > 0) return Math.round(e[1] * mx * 100) / 100;
+  var q = qById(e[0]), ng = q ? negOf(q) : 0;
+  return ng && packedAns(q, e[2]) ? ng : 0;
+}
+function essayPend(e) { var q = qById(e[0]); return !!q && isEssay(q) && e[5] == null && packedAns(q, e[2]); }
+function ptsHTML(e) {
+  var mx = e[4] == null ? 1 : e[4], q = qById(e[0]);
+  if (q && isSurvey(q)) return '<span class="rqs">sorğu</span>';
+  if (essayPend(e)) return '<span class="rqs mid">yoxlanılmalıdır</span>';
+  return '<span class="rqs ' + scoreCls(e[1]) + '">' + fmtN(gotPts(e)) + "/" + fmtN(mx) + " b." + (e[5] != null ? '<em class="adjb" title="Müəllim balı düzəldib">' + ico("edit", 13) + "</em>" : "") + "</span>";
+}
+/* müəllimin düzəlişləri W.adj[nəticə id][sual id] = verilən bal: nəticənin nüsxəsi düzəlişlə hesablanır, original dəyişmir */
+function resAdjust(r) {
+  if (!r.qd || !r.qd.length) return r;
+  var a = W.adj && W.adj[r.id], has = false, pend = 0;
+  var qd = r.qd.map(function (e) {
+    var g = a ? a[e[0]] : null;
+    if (g == null) { if (essayPend(e)) pend++; return e; }
+    has = true;
+    var mx = e[4] == null ? 1 : e[4], x = e.slice(0, 5);
+    x[1] = mx > 0 ? Math.max(0, Math.min(1, g / mx)) : g > 0 ? 1 : 0; x[5] = g; x[6] = e[1];
+    return x;
+  });
+  if (!has && !pend) return r;
+  var x = {}; Object.keys(r).forEach(function (k) { if (k.charAt(0) !== "_") x[k] = r[k]; });
+  x.qd = qd;
+  if (pend) x.pend = pend;
+  if (has) {
+    var sc = 0; qd.forEach(function (e) { sc += gotPts(e); });
+    var t = testById(W, r.tid), pass = t && t.pass != null ? t.pass : 50;
+    x.o = { sc: r.sc, pc: r.pc, ok: r.ok };
+    x.sc = Math.max(0, Math.round(sc * 100) / 100); x.pc = pctOf(x.sc, r.mx);
+    if (!pend) x.ok = x.pc >= pass ? 1 : 0;
+  }
+  return x;
+}
+
+/* ----- balı düzəlt (test vərəqi və cavabların baxışı) ----- */
+function adjUI(r, e, q) {
+  var mx = e[4] == null ? 1 : e[4], g = gotPts(e), adjd = e[5] != null, pend = essayPend(e), lo = negOf(q) || 0, at = 'data-r="' + esc(r.id) + '" data-q="' + esc(e[0]) + '"';
+  var h = '<div class="adjp' + (adjd ? " on" : "") + '"><div class="adjh">' + ico("edit", 16) + "<b>Balı düzəlt</b>" + (adjd ? '<span class="atag okt">düzəldilib</span>' : pend ? '<span class="atag">yoxlanılmalıdır</span>' : "") + "</div>";
+  if (isEssay(q) && q.ref) h += '<p class="meta adjref"><b>Nümunə cavab:</b> ' + esc(q.ref) + "</p>";
+  h += '<div class="adjr"><label class="adjin"><span class="meta">Bal:</span><input class="pin sm" type="number" step="0.5" min="' + lo + '" max="' + mx + '" value="' + (pend ? "" : g) + '" placeholder="0" data-p="adjset" ' + at + '><span class="meta">/ ' + fmtN(mx) + "</span></label>" +
+    '<button class="pbtn sm" data-p="adjok" ' + at + ">" + ico("check", 16) + 'Düzgün say</button><button class="pbtn sm" data-p="adjno" ' + at + ">" + ico("x", 16) + "Səhv say</button>" + (adjd ? '<button class="pbtn sm" data-p="adjrst" ' + at + ">Orijinala qaytar</button>" : "") + "</div>";
+  if (q.type === "short" && packedAns(q, e[2])) h += '<div class="adjr"><button class="pbtn sm" data-p="adjall" ' + at + ">Eyni cavabı verənlərin hamısı üçün düzgün say (" + adjSame(r, e, q).length + ")</button></div>";
+  if (adjd && e[6] != null) h += '<p class="meta adjnote">Avtomatik bal: ' + fmtN(Math.round(e[6] * mx * 100) / 100) + " / " + fmtN(mx) + ". Düzəliş yalnız bu panelə aiddir, Google Cədvəldəki sətir dəyişmir.</p>";
+  return h + "</div>";
+}
+function adjSame(r, e, q) {   // eyni cavabı (hərf böyüklüyü/boşluq nəzərə alınmadan) vermiş bütün nəticələr
+  var key = norm(String(e[2] == null ? "" : e[2]), q.cs), out = [];
+  rAll(r.tid || "_").forEach(function (x) { var y = qdMap(x)[e[0]]; if (y && norm(String(y[2] == null ? "" : y[2]), q.cs) === key) out.push({ r: x, e: y }); });
+  return out;
+}
+function adjCtx(t) {
+  var rid = t.getAttribute("data-r"), qid = t.getAttribute("data-q"), r = resC().filter(function (x) { return x.id === rid; })[0], e = r ? qdMap(r)[qid] : null, q = e ? qById(qid) : null;
+  return r && e && q ? { r: r, e: e, q: q, rid: rid, qid: qid, mx: e[4] == null ? 1 : e[4] } : null;
+}
+function adjSet(rid, qid, v) {   // v === null: düzəlişi sil
+  if (!W.adj) W.adj = {};
+  if (v == null) { if (W.adj[rid]) { delete W.adj[rid][qid]; if (!Object.keys(W.adj[rid]).length) delete W.adj[rid]; } }
+  else (W.adj[rid] = W.adj[rid] || {})[qid] = Math.round(v * 100) / 100;
+}
+function adjDone(msg, bank) { if (bank) wSave(); else wSaveQ(); resInv(); keepScroll(resPaint); if (msg) toast(msg); }
+PC.adjset = function (t) {
+  var c = adjCtx(t); if (!c) return;
+  var v = parseFloat(String(t.value).replace(",", ".")); if (!isFinite(v)) return;
+  v = Math.max(negOf(c.q) || 0, Math.min(c.mx, v));
+  adjSet(c.rid, c.qid, v); adjDone("Bal düzəldildi: " + fmtN(v) + " / " + fmtN(c.mx));
+};
+PA.adjok = function (t) { var c = adjCtx(t); if (!c) return; adjSet(c.rid, c.qid, c.mx); adjDone("Düzgün sayıldı"); };
+PA.adjno = function (t) { var c = adjCtx(t); if (!c) return; adjSet(c.rid, c.qid, packedAns(c.q, c.e[2]) ? negOf(c.q) : 0); adjDone("Səhv sayıldı"); };
+PA.adjrst = function (t) { var c = adjCtx(t); if (!c) return; adjSet(c.rid, c.qid, null); adjDone("Orijinal bal qaytarıldı"); };
+var ADJ = null;
+PA.adjall = function (t) {
+  var c = adjCtx(t); if (!c || c.q.type !== "short") return;
+  var ans = String(c.e[2] == null ? "" : c.e[2]).replace(/\s+/g, " ").trim(); if (!ans) return;
+  var same = adjSame(c.r, c.e, c.q), acc = (c.q.answers || []).some(function (a) { return norm(a, c.q.cs) === norm(ans, c.q.cs); });
+  ADJ = { qid: c.qid, ans: ans, ids: same.map(function (z) { return { id: z.r.id, mx: z.e[4] == null ? 1 : z.e[4] }; }), acc: acc };
+  modal("<h3>Eyni cavabı düzgün say</h3><p><b>«" + esc(ans) + "»</b> cavabını yazan <b>" + same.length + " şagirdin</b> bu sualdakı balı maksimum edilsin?</p>" +
+    (acc ? "" : '<label class="ck"><input type="checkbox" id="adjadd" checked><span>Bu cavab sualın qəbul edilən cavablarına da əlavə olunsun <small>(sonrakı şagirdlər üçün; dəyişikliyin şagirdlərə çatması üçün sonra «Yayımla» basın)</small></span></label>') +
+    '<div class="md-act"><button class="pbtn" data-act="mclose">Ləğv et</button><button class="pbtn primary" data-p="adjallgo">Düzgün say</button></div>');
+};
+PA.adjallgo = function () {
+  var A = ADJ; if (!A) return;
+  var add = $("adjadd") && $("adjadd").checked, q = qById(A.qid);
+  A.ids.forEach(function (z) { adjSet(z.id, A.qid, z.mx); });
+  var bank = false;
+  if (add && q && !A.acc) { q.answers = (q.answers || []).concat([A.ans]); delete SC[q.id]; bank = true; }
+  ADJ = null; mclose();
+  adjDone(A.ids.length + " şagird üçün düzgün sayıldı" + (bank ? "; cavab sual bankına da əlavə edildi (yayımlayın)" : ""), bank);
+};
 function resHint(g, rows) {   // təfərrüat yoxdur: səbəbini izah edir
   if (CR.st === "load" && cloudOn()) return '<div class="pinfo">' + ico("cloud", 20) + "<div>Sual-sual məlumat yüklənir…</div></div>";
   if (scriptOld()) return oldNote("Hər sualın cavabını və vaxtını görmək");
@@ -3976,7 +4521,7 @@ function rSheet(t, g) {
     '<span class="pspace"></span><button class="pbtn sm" data-p="rscsv" data-id="' + esc(r.id) + '">' + ico("download", 16) + 'Yüklə</button><button class="pbtn sm danger" data-p="rsdel" data-id="' + esc(r.id) + '">' + ico("trash", 16) + "Sil</button></div>";
   var start = r.t - (r.d || 0) * 1000, pctT = lim ? Math.min(100, Math.round((r.d || 0) / lim * 100)) : 0;
   h += '<div class="rgrid rg3"><div class="pcard"><h3>' + ico("users", 20) + 'Şagird</h3><ul class="rkv"><li><span>Ad, soyad</span><b>' + esc(r.nm || "—") + "</b></li>" + (r.em ? "<li><span>Gmail</span><b>" + esc(r.em) + "</b></li>" : "") + (r.code ? "<li><span>Giriş kodu</span><b>" + esc(r.code) + "</b></li>" : "") + "<li><span>Test</span><b>" + esc(r.tn || g.name) + "</b></li></ul></div>" +
-    '<div class="pcard"><h3>' + ico("chart", 20) + 'Nəticə</h3><div class="rst-in">' + ring(r.pc, r.pc + "%", fmtN(r.sc) + "/" + fmtN(r.mx) + " b.") + '<div><span class="atag ' + (r.ok ? "okt" : "badt") + '">' + (r.ok ? "Keçdi" : "Keçmədi") + '</span><p class="meta" style="margin:8px 0 0">Test bitib · keçid balı ' + (t && t.pass != null ? t.pass : 50) + "%</p></div></div></div>" +
+    '<div class="pcard"><h3>' + ico("chart", 20) + 'Nəticə</h3><div class="rst-in">' + ring(r.pc, r.pc + "%", fmtN(r.sc) + "/" + fmtN(r.mx) + " b.") + '<div>' + (r.pend ? '<span class="atag">Yoxlanılmalıdır</span>' : '<span class="atag ' + (r.ok ? "okt" : "badt") + '">' + (r.ok ? "Keçdi" : "Keçmədi") + "</span>") + '<p class="meta" style="margin:8px 0 0">Test bitib · keçid balı ' + (t && t.pass != null ? t.pass : 50) + "%" + (r.pend ? " · " + r.pend + " açıq cavab yoxlanılmalıdır" : "") + (r.o ? " · avtomatik nəticə: " + fmtN(r.o.sc) + "/" + fmtN(r.mx) + " (" + r.o.pc + "%)" : "") + "</p></div></div></div>" +
     '<div class="pcard"><h3>' + ico("clock", 20) + 'Vaxt</h3><p class="rtot">' + fdur(r.d) + (lim ? '<small> / ' + fdur(lim) + "</small>" : "") + "</p>" + (lim ? '<div class="rprog"><i style="width:' + pctT + '%"></i></div>' : "") +
     '<ul class="rkv"><li><span>Başlama</span><b>' + fhm(start) + "</b></li><li><span>Tarix</span><b>" + fdate(r.t) + "</b></li><li><span>Bitmə</span><b>" + fhm(r.t) + "</b></li>" + (r.qd && r.qd.length ? "<li><span>Sual başına orta vaxt</span><b>" + fdur(r.qd.reduce(function (z, e) { return z + (e[3] || 0); }, 0) / r.qd.length) + "′</b></li>" : "") + (r.lp != null ? "<li><span>Səhifəni tərk etmə sayı</span><b>" + r.lp + "</b></li>" : "") + "</ul></div></div>";
   if (!r.qd || !r.qd.length) return h + resHint(g, rows);
@@ -4029,15 +4574,15 @@ function rAnswers(t, g) {
   if (!g.rows.length) return h + '<div class="pempty">' + ico("list", 30) + "<p>Hələ bu testin nəticəsi yoxdur.</p></div>";
   var qo = qOrder(g.id);
   if (!qo.length) return h + resHint(g, rows);
-  var list = RS.aonly ? qo.filter(function (x) { return x.q && x.q.type === "short"; }) : qo;
-  var tog = '<label class="ck rtog"><input type="checkbox" data-p="raonly"' + (RS.aonly ? " checked" : "") + "><span>Yalnız qısa cavablı (açıq) suallar</span></label>";
-  if (!list.length) return h + '<div class="rpick">' + tog + '</div><div class="pempty sm"><p>Bu testdə qısa cavablı sual yoxdur.</p></div>';
+  var list = RS.aonly ? qo.filter(function (x) { return x.q && (x.q.type === "short" || x.q.type === "essay"); }) : qo;
+  var tog = '<label class="ck rtog"><input type="checkbox" data-p="raonly"' + (RS.aonly ? " checked" : "") + "><span>Yalnız yazılı cavablı (qısa və açıq) suallar</span></label>";
+  if (!list.length) return h + '<div class="rpick">' + tog + '</div><div class="pempty sm"><p>Bu testdə yazılı cavablı sual yoxdur.</p></div>';
   var cur = list[0], i = 0; list.forEach(function (x, k) { if (x.id === RS.qid) { cur = x; i = k; } });
   var q = cur.q;
   h += '<div class="rpick"><label class="inl"><select class="psel rqsel" data-p="rwq" aria-label="Sual">' + list.map(function (x) { return '<option value="' + esc(x.id) + '"' + (x.id === cur.id ? " selected" : "") + ">" + esc(x.lb + ". " + qSnip(x.q, 70)) + "</option>"; }).join("") + "</select></label>" +
     navBtn(i > 0 ? rurl("answers", "?q=" + encodeURIComponent(list[i - 1].id)) : "", true, "Əvvəlki sual") + navBtn(i < list.length - 1 ? rurl("answers", "?q=" + encodeURIComponent(list[i + 1].id)) : "", false, "Növbəti sual") + tog + "</div>";
   h += '<div class="pcard"><div class="rct"><h3>' + ico("file", 20) + esc(cur.lb) + ". " + (q ? esc(typeName(q)) : "Sual silinib") + "</h3>" + (q ? catTag(q) : "") + "</div>" +
-    (q ? '<div class="qtx rtc">' + q.q + '</div><p class="meta" style="margin:10px 0 6px"><b>Düzgün cavab:</b></p>' + (q.type === "short" ? '<div class="rchips">' + (q.answers || []).map(function (a) { return '<span class="rchip">' + esc(a) + "<small>" + fmtN(ptsOf(q)) + " b.</small></span>"; }).join("") + "</div>" + (q.cs ? '<p class="meta">Böyük/kiçik hərf fərqləndirilir.</p>' : "") : '<div class="rqa">' + ansHTML(qdInst(q), correctAns(q), true) + "</div>") +
+    (q ? '<div class="qtx rtc">' + q.q + '</div><p class="meta" style="margin:10px 0 6px"><b>' + (q.sv ? "Sorğu sualı (düzgün cavab yoxdur)" : q.type === "essay" ? "Nümunə cavab" : "Düzgün cavab") + ':</b></p>' + (q.type === "essay" ? '<p class="meta">' + (q.ref ? esc(q.ref) : "Nümunə cavab yazılmayıb.") + "</p>" : q.sv ? "" : q.type === "short" ? '<div class="rchips">' + (q.answers || []).map(function (a) { return '<span class="rchip">' + esc(a) + "<small>" + fmtN(ptsOf(q)) + " b.</small></span>"; }).join("") + "</div>" + (q.cs ? '<p class="meta">Böyük/kiçik hərf fərqləndirilir.</p>' : "") : '<div class="rqa">' + ansHTML(qdInst(q), correctAns(q), true) + "</div>") +
       '<p style="margin:10px 0 0"><a class="plink" href="#/panel/q/' + esc(q.id) + '">Sualı redaktə et →</a></p>' : '<p class="meta">Bu sual sual bankından silinib.</p>') + "</div>";
   var got = rows.filter(function (r) { return qdMap(r)[cur.id]; });
   var allOpen = !!RS.open.__all;
@@ -4046,7 +4591,7 @@ function rAnswers(t, g) {
   h += '<div class="rql">';
   got.forEach(function (r) {
     var e = qdMap(r)[cur.id], key = "a:" + r.id + ":" + cur.id, open = allOpen || RS.open[key];
-    h += '<div class="rq' + (open ? " open" : "") + '"><button class="rqh" data-p="rqtog" data-k="' + esc(key) + '"><span class="rqt"><b>' + esc(r.nm || "—") + "</b>" + (q && q.type === "short" && !open ? ' <span class="meta">— ' + esc(cut(String(e[2] == null ? "" : e[2]) || "(boş)", 50)) + "</span>" : "") + '</span><span class="rqm">' + ico("clock", 14) + fdur(e[3]) + "′</span>" + ptsHTML(e) + '<span class="rqv">' + ico("chev", 18) + "</span></button>" +
+    h += '<div class="rq' + (open ? " open" : "") + '"><button class="rqh" data-p="rqtog" data-k="' + esc(key) + '"><span class="rqt"><b>' + esc(r.nm || "—") + "</b>" + (q && (q.type === "short" || q.type === "essay") && !open ? ' <span class="meta">— ' + esc(cut(String(e[2] == null ? "" : e[2]) || "(boş)", 50)) + "</span>" : "") + '</span><span class="rqm">' + ico("clock", 14) + fdur(e[3]) + "′</span>" + ptsHTML(e) + '<span class="rqv">' + ico("chev", 18) + "</span></button>" +
       (open ? '<div class="rqb">' + qdBody(r, e, q) + "</div>" : "") + "</div>";
   });
   return h + "</div></div>";
@@ -4072,29 +4617,35 @@ function rStats(t, g) {
   var rows = rDated(g.id), n = rows.length, h = rnote();
   if (!g.rows.length) return h + '<div class="pempty">' + ico("stats", 30) + "<p>Hələ bu testin nəticəsi yoxdur.</p></div>";
   if (!n) return h + '<div class="pempty sm"><p>Seçilmiş tarix aralığında nəticə yoxdur.</p></div>';
-  var ok = rows.filter(function (r) { return r.ok; }).length, passPc = Math.round(ok / n * 100), pass = t && t.pass != null ? t.pass : 50;
+  var pn = rows.filter(function (r) { return r.pend; }).length, ok = rows.filter(function (r) { return r.ok && !r.pend; }).length, passPc = Math.round(ok / Math.max(1, n - pn) * 100), pass = t && t.pass != null ? t.pass : 50;
   var bins = []; for (var b = 0; b < 10; b++) bins.push(0);
   rows.forEach(function (r) { bins[Math.min(9, Math.floor((r.pc || 0) / 10))]++; });
   h += '<div class="rgrid">' +
-    '<div class="pcard"><h3>' + ico("check", 20) + 'Testdən keçmə faizi</h3><div class="rst-in">' + ring(passPc, passPc + "%", "keçib") + '<ul class="rkv"><li><span>Keçən</span><b>' + ok + "</b></li><li><span>Keçməyən</span><b>" + (n - ok) + "</b></li><li><span>Cəmi</span><b>" + n + "</b></li><li><span>Keçid balı</span><b>" + pass + "%</b></li><li><span>Orta nəticə</span><b>" + rAvg(rows) + "%</b></li></ul></div></div>" +
+    '<div class="pcard"><h3>' + ico("check", 20) + 'Testdən keçmə faizi</h3><div class="rst-in">' + ring(passPc, passPc + "%", "keçib") + '<ul class="rkv"><li><span>Keçən</span><b>' + ok + "</b></li><li><span>Keçməyən</span><b>" + (n - ok - pn) + "</b></li>" + (pn ? "<li><span>Yoxlanılmalı (açıq cavab)</span><b>" + pn + "</b></li>" : "") + "<li><span>Cəmi</span><b>" + n + "</b></li><li><span>Keçid balı</span><b>" + pass + "%</b></li><li><span>Orta nəticə</span><b>" + rAvg(rows) + "%</b></li></ul></div></div>" +
     '<div class="pcard"><h3>' + ico("stats", 20) + "Nəticələrin bölgüsü</h3>" + rBars(bins.map(function (c, i) { return { lb: String(i * 10), top: c || "", v: c, tip: i * 10 + (i === 9 ? "–100" : "–" + (i * 10 + 9)) + "%: " + c + " şagird" }; }), { label: "Nəticələrin bölgüsü (faiz aralıqları üzrə şagird sayı)", fit: true }) + '<p class="meta rax">Faiz (hər sütun 10 faizlik aralıqdır) · şagird sayı</p></div>';
-  var qo = qOrder(g.id), qs = [];
+  var qo = qOrder(g.id), qs = [], dqs = [];   // qs: bal verilən suallar (vaxt və orta nəticə); dqs: bütün suallar (cavab bölgüsü: sorğu və açıq cavab da)
   qo.forEach(function (x) {
-    var c = 0, f = 0, s = 0;
-    rows.forEach(function (r) { var e = qdMap(r)[x.id]; if (e) { c++; f += e[1]; s += e[3] || 0; } });
+    var c = 0, f = 0, s = 0, cn = 0, skip = !!(x.q && isSurvey(x.q));   // sorğuda düzgün/səhv yoxdur: bölgü «Cavabların bölgüsü»ndə
+    rows.forEach(function (r) {
+      var e = qdMap(r)[x.id]; if (!e) return;
+      cn++;
+      if (skip || (x.q && isEssay(x.q) && e[5] == null)) return;
+      c++; f += e[1]; s += e[3] || 0;
+    });
+    if (cn) dqs.push({ x: x });
     if (c) qs.push({ x: x, c: c, pc: Math.round(f / c * 100), sec: Math.round(s / c) });
   });
-  if (!qs.length) return h + "</div>" + resHint(g, rows);
+  if (!dqs.length) return h + "</div>" + resHint(g, rows);
   var mxT = Math.max.apply(null, qs.map(function (z) { return z.sec; }).concat([1]));
-  h += '<div class="pcard rwide"><h3>' + ico("clock", 20) + "Hər suala orta vaxt</h3>" + rBars(qs.map(function (z) { return { lb: z.x.lb.replace("S", ""), top: z.sec ? fdur(z.sec).replace(/^00:/, "0:") : "", v: z.sec, cls: "tm", tip: z.x.lb + ": orta " + fdur(z.sec) + " (" + z.c + " cavab)" }; }), { max: mxT, label: "Hər suala orta cavab vaxtı" }) + '<p class="meta rax">Sual nömrəsi (x) · orta vaxt, dəq:san (y)</p></div>';
+  if (qs.length) h += '<div class="pcard rwide"><h3>' + ico("clock", 20) + "Hər suala orta vaxt</h3>" + rBars(qs.map(function (z) { return { lb: z.x.lb.replace("S", ""), top: z.sec ? fdur(z.sec).replace(/^00:/, "0:") : "", v: z.sec, cls: "tm", tip: z.x.lb + ": orta " + fdur(z.sec) + " (" + z.c + " cavab)" }; }), { max: mxT, label: "Hər suala orta cavab vaxtı" }) + '<p class="meta rax">Sual nömrəsi (x) · orta vaxt, dəq:san (y)</p></div>';
   var easy = [], mid = [], hard = [];
   qs.forEach(function (z) { (z.pc >= 70 ? easy : z.pc >= 40 ? mid : hard).push(z.x.lb); });
-  h += '<div class="pcard rwide"><h3>' + ico("chart", 20) + "Suallar üzrə orta nəticə</h3>" + rBars(qs.map(function (z) { return { lb: z.x.lb.replace("S", ""), top: z.pc + "%", v: z.pc, cls: z.pc >= 70 ? "easy" : z.pc >= 40 ? "mid" : "hard", tip: z.x.lb + ": " + z.pc + "% (" + z.c + " cavab)" }; }), { max: 100, label: "Suallar üzrə orta nəticə" }) +
+  if (qs.length) h += '<div class="pcard rwide"><h3>' + ico("chart", 20) + "Suallar üzrə orta nəticə</h3>" + rBars(qs.map(function (z) { return { lb: z.x.lb.replace("S", ""), top: z.pc + "%", v: z.pc, cls: z.pc >= 70 ? "easy" : z.pc >= 40 ? "mid" : "hard", tip: z.x.lb + ": " + z.pc + "% (" + z.c + " cavab)" }; }), { max: 100, label: "Suallar üzrə orta nəticə" }) +
     '<ul class="rleg"><li><i class="easy"></i><b>Asan</b> (70% və yuxarı): ' + (easy.join(", ") || "—") + '</li><li><i class="mid"></i><b>Orta</b> (40–69%): ' + (mid.join(", ") || "—") + '</li><li><i class="hard"></i><b>Çətin</b> (40%-dən aşağı): ' + (hard.join(", ") || "—") + "</li></ul></div>";
-  var dq = qs.filter(function (z) { return z.x.id === RS.dq; })[0] || qs[0], di = qs.indexOf(dq);
+  var dq = dqs.filter(function (z) { return z.x.id === RS.dq; })[0] || dqs[0], di = dqs.indexOf(dq);
   h += '<div class="pcard rwide"><h3>' + ico("list", 20) + "Cavabların bölgüsü</h3>" +
-    '<div class="rpick"><label class="inl"><select class="psel rqsel" data-p="rdq" aria-label="Sual">' + qs.map(function (z) { return '<option value="' + esc(z.x.id) + '"' + (z === dq ? " selected" : "") + ">" + esc(z.x.lb + ". " + qSnip(z.x.q, 70)) + "</option>"; }).join("") + "</select></label>" +
-    '<button class="ibtn" data-p="rdqn" data-d="-1"' + (di <= 0 ? " disabled" : "") + ' aria-label="Əvvəlki sual">' + ico("back", 20) + '</button><button class="ibtn" data-p="rdqn" data-d="1"' + (di >= qs.length - 1 ? " disabled" : "") + ' aria-label="Növbəti sual"><span style="display:block;transform:rotate(180deg)">' + ico("back", 20) + "</span></button>" +
+    '<div class="rpick"><label class="inl"><select class="psel rqsel" data-p="rdq" aria-label="Sual">' + dqs.map(function (z) { return '<option value="' + esc(z.x.id) + '"' + (z === dq ? " selected" : "") + ">" + esc(z.x.lb + ". " + qSnip(z.x.q, 70)) + "</option>"; }).join("") + "</select></label>" +
+    '<button class="ibtn" data-p="rdqn" data-d="-1"' + (di <= 0 ? " disabled" : "") + ' aria-label="Əvvəlki sual">' + ico("back", 20) + '</button><button class="ibtn" data-p="rdqn" data-d="1"' + (di >= dqs.length - 1 ? " disabled" : "") + ' aria-label="Növbəti sual"><span style="display:block;transform:rotate(180deg)">' + ico("back", 20) + "</span></button>" +
     '<a class="plink" href="' + rurl("answers", "?q=" + encodeURIComponent(dq.x.id)) + '">Hamısına bax →</a></div>' + distHTML(dq.x, rows) + "</div>";
   return h + "</div>";
 }
@@ -4109,12 +4660,15 @@ function distHTML(x, rows) {   // bir sualın cavab bölgüsü
   var n = es.length;
   if (!q) return '<p class="meta">Bu sual sual bankından silinib: bölgü göstərilmir.</p>';
   function row(txt, c, ok, extra) { var p = n ? Math.round(c / n * 100) : 0; return '<div class="rdr' + (ok ? " ok" : "") + '"><span class="rdb"><i style="width:' + p + '%"></i></span><b class="rdp">' + p + '%</b><span class="rdt">' + txt + (extra || "") + '</span><span class="meta rdc">' + c + "</span></div>"; }
-  var h = '<div class="qtx rtc rdq">' + q.q + '</div><p class="meta" style="margin:0 0 8px">' + n + " cavab · bu suala düzgün cavab: <b>" + Math.round(es.reduce(function (s, e) { return s + e[1]; }, 0) / (n || 1) * 100) + "%</b></p>";
+  var h = '<div class="qtx rtc rdq">' + q.q + '</div><p class="meta" style="margin:0 0 8px">' + n + " cavab" + (q.sv || q.type === "essay" ? "" : " · bu suala düzgün cavab: <b>" + Math.round(es.reduce(function (s, e) { return s + e[1]; }, 0) / (n || 1) * 100) + "%</b>") + "</p>";
   if (q.type === "mc") {
     var cnt = q.opts.map(function () { return 0; }), none = 0;
     es.forEach(function (e) { var a = qdAns(q, e[2]) || []; if (!a.length) none++; a.forEach(function (i) { cnt[i]++; }); });
     q.opts.forEach(function (o, i) { h += row('<span class="lt">' + L.charAt(i) + "</span> " + (o.h || "[şəkil]"), cnt[i], o.k, o.k ? ' <span class="atag okt">düzgün</span>' : ""); });
     h += row("Cavab seçilməyib", none, false);
+  } else if (q.type === "essay") {
+    var ans = 0, gr = 0, pd = 0; es.forEach(function (e) { if (packedAns(q, e[2])) { ans++; if (e[5] != null) gr++; else pd++; } });
+    h += row("Cavab yazanlar", ans, false) + row("Balı verilib", gr, true) + row("Yoxlanılmalı", pd, false) + row("Cavab yazılmayıb", n - ans, false) + '<p class="meta"><a class="plink" href="' + rurl("answers", "?q=" + encodeURIComponent(x.id)) + '">Cavablara baxıb bal vermək →</a></p>';
   } else if (q.type === "tf") {
     var c = [0, 0, 0]; es.forEach(function (e) { var a = qdAns(q, e[2]); c[a === null ? 2 : a ? 0 : 1]++; });
     h += row("Doğru", c[0], q.tfAns === true, q.tfAns === true ? ' <span class="atag okt">düzgün</span>' : "") + row("Yanlış", c[1], q.tfAns === false, q.tfAns === false ? ' <span class="atag okt">düzgün</span>' : "") + row("Cavab seçilməyib", c[2], false);
@@ -4149,7 +4703,7 @@ function rCodes(t, g) {
   var h = "";
   if (!cloudOn()) return '<div class="pempty">' + ico("key", 30) + '<p>Giriş kodları üçün <a href="#/panel/settings">Google bulud</a> qoşulmalıdır: kodlar Google Cədvəldə saxlanılır və hər kod yalnız bir dəfə işləyir.</p></div>';
   if (t.access !== "code") {
-    return '<div class="pcard"><h3>' + ico("key", 20) + 'Bu test kodla giriş rejimində deyil</h3><p>İndi hər kəs şagird linkindən testə girə bilər. <b>Kodla giriş</b> seçsəniz, şagird adını yazdıqdan sonra sizin verdiyiniz <b>birdəfəlik kodu</b> da yazmalı olur: kod bir şagirdə işləyir, istifadə olunandan sonra başqası ondan istifadə edə bilməz.</p>' +
+    return '<div class="pcard"><h3>' + ico("key", 20) + 'Bu test kodla giriş rejimində deyil</h3><p>İndi giriş üsulu: <b>' + esc(accLabel(t)) + '</b>. <b>Kodla giriş</b> seçsəniz, şagird adını yazdıqdan sonra sizin verdiyiniz <b>birdəfəlik kodu</b> da yazmalı olur: kod bir şagirdə işləyir, istifadə olunandan sonra başqası ondan istifadə edə bilməz.</p>' +
       '<button class="pbtn primary" data-p="caccess" data-v="code">' + ico("key", 18) + "Kodla girişi aç</button>" + '<p class="meta" style="margin:12px 0 0">Qeyd: dəyişiklik şagirdlərə <b>«Yayımla»</b> basandan sonra çatır. Kod rejimi təsadüfi girişi dayandırır; texniki bilikli şagirdi dayandırmaq üçün nəzərdə tutulmayıb.</p></div>';
   }
   resCodes(false);
@@ -4168,8 +4722,11 @@ function rCodes(t, g) {
 }
 PA.caccess = function (el) {
   var t = testById(W, RS.tid); if (!t) return;
-  t.access = el.getAttribute("data-v") === "code" ? "code" : "link"; t.mod = Date.now(); wSave(); setPstat();
-  toast(t.access === "code" ? "Kodla giriş açıldı. Yayımlamağı unutmayın." : "Kodla giriş söndürüldü. Yayımlamağı unutmayın."); resPaint();
+  var on = el.getAttribute("data-v") === "code";
+  if (on) { t.access = "code"; delete t.gp; delete t.gh; delete t.tries; }
+  else delete t.access;   // açıq link: access sahəsi saxlanmır
+  t.mod = Date.now(); wSave(); setPstat();
+  toast(on ? "Kodla giriş açıldı. Yayımlamağı unutmayın." : "Kodla giriş söndürüldü. Yayımlamağı unutmayın."); resPaint();
 };
 PA.cgen = function () {
   var n = Math.floor(+($("cn") || {}).value), t = testById(W, RS.tid), c = ccfg();
@@ -4236,12 +4793,17 @@ function studentClick(e) {
     case "startm": startMist(); break;
     case "clear": if (confirm("Bütün səhvlər siyahıdan silinsin?")) { load().mistakes = []; save(); setNav(); viewMistakes(); } break;
     case "tstart": {
-      var fi = $("fn"), li = $("ln"), ei = $("em"), fn = fi ? fi.value.replace(/\s+/g, " ").trim() : "", ln = li ? li.value.replace(/\s+/g, " ").trim() : "", em = ei ? ei.value.replace(/\s+/g, "").toLowerCase() : "", tt = testById(BK, t.getAttribute("data-id"));
+      var tt = testById(BK, t.getAttribute("data-id")); if (!tt) break;
+      var cl0 = testClosed(tt); if (cl0) { toast(cl0.msg); break; }
+      if (accOf(tt) === "train") { startTestRun(tt, "", "", t, ""); break; }   // məşq: ad və Gmail soruşulmur
+      var fi = $("fn"), li = $("ln"), ei = $("em"), fn = fi ? fi.value.replace(/\s+/g, " ").trim() : "", ln = li ? li.value.replace(/\s+/g, " ").trim() : "", em = ei ? ei.value.replace(/\s+/g, "").toLowerCase() : "";
       if (!fn || !ln) { toast(!fn ? "Adınızı yazın" : "Soyadınızı yazın"); (!fn ? fi : li).focus(); break; }
       if (ei && !/^[a-z0-9._%+\-]{1,64}@gmail\.com$/.test(em)) { toast(em ? "Gmail ünvanı düzgün deyil (məs. ad@gmail.com)" : "Gmail ünvanınızı yazın"); ei.focus(); break; }
+      var gpi = $("gp");
+      if (accOf(tt) === "group" && tt.gh && pwHash(gpi ? gpi.value : "", tt.id) !== tt.gh) { toast(gpi && gpi.value.trim() ? "Parol yanlışdır" : "Parolu yazın"); if (gpi) gpi.focus(); break; }
       var nm = fn + " " + ln;
       lsSet("tarix_user_v1", { name: nm, fn: fn, ln: ln, em: em });
-      if (tt) startTestRun(tt, nm, $("kd") ? $("kd").value : "", t, em);
+      startTestRun(tt, nm, $("kd") ? $("kd").value : "", t, em);
       break;
     }
     default: gameClick(a, t);
@@ -4267,7 +4829,7 @@ document.addEventListener("keydown", function (e) {
   if (e.key === "Escape") { if (!$("modal").hidden) mclose(); if (!$("lb").hidden) { $("lb").hidden = true; $("lb").classList.remove("z"); } return; }
   if (!S || !S.items || S.done) return;
   var ae = document.activeElement, tn = ae ? ae.tagName : "";
-  if (e.key === "Enter" && ae && ae.id === "sa") { e.preventDefault(); if (S.show === "each") lockQ(); return; }
+  if (e.key === "Enter" && ae && ae.id === "sa" && ae.tagName !== "TEXTAREA") { e.preventDefault(); if (S.show === "each") lockQ(); return; }
   if (e.ctrlKey || e.metaKey || e.altKey || tn === "INPUT" || tn === "TEXTAREA" || tn === "SELECT" || (ae && ae.isContentEditable) || S.chk[S.i]) return;
   var it = S.items[S.i], q = it.q;
   if (q.type !== "mc" && q.type !== "tf") return;
