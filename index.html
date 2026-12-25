@@ -172,6 +172,7 @@ a.card:hover,.topic:hover{border-color:#b9cdf3;box-shadow:0 2px 6px rgba(18,41,7
 .rtc ul,.rtc ol{margin:.3em 0;padding-left:1.4em}
 .rtc blockquote{margin:.4em 0;padding-left:12px;border-left:3px solid #c9d3e3;color:var(--muted)}
 .rtc font[size="1"]{font-size:.7em}.rtc font[size="2"]{font-size:.85em}.rtc font[size="4"]{font-size:1.2em}.rtc font[size="5"]{font-size:1.45em}.rtc font[size="6"]{font-size:1.8em}.rtc font[size="7"]{font-size:2.3em}
+.qno{color:var(--ac,#2456c9);font-weight:800;margin-right:2px}
 .qtx{font-size:19px;line-height:1.5;font-weight:600}
 .qhint{margin-top:10px;font-size:13.5px;color:var(--muted);font-weight:500}
 button.back{background:none;border:0;cursor:pointer;padding:6px 0}
@@ -2206,6 +2207,11 @@ function ansPack(it, a) {
   if (t === "short" || t === "essay") return String(a).slice(0, ESSAY_MAX);
   return a.slice();
 }
+/* sualın qarşısında nömrə: mətnin ilk abzasının əvvəlinə yazılır */
+function withNo(h, n) {
+  h = String(h || ""); var b = '<b class="qno">' + n + ".</b> ", m = /^\s*(<(p|div|h3|h4)\b[^>]*>)/i.exec(h);
+  return m ? m[0] + b + h.slice(m[0].length) : b + h;
+}
 function qscreen() {
   tqFlush(); tqStart();
   var n = S.items.length, it = S.items[S.i], q = it.q;
@@ -2214,7 +2220,7 @@ function qscreen() {
   var mxl = q.showMax && ptsOf(q) > 0 ? '<div class="qmax">Maksimum bal: <b>' + fmtN(ptsOf(q)) + "</b></div>" : "";
   var back = S.kind === "prev" ? "" : S.kind === "test" || S.kind === "tprev" || S.kind === "exam" ? '<button class="back" data-act="quit">' + ico("back", 18) + "Çıxış</button>" : '<a class="back" href="' + S.back + '">' + ico("back", 18) + "Çıxış</a>";
   render(back + '<div class="qhead"><span class="eyebrow">' + esc(S.title) + '</span><span class="count">' + (S.limit ? '<em class="tm" id="tm"></em>' : "") + (S.i + 1) + " / " + n + "</span></div>" +
-    '<div class="pbar"><i style="width:' + Math.round(S.i / n * 100) + '%"></i></div><div class="qcard"><div class="qtx rtc">' + q.q + "</div>" + (hint ? '<div class="qhint">' + hint + "</div>" : "") + mxl +
+    '<div class="pbar"><i style="width:' + Math.round(S.i / n * 100) + '%"></i></div><div class="qcard"><div class="qtx rtc">' + (S.kind === "prev" ? q.q : withNo(q.q, S.i + 1)) + "</div>" + (hint ? '<div class="qhint">' + hint + "</div>" : "") + mxl +
     '</div><div id="ans"></div><div id="fbk"></div><div id="act"></div>', S.kind === "prev");
   paintAns(); tickUI();
 }
@@ -2341,7 +2347,7 @@ function review() {
   var h = '<button class="back" data-act="rback">' + ico("back", 18) + "Nəticəyə qayıt</button><h1>Cavablara baxış</h1>";
   S.items.forEach(function (it, i) {
     var a = S.ans[i], f = S.fr[i], st = !hasAns(it, a) ? ["Cavabsız", ""] : isEssay(it.q) ? ["Yoxlanılacaq", "mid"] : isSurvey(it.q) ? ["Cavab verildi", ""] : f >= 1 ? ["Düzgün", "good"] : f > 0 ? ["Qismən", "mid"] : ["Səhv", "badp"];
-    h += '<div class="card rv"><div class="rv-h"><b>Sual ' + (i + 1) + '</b><span class="pill ' + st[1] + '">' + st[0] + '</span></div><div class="qtx rtc">' + it.q.q + '</div><div class="rv-a">' + ansHTML(it, a, true) + "</div>" + fbHTML(it, f, a) + "</div>";
+    h += '<div class="card rv"><div class="rv-h"><b>Sual ' + (i + 1) + '</b><span class="pill ' + st[1] + '">' + st[0] + '</span></div><div class="qtx rtc">' + withNo(it.q.q, i + 1) + '</div><div class="rv-a">' + ansHTML(it, a, true) + "</div>" + fbHTML(it, f, a) + "</div>";
   });
   render(h + '<button class="btn" data-act="rback">Nəticəyə qayıt</button>');
 }
@@ -2867,7 +2873,7 @@ function paintBank() {
   var r = bankRows();
   $("bcnt").textContent = r.length + " sual";
   var h = "";
-  r.slice(0, PF.n).forEach(function (q) { h += qCard(q); });
+  r.slice(0, PF.n).forEach(function (q, i) { h += qCard(q, i + 1); });
   if (!r.length) h = '<div class="pempty">' + ico("search", 28) + "<p>Heç bir sual tapılmadı.</p>" + (PF.st === "act" && !W.qs.length ? '<a class="pbtn primary" href="#/panel/q/new">İlk sualı əlavə et</a>' : "") + "</div>";
   if (r.length > PF.n) h += '<button class="pbtn more" data-p="bmore">Daha çox göstər (' + (r.length - PF.n) + " qalıb)</button>";
   $("blist").innerHTML = h;
@@ -2890,10 +2896,10 @@ function qExtra(q) {   // bal parametrləri (yalnız təyin olunmuşlar)
   if (q.stop) a.push("səhv cavabda test dayanır");
   return a.length ? "<dt>Parametrlər:</dt><dd>" + esc(a.join(" · ")) + "</dd>" : "";
 }
-function qCard(q) {
+function qCard(q, no) {
   var u = usedIn(q.id), nu = u.fixed.length + u.maybe.length;
-  return '<article class="qc' + (q.arch ? " arch" : "") + '" data-id="' + esc(q.id) + '"><header><b>Sual' + (q.arch ? ' <span class="atag">arxivdə</span>' : "") + '</b><span class="cp">' + esc(catPath(W, q.cat)) + '</span><span class="pts">' + (isSurvey(q) ? "bal yoxdur" : fmtN(ptsOf(q)) + " bal") + '</span><select class="psel lvs l' + lvOf(q) + '" data-p="qlv" data-id="' + esc(q.id) + '" aria-label="Səviyyə">' + lvOpts(lvOf(q), ["0", "Səviyyə —"]) + "</select></header>" +
-    '<div class="qc-b"><div class="qc-q rtc">' + (q.q || "<i>[boş]</i>") + "</div>" + (PF.compact ? "" : qBody(q)) + "</div>" +
+  return '<article class="qc' + (q.arch ? " arch" : "") + '" data-id="' + esc(q.id) + '"><header><b>Sual' + (no ? " " + no : "") + (q.arch ? ' <span class="atag">arxivdə</span>' : "") + '</b><span class="cp">' + esc(catPath(W, q.cat)) + '</span><span class="pts">' + (isSurvey(q) ? "bal yoxdur" : fmtN(ptsOf(q)) + " bal") + '</span><select class="psel lvs l' + lvOf(q) + '" data-p="qlv" data-id="' + esc(q.id) + '" aria-label="Səviyyə">' + lvOpts(lvOf(q), ["0", "Səviyyə —"]) + "</select></header>" +
+    '<div class="qc-b"><div class="qc-q rtc">' + (no ? withNo(q.q || "<i>[boş]</i>", no) : q.q || "<i>[boş]</i>") + "</div>" + (PF.compact ? "" : qBody(q)) + "</div>" +
     '<dl class="qm"><dt>Sual növü:</dt><dd>' + typeName(q) + "</dd><dt>Variantları qarışdır:</dt><dd>" + (q.type === "mc" ? (q.rnd ? "Bəli" : "Xeyr") : "—") + "</dd>" + qExtra(q) + "<dt>Əlavə edilib:</dt><dd>" + fdate(q.added) + "</dd><dt>Son dəyişiklik:</dt><dd>" + (q.mod ? fdate(q.mod, true) : "—") + "</dd><dt>ID:</dt><dd>" + esc(q.id) + "</dd></dl>" +
     '<footer class="qa"><button data-p="qans" data-id="' + esc(q.id) + '">Cavablar</button><button data-p="qedit" data-id="' + esc(q.id) + '">Redaktə</button><button data-p="qdup" data-id="' + esc(q.id) + '">Dublikat</button><button data-p="qarch" data-id="' + esc(q.id) + '">' + (q.arch ? "Arxivdən çıxar" : "Arxiv") + '</button><button class="dng" data-p="qdel" data-id="' + esc(q.id) + '">Sil</button><button data-p="qused" data-id="' + esc(q.id) + '">Harada istifadə olunub' + (nu ? " (" + nu + ")" : "") + "</button></footer></article>";
 }
@@ -3795,6 +3801,7 @@ function pSettings() {
     '<label class="fl">Şagird səhifəsinin başlığı</label><input class="pin" data-p="sset" data-k="heading" value="' + esc(s.heading || "") + '" placeholder="Mövzu testləri" maxlength="80"></div>' +
     '<div class="pcard"><h3>Ehtiyat nüsxə</h3><p>Bütün sual, test və kateqoriyalarınızı bir faylda saxlayın. Brauzerin yaddaşı silinərsə, bu fayldan bərpa edə bilərsiniz.</p><div class="qa2"><button class="pbtn" data-p="bkdl">' + ico("download", 18) + 'Ehtiyat nüsxəni yüklə</button><label class="pbtn">' + ico("upload", 18) + 'Fayldan bərpa et<input type="file" accept=".json,.js,application/json,text/javascript" data-p="impfile" hidden></label></div>' +
     '<p class="hint">Bərpa üçün ehtiyat nüsxə (.json) və ya əvvəl yüklədiyiniz <b>data.js</b> faylı da uyğundur.</p></div>' +
+    '<div class="pcard"><h3>Sual paketi əlavə et</h3><p>Hazır sual paketini (.json) <b>mövcud suallara toxunmadan</b> banka əlavə edir. Heç bir sual silinmir. Paket köhnə sualları arxivə köçürməyi də təklif edə bilər — bunu əvvəlcə sizdən soruşacaq.</p><div class="qa2"><label class="pbtn primary">' + ico("upload", 18) + 'Paket faylını seç<input type="file" accept=".json,application/json" data-p="pkfile" hidden></label></div></div>' +
     '<div class="pcard danger"><h3>Dəyişiklikləri ləğv et</h3><p>Panelin iş nüsxəsini son yayımlanmış versiyaya qaytarır. Yayımlanmamış bütün dəyişikliklər itəcək.</p><button class="pbtn danger" data-p="wreset"' + (wDirty() ? "" : " disabled") + ">Yayımlanmış versiyaya qayıt</button></div>");
   pubPing();
 }
@@ -3917,6 +3924,70 @@ PC.impfile = function (t) {
         W = b; wPersist(); setPstat(); cloudChanged(); paintSide("settings"); toast("Bərpa edildi"); pSettings();
       }, true);
     } catch (e) { toast("Fayl oxunmadı: " + e.message); }
+  };
+  r.onerror = function () { toast("Fayl oxunmadı"); };
+  r.readAsText(f); t.value = "";
+};
+
+/* sual paketi: yeni sualları mövcud suallara toxunmadan əlavə edir; paketdə göstərilən köhnə sualları (istəyə görə) arxivə köçürür */
+function pkTxt(h) {
+  var d = document.createElement("div");
+  d.innerHTML = String(h || "").replace(/<img[^>]*>/gi, " ").replace(/<br\s*\/?>|<\/(p|div|li|tr|h3|h4|blockquote)>/gi, " ");
+  return (d.textContent || "").replace(/\s+/g, " ").trim().toLowerCase();
+}
+function pkKey(q, o) { return pkTxt(q) + "\u00a6" + o.map(pkTxt).join("\u00a6"); }
+function pkCat(path, mk) {
+  var p = W.cats.filter(function (c) { return !c.parent && c.name === path[0]; })[0], k = null;
+  if (p) k = W.cats.filter(function (c) { return c.parent === p.id && c.name === path[1]; })[0];
+  if (k || !mk) return k ? k.id : "";
+  if (!p) { p = { id: uid("c"), name: path[0], parent: null, pub: true, icon: "book" }; W.cats.push(p); }
+  k = { id: uid("c"), name: path[1], parent: p.id, pub: true }; W.cats.push(k);
+  return k.id;
+}
+function pkPlan(b) {
+  var have = {}, seen = {}, add = [], dup = 0, bad = 0, arch = [], ak = {};
+  W.qs.forEach(function (x) { if (x.type === "mc" && Array.isArray(x.opts)) have[pkKey(x.q, x.opts.map(function (o) { return o.h; }))] = 1; });
+  b.qs.slice(0, 500).forEach(function (x) {
+    if (!x || typeof x.q !== "string" || !Array.isArray(x.o) || !Array.isArray(x.c) || x.c.length < 2) { bad++; return; }
+    var key = pkKey(x.q, x.o);
+    if (have[key] || seen[key]) { dup++; return; }
+    var k = +x.k, q = sanQ({ type: "mc", q: x.q, opts: x.o.map(function (h, i) { return { h: String(h), k: i === k }; }), pts: 1 }, "");
+    if (!q) { bad++; return; }
+    seen[key] = 1; add.push({ q: q, c: [String(x.c[0]).slice(0, 120), String(x.c[1]).slice(0, 120)] });
+  });
+  (Array.isArray(b.arxiv) ? b.arxiv : []).slice(0, 500).forEach(function (x) { if (x && typeof x.q === "string" && Array.isArray(x.o)) ak[pkKey(x.q, x.o)] = 1; });
+  W.qs.forEach(function (x) { if (!x.arch && x.type === "mc" && Array.isArray(x.opts) && ak[pkKey(x.q, x.opts.map(function (o) { return o.h; }))]) arch.push(x.id); });
+  return { add: add, dup: dup, bad: bad, arch: arch };
+}
+function pkApply(p) {
+  var base = Date.now(), n = p.add.length, ids = {}, now = Date.now();
+  W.qs.forEach(function (x) { ids[x.id] = 1; });
+  p.add.forEach(function (a, i) {
+    while (ids[a.q.id]) a.q.id = uid("q");
+    ids[a.q.id] = 1;
+    a.q.cat = pkCat(a.c, true); a.q.added = base + (n - i); a.q.mod = 0;
+    W.qs.push(a.q);
+  });
+  var hit = {}; p.arch.forEach(function (id) { hit[id] = 1; });
+  W.qs.forEach(function (x) { if (hit[x.id]) { x.arch = 1; x.mod = now; } });
+  wSave();
+}
+PC.pkfile = function (t) {
+  var f = t.files && t.files[0]; if (!f) return;
+  var r = new FileReader();
+  r.onload = function () {
+    try {
+      var txt = String(r.result).replace(/^\uFEFF/, ""), i = txt.indexOf("{"), j = txt.lastIndexOf("}");
+      if (i < 0 || j < i) throw new Error("faylda məlumat tapılmadı");
+      var b = JSON.parse(txt.slice(i, j + 1));
+      if (!b || b.paket !== 1 || !Array.isArray(b.qs)) throw new Error("bu sual paketi deyil (ehtiyat nüsxə faylını «Fayldan bərpa et» ilə açın)");
+      var p = pkPlan(b);
+      if (!p.add.length && !p.arch.length) { toast(p.dup ? "Bu paket artıq əlavə olunub" : "Paketdə əlavə ediləcək sual yoxdur"); return; }
+      ask("Sual paketi əlavə edilsin?", "<b>" + esc(String(b.ad || "Sual paketi")) + "</b><br>Banka <b>" + p.add.length + " yeni sual</b> əlavə olunacaq" + (p.dup ? " (" + p.dup + " sual artıq bankdadır, atlanacaq)" : "") + (p.bad ? " (" + p.bad + " sual düzgün olmadığı üçün atlanacaq)" : "") +
+        (p.arch.length ? ".<br>Bankdakı <b>" + p.arch.length + " köhnə sual arxivə köçürüləcək</b> (arxivdən istənilən vaxt geri qaytarmaq olar)" : "") + ".<br>Heç bir sual silinmir.", "Əlavə et", function () {
+        pkApply(p); toast(p.add.length + " sual əlavə edildi" + (p.arch.length ? ", " + p.arch.length + " sual arxivə köçürüldü" : "")); location.hash = "#/panel/bank";
+      });
+    } catch (e) { toast("Paket oxunmadı: " + e.message); }
   };
   r.onerror = function () { toast("Fayl oxunmadı"); };
   r.readAsText(f); t.value = "";
