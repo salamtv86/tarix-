@@ -1351,16 +1351,9 @@ footer.qa button{font-size:16.5px}
 .b2{width:680px;height:680px;right:-200px;top:14%;background:radial-gradient(circle,rgba(243,190,90,.36),transparent 68%);animation:bgb 23s ease-in-out infinite alternate}
 .b3{width:720px;height:720px;left:16%;bottom:-300px;background:radial-gradient(circle,rgba(14,138,148,.30),transparent 68%);animation:bgc 21s ease-in-out infinite alternate}
 .b4{width:560px;height:560px;right:12%;top:-240px;background:radial-gradient(circle,rgba(124,79,214,.22),transparent 68%);animation:bga 27s ease-in-out infinite alternate-reverse}
-.g{width:110px;height:110px;opacity:.13;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2312294a' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 9l9-5 9 5zM5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20.5h18'/%3E%3C/svg%3E")}
-.g2,.g4{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2312294a' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 3h12M6 21h12M7 3v4l5 5-5 5v4M17 3v4l-5 5 5 5v4M9.5 19h5'/%3E%3C/svg%3E")}
-.g1{left:3%;top:24%;animation:bgg 15s ease-in-out infinite alternate}
-.g2{right:3%;top:58%;animation:bgg 18s ease-in-out infinite alternate-reverse}
-.g3{right:5%;top:16%;width:84px;height:84px;animation:bgg 21s ease-in-out infinite alternate}
-.g4{left:5%;top:72%;width:84px;height:84px;animation:bgg 17s ease-in-out infinite alternate-reverse}
 @keyframes bga{to{transform:translate(260px,180px) scale(1.15)}}
 @keyframes bgb{to{transform:translate(-280px,-150px) scale(1.2)}}
 @keyframes bgc{to{transform:translate(240px,-200px) scale(1.12)}}
-@keyframes bgg{from{transform:translateY(-46px) rotate(-9deg)}to{transform:translateY(60px) rotate(11deg)}}
 
 /* çarxın rəsmləri: buludlar, quşlar, ulduz, yavaş yaxınlaşma */
 .pr-s.on .pr-art{animation:przoom 9s ease-in-out infinite alternate;transform-origin:75% 80%}
@@ -1390,14 +1383,47 @@ footer.qa button{font-size:16.5px}
 
 /* test işləyəndə fon dayanır ki, diqqəti yayındırmasın; kompüterdə animasiya söndürülübsə, hərəkət olmur */
 body:has(.qcard) .bgfx i{animation-play-state:paused}
-@media(max-width:899px){.g1,.g4{display:none}.b1,.b2,.b3,.b4{width:420px;height:420px}.g{width:70px;height:70px}}
+@media(max-width:899px){.b1,.b2,.b3,.b4{width:420px;height:420px}}
 @media(prefers-reduced-motion:reduce){.bgfx i,.ph:before,.home .hero:after,.home .sec:after,.pside{animation:none}}
 @media print{.bgfx{display:none}}
+
+/* ===== KÖHNƏ XƏRİTƏ: gəmi, kompas, dalğalar ===== */
+body.m-student,body.m-panel{background:#f6ecd6}
+.bgfx{background:linear-gradient(180deg,#f1e1c0,#faf3e2 45%,#eedcb8)}
+.b1{background:radial-gradient(circle,rgba(196,134,52,.34),transparent 68%)}
+.b2{background:radial-gradient(circle,rgba(150,92,32,.26),transparent 68%)}
+.b3{background:radial-gradient(circle,rgba(255,250,232,.9),transparent 68%)}
+.bgfx svg{position:absolute;display:block;color:#5b3a14}
+.mapl{inset:0;width:100%;height:100%;fill:none;stroke:#7a5426}
+.gr{stroke-width:1.2;opacity:.2}
+.bgrd{stroke:#9c2f1f;stroke-width:4;stroke-dasharray:16 13;opacity:.36;animation:rd 5s linear infinite}
+.bgcp{width:300px;height:300px;right:-70px;top:110px;opacity:.2;animation:cp 80s linear infinite}
+.bgcp2{width:190px;height:190px;right:auto;left:-46px;top:46%;opacity:.17;animation-direction:reverse}
+.wv{left:-480px;bottom:0;width:calc(100% + 960px);height:120px;opacity:.16}
+.w1{animation:wv 13s linear infinite}
+.w2{height:84px;opacity:.22;animation:wv 9s linear infinite reverse}
+.bgfx .shp{width:210px;height:172px;bottom:38px;left:0;opacity:.42;animation:sail 70s linear -14s infinite}
+.shp use{transform-box:fill-box;transform-origin:50% 90%;animation:rock 5s ease-in-out infinite alternate}
+.pr-old{--p0:#1a0f06}
+.pr-s.on .rock{transform-box:fill-box;transform-origin:50% 90%;animation:rock 4.5s ease-in-out infinite alternate}
+.pr-s.on .wa{animation:wa 7s linear infinite}.pr-s.on .wb{animation-duration:5.5s;animation-direction:reverse}.pr-s.on .wc{animation-duration:9s}
+@keyframes rd{to{stroke-dashoffset:-145}}
+@keyframes cp{to{transform:rotate(360deg)}}
+@keyframes wv{to{transform:translateX(calc((100% / 12)))}}
+@keyframes wa{to{transform:translateX(200px)}}
+@keyframes rock{from{transform:rotate(-3.5deg) translateY(3px)}to{transform:rotate(3.5deg) translateY(-4px)}}
+@keyframes sail{from{transform:translateX(-230px)}to{transform:translateX(100vw)}}
+body.m-panel .shp{opacity:.26}
+body:has(.qcard) .bgfx *{animation-play-state:paused}
+@media(max-width:899px){.bgcp{width:180px;height:180px}.bgcp2{width:120px;height:120px}.bgfx .shp{width:120px;height:98px;bottom:96px}.wv{height:118px}.w2{height:98px}}
+@media(prefers-reduced-motion:reduce){.bgfx *,.shp use{animation:none!important}.bgfx .shp{left:12%}}
+@media(min-width:900px){.pr-old:after{background:linear-gradient(90deg,rgba(26,14,4,.82) 0,rgba(26,14,4,.45) 42%,rgba(26,14,4,0) 66%)}}
 
 </style>
 </head>
 <body class="m-student">
-<div class="bgfx" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i><i class="g g1"></i><i class="g g2"></i><i class="g g3"></i><i class="g g4"></i></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="sy-ship" viewBox="0 0 208 170"><g fill="currentColor"><path d="M14 124Q44 136 100 136T192 114Q186 142 172 156Q104 168 40 156Q22 146 14 124Z"/><path d="M50.5 34h3V136h-3z"/><path d="M53 26q9 -4 18 1q-8 5 -18 4z"/><path d="M98.5 14h3V136h-3z"/><path d="M101 6q9 -4 18 1q-8 5 -18 4z"/><path d="M144.5 36h3V136h-3z"/><path d="M147 28q9 -4 18 1q-8 5 -18 4z"/><path d="M180 120L200 98l2 2-18 23z"/></g><g fill="currentColor" opacity=".78"><path d="M37 42q15 7 30 0q9 11 2 22q-15 8 -30 0q7 -11 -2 -22z"/><path d="M32 66q20 7 40 0q9 11 2 22q-20 8 -40 0q7 -11 -2 -22z"/><path d="M27 93q25 7 50 0q9 13 2 26q-25 8 -50 0q7 -13 -2 -26z"/><path d="M83 24q17 7 34 0q9 11 2 22q-17 8 -34 0q7 -11 -2 -22z"/><path d="M77 50q23 7 46 0q9 13 2 26q-23 8 -46 0q7 -13 -2 -26z"/><path d="M71 80q29 7 58 0q9 13 2 26q-29 8 -58 0q7 -13 -2 -26z"/><path d="M132 44q14 7 28 0q9 11 2 22q-14 8 -28 0q7 -11 -2 -22z"/><path d="M127 67q19 7 38 0q9 11 2 22q-19 8 -38 0q7 -11 -2 -22z"/><path d="M123 92q23 7 46 0q9 13 2 26q-23 8 -46 0q7 -13 -2 -26z"/><path d="M156 98L196 100L166 114z"/></g><path d="M52 34L14 124M100 14L52 64M146 36L100 70M146 36L200 98" stroke="currentColor" stroke-width="1" fill="none" opacity=".6"/></symbol><symbol id="sy-comp" viewBox="0 0 200 200"><g fill="none" stroke="currentColor"><circle cx="100" cy="100" r="94" stroke-width="4"/><circle cx="100" cy="100" r="82" stroke-width="1.5"/><circle cx="100" cy="100" r="40" stroke-width="1.5"/><circle cx="100" cy="100" r="88" stroke-width="7" stroke-dasharray="1.2 6.479"/></g><g fill="currentColor"><path d="M100 100L139.6 60.4L115.0 100.0z" opacity="0.7"/><path d="M100 100L139.6 60.4L100.0 85.0z" opacity="0.35"/><path d="M100 100L139.6 139.6L100.0 115.0z" opacity="0.7"/><path d="M100 100L139.6 139.6L115.0 100.0z" opacity="0.35"/><path d="M100 100L60.4 139.6L85.0 100.0z" opacity="0.7"/><path d="M100 100L60.4 139.6L100.0 115.0z" opacity="0.35"/><path d="M100 100L60.4 60.4L100.0 85.0z" opacity="0.7"/><path d="M100 100L60.4 60.4L85.0 100.0z" opacity="0.35"/><path d="M100 100L100.0 22.0L112.0 88.0z" opacity="1"/><path d="M100 100L100.0 22.0L88.0 88.0z" opacity="0.5"/><path d="M100 100L178.0 100.0L112.0 112.0z" opacity="1"/><path d="M100 100L178.0 100.0L112.0 88.0z" opacity="0.5"/><path d="M100 100L100.0 178.0L88.0 112.0z" opacity="1"/><path d="M100 100L100.0 178.0L112.0 112.0z" opacity="0.5"/><path d="M100 100L22.0 100.0L88.0 88.0z" opacity="1"/><path d="M100 100L22.0 100.0L88.0 112.0z" opacity="0.5"/></g></symbol></svg>
+<div class="bgfx" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><svg class="mapl" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice"><path class="gr" d="M0 180Q800 90 1600 180M0 400Q800 330 1600 400M0 640Q800 590 1600 640M260 0Q170 450 260 900M620 0Q590 450 620 900M980 0Q1010 450 980 900M1340 0Q1430 450 1340 900"/><path class="bgrd" d="M40 700C220 520 300 760 520 610S900 300 1120 420S1420 250 1560 120"/></svg><svg class="bgcp"><use href="#sy-comp"/></svg><svg class="bgcp bgcp2"><use href="#sy-comp"/></svg><svg class="wv w1" viewBox="0 0 2880 200" preserveAspectRatio="none"><path d="M0 40q60 -34 120 0t120 0q60 -34 120 0t120 0q60 -34 120 0t120 0q60 -34 120 0t120 0q60 -34 120 0t120 0q60 -34 120 0t120 0q60 -34 120 0t120 0q60 -34 120 0t120 0q60 -34 120 0t120 0q60 -34 120 0t120 0q60 -34 120 0t120 0q60 -34 120 0t120 0V200H0z" fill="currentColor"/></svg><svg class="shp"><use href="#sy-ship"/></svg><svg class="wv w2" viewBox="0 0 2880 200" preserveAspectRatio="none"><path d="M0 70q60 -40 120 0t120 0q60 -40 120 0t120 0q60 -40 120 0t120 0q60 -40 120 0t120 0q60 -40 120 0t120 0q60 -40 120 0t120 0q60 -40 120 0t120 0q60 -40 120 0t120 0q60 -40 120 0t120 0q60 -40 120 0t120 0q60 -40 120 0t120 0q60 -40 120 0t120 0V200H0z" fill="currentColor"/></svg></div>
 <div id="student">
   <header class="top">
     <div class="top-in">
@@ -2752,6 +2778,7 @@ function prSlides() {
   var p = prClean(BK.settings.promo), a = [], secs = sections(), st, m = mistakes().length;
   if (p.off) return a;
   p.s.forEach(function (x) { if (x.t.trim()) a.push({ k: "own", e: "Elan", t: x.t, x: x.x, l: prUrl(x.l), b: "Ətraflı" }); });
+  a.push({ k: "old", e: "Tarix", t: "Keçmişə səyahət et", x: "Suallarla öyrən, biliyini yoxla.", l: sinaqCount() ? "#/sinaq" : "#/timeline", b: "Səyahətə başla" });
   st = sinaqTests().filter(function (t) { return !testClosed(t); }).sort(function (x, y) { return (y.added || 0) - (x.added || 0); })[0];
   if (st) a.push({ k: "exam", e: "Yeni sınaq", t: st.name, x: testSize(st, BK) + " sual səni gözləyir. Biliyini yoxla!", l: "#/t/" + encodeURIComponent(st.id), b: "Sınağa başla" });
   secs.slice(0, 2).forEach(function (s, i) {
@@ -2763,12 +2790,18 @@ function prSlides() {
   return a;
 }
 /* səhnələr: hamısı burada çəkilmiş vektor rəsmlərdir, kənar şəkil yüklənmir */
+function prWave(y, a) { var d = "M-400 " + y, i; for (i = 0; i < 9; i++) d += "q50 -" + a + " 100 0t100 0"; return d + "V400H-400Z"; }
 function prArt(k, n) {
-  var g = "pg" + n, i, s = "", C = { exam: ["#0b1a36", "#1d4585"], az: ["#073b47", "#e08a3c"], world: ["#7a3410", "#f0b04a"], time: ["#2a1459", "#8a55d8"], own: ["#5c1028", "#dc5a4e"] }[k];
+  var g = "pg" + n, i, s = "", C = { exam: ["#0b1a36", "#1d4585"], az: ["#073b47", "#e08a3c"], world: ["#7a3410", "#f0b04a"], time: ["#2a1459", "#8a55d8"], own: ["#5c1028", "#dc5a4e"], old: ["#1a0f06", "#a8722e"] }[k];
   function r(x, y, w, h, f, o) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="' + f + '"' + (o ? ' opacity="' + o + '"' : "") + "/>"; }
   function p(d, f, o) { return '<path d="' + d + '" fill="' + f + '"' + (o ? ' opacity="' + o + '"' : "") + "/>"; }
   function c(x, y, q, f, o, cl) { return '<circle cx="' + x + '" cy="' + y + '" r="' + q + '" fill="' + f + '"' + (o ? ' opacity="' + o + '"' : "") + (cl ? ' class="' + cl + '"' : "") + "/>"; }
-  if (k === "exam") {
+  if (k === "old") {
+    s += c(770, 150, 66, "#ffe3a6", 0.9, "sun") + c(770, 150, 118, "#ffe3a6", 0.16, "sun") + p("M430 262 Q560 214 690 252 T1000 226 V400 H430Z", "#5a3a17", 0.75);
+    s += '<g color="#7a5426" opacity=".8"><svg x="905" y="196" width="74" height="60"><use href="#sy-ship"/></svg></g>';
+    s += '<g class="wa">' + p(prWave(276, 12), "#6d4719") + '</g><g class="rock" color="#1d1106"><svg x="600" y="66" width="290" height="237"><use href="#sy-ship"/></svg></g><g class="wa wb">' + p(prWave(298, 15), "#4a2e0f") + '</g><g class="wa wc">' + p(prWave(332, 17), "#2c1a08") + "</g>";
+    s += '<g color="#e9c27a" opacity=".5"><svg x="425" y="22" width="120" height="120"><use href="#sy-comp"/></svg></g>';
+  } else if (k === "exam") {
     for (i = 0; i < 26; i++) s += c((i * 137) % 1000, (i * 53) % 190 + 8, i % 3 ? 1.6 : 2.6, "#fff", 0.35 + (i % 4) * 0.14, i % 3 ? "" : "tw");
     s += c(890, 72, 34, "#f7dc9c") + c(876, 64, 31, "#15305f") + p("M0 330 Q250 270 520 318 T1000 296 V400 H0Z", "#0a1830", 0.75);
     s += p("M560 150 L735 74 L910 150Z", "#f3cf7a") + p("M602 141 L735 85 L868 141Z", "#c9973a") + c(735, 118, 13, "#f3cf7a") + r(568, 150, 334, 16, "#e4b95c");
@@ -2800,7 +2833,7 @@ function prArt(k, n) {
   function cl(x, y, z, o, q) { return '<g class="' + q + '"><path transform="translate(' + x + " " + y + ") scale(" + z + ')" d="M0 30 a17 17 0 0 1 9 -32 a27 27 0 0 1 50 -8 a20 20 0 0 1 33 14 a14 14 0 0 1 2 26Z" fill="#fff" opacity="' + o + '"/></g>'; }
   function bd(x, y, z) { return '<path transform="translate(' + x + " " + y + ") scale(" + z + ')" d="M0 0 q8 -10 16 0 q8 -10 16 0" fill="none" stroke="#1b2436" stroke-width="3" stroke-linecap="round"/>'; }
   if (k === "exam") s += '<path class="sh" d="M520 26 l-64 24" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0"/>' + cl(380, 84, 1.1, 0.12, "c1") + cl(620, 40, 0.8, 0.1, "c2");
-  else if (k !== "time") s += cl(430, 70, 1.25, 0.24, "c1") + cl(690, 42, 0.9, 0.2, "c2") + cl(560, 118, 0.7, 0.16, "c3") + '<g class="bd">' + bd(520, 96, 1) + bd(562, 78, 0.8) + bd(588, 108, 0.7) + "</g>";
+  else if (k !== "time" && k !== "old") s += cl(430, 70, 1.25, 0.24, "c1") + cl(690, 42, 0.9, 0.2, "c2") + cl(560, 118, 0.7, 0.16, "c3") + '<g class="bd">' + bd(520, 96, 1) + bd(562, 78, 0.8) + bd(588, 108, 0.7) + "</g>";
   else for (i = 0; i < 14; i++) s += c(430 + (i * 149) % 560, 380 - (i * 41) % 70, 2 + i % 3, "#f3cf7a", 0.7, "du d" + i % 4);
   return '<svg class="pr-art" viewBox="0 0 1000 400" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><defs><linearGradient id="' + g + '" x1="0" y1="0" x2=".75" y2="1"><stop offset="0" stop-color="' + C[0] + '"/><stop offset="1" stop-color="' + C[1] + '"/></linearGradient></defs><rect width="1000" height="400" fill="url(#' + g + ')"/>' + s + "</svg>";
 }
