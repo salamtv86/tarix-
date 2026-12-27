@@ -1328,9 +1328,76 @@ footer.qa button{font-size:16.5px}
 }
 @media(min-width:600px) and (max-width:899px){.pr-art{height:100%}.pr-s:after{background:linear-gradient(90deg,var(--p0) 0,transparent 75%)}}
 
+/* sınaqlar üzrə görünüş */
+.hh2{font-size:20px;line-height:1.3;margin:20px 2px 12px}
+.sngrid{display:grid;gap:12px;margin:0 0 18px}
+.sngrid .topic{margin:0;border-left:6px solid var(--ac)}
+.sngrid .tb>b{font-size:18px}
+.bgrid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.bg{position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;text-align:left;background:#fff;border:1px solid var(--line);border-left:6px solid var(--ac);border-radius:16px;padding:18px 16px;cursor:pointer;box-shadow:0 3px 12px rgba(18,41,74,.07);transition:box-shadow .18s,transform .18s}
+.bg:hover{box-shadow:0 10px 24px rgba(18,41,74,.14);transform:translateY(-2px)}
+.bg>span:nth-child(2){flex:1;min-width:0}
+.bg b{display:block;font-size:18px;line-height:1.3;overflow-wrap:anywhere}.bg small{font-size:14.5px;color:var(--muted)}
+.bg>.ic{color:var(--ac)}
+.bgh{display:flex;align-items:center;gap:14px;margin:0 0 14px}.bgh b{font-size:20px}
+@media(prefers-reduced-motion:reduce){.bg:hover{transform:none}}
+@media(min-width:900px){.hh2{font-size:25px;margin:26px 2px 14px}.sngrid{grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}.sngrid .topic{padding:18px}.sngrid .tb>b,.bg b{font-size:21px}.bg small{font-size:16px}.bgh b{font-size:23px}}
+
+/* ===== HƏRƏKƏTLİ ARXA FON ===== */
+.bgfx{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bgfx i{position:absolute;display:block;will-change:transform}
+.b1,.b2,.b3,.b4{border-radius:50%}
+.b1{width:760px;height:760px;left:-220px;top:-160px;background:radial-gradient(circle,rgba(47,109,220,.30),transparent 68%);animation:bga 19s ease-in-out infinite alternate}
+.b2{width:680px;height:680px;right:-200px;top:14%;background:radial-gradient(circle,rgba(243,190,90,.36),transparent 68%);animation:bgb 23s ease-in-out infinite alternate}
+.b3{width:720px;height:720px;left:16%;bottom:-300px;background:radial-gradient(circle,rgba(14,138,148,.30),transparent 68%);animation:bgc 21s ease-in-out infinite alternate}
+.b4{width:560px;height:560px;right:12%;top:-240px;background:radial-gradient(circle,rgba(124,79,214,.22),transparent 68%);animation:bga 27s ease-in-out infinite alternate-reverse}
+.g{width:110px;height:110px;opacity:.13;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2312294a' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 9l9-5 9 5zM5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20.5h18'/%3E%3C/svg%3E")}
+.g2,.g4{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2312294a' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 3h12M6 21h12M7 3v4l5 5-5 5v4M17 3v4l-5 5 5 5v4M9.5 19h5'/%3E%3C/svg%3E")}
+.g1{left:3%;top:24%;animation:bgg 15s ease-in-out infinite alternate}
+.g2{right:3%;top:58%;animation:bgg 18s ease-in-out infinite alternate-reverse}
+.g3{right:5%;top:16%;width:84px;height:84px;animation:bgg 21s ease-in-out infinite alternate}
+.g4{left:5%;top:72%;width:84px;height:84px;animation:bgg 17s ease-in-out infinite alternate-reverse}
+@keyframes bga{to{transform:translate(260px,180px) scale(1.15)}}
+@keyframes bgb{to{transform:translate(-280px,-150px) scale(1.2)}}
+@keyframes bgc{to{transform:translate(240px,-200px) scale(1.12)}}
+@keyframes bgg{from{transform:translateY(-46px) rotate(-9deg)}to{transform:translateY(60px) rotate(11deg)}}
+
+/* çarxın rəsmləri: buludlar, quşlar, ulduz, yavaş yaxınlaşma */
+.pr-s.on .pr-art{animation:przoom 9s ease-in-out infinite alternate;transform-origin:75% 80%}
+.pr-s.on .c1{animation:prcl 22s linear infinite}
+.pr-s.on .c2{animation:prcl 31s linear -12s infinite}
+.pr-s.on .c3{animation:prcl 26s linear -18s infinite}
+.pr-s.on .bd{animation:prbd 13s linear infinite}
+.pr-s.on .sh{animation:prsh 5s ease-in 1s infinite}
+.pr-s.on .du{animation:prdu 6s ease-in infinite}
+.pr-s.on .d1{animation-delay:-1.5s}.pr-s.on .d2{animation-delay:-3s}.pr-s.on .d3{animation-delay:-4.5s}
+@keyframes przoom{to{transform:scale(1.06)}}
+@keyframes prcl{0%{transform:translateX(-260px);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translateX(470px);opacity:0}}
+@keyframes prbd{0%{transform:translate(-120px,30px);opacity:0}15%{opacity:.8}85%{opacity:.8}100%{transform:translate(440px,-60px);opacity:0}}
+@keyframes prsh{0%,70%{opacity:0;transform:translate(180px,-40px)}76%{opacity:1}92%,100%{opacity:0;transform:translate(-190px,110px)}}
+@keyframes prdu{0%{transform:translateY(30px);opacity:0}25%{opacity:.8}100%{transform:translateY(-330px);opacity:0}}
+
+/* lövhələr və kartlar üzərində gəzən işıq */
+.ph>*{position:relative;z-index:1}
+.ph:before,.home .hero:after{content:"";position:absolute;left:0;top:-60%;width:46%;height:220%;background:radial-gradient(closest-side,rgba(255,255,255,.20),transparent);animation:glow 11s ease-in-out infinite alternate;pointer-events:none}
+.home .sec:after{animation:ball 9s ease-in-out infinite alternate}
+.home .secs .sec:nth-child(2):after{animation-delay:-3s}.home .secs .sec:nth-child(3):after{animation-delay:-6s}
+.home .sec>*{position:relative;z-index:1}
+.pside{background-size:100% 220%;animation:side 16s ease-in-out infinite alternate}
+@keyframes glow{from{transform:translateX(-50%)}to{transform:translateX(190%)}}
+@keyframes ball{to{transform:translate(-120px,70px) scale(1.35)}}
+@keyframes side{to{background-position:0 100%}}
+
+/* test işləyəndə fon dayanır ki, diqqəti yayındırmasın; kompüterdə animasiya söndürülübsə, hərəkət olmur */
+body:has(.qcard) .bgfx i{animation-play-state:paused}
+@media(max-width:899px){.g1,.g4{display:none}.b1,.b2,.b3,.b4{width:420px;height:420px}.g{width:70px;height:70px}}
+@media(prefers-reduced-motion:reduce){.bgfx i,.ph:before,.home .hero:after,.home .sec:after,.pside{animation:none}}
+@media print{.bgfx{display:none}}
+
 </style>
 </head>
 <body class="m-student">
+<div class="bgfx" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i><i class="g g1"></i><i class="g g2"></i><i class="g g3"></i><i class="g g4"></i></div>
 <div id="student">
   <header class="top">
     <div class="top-in">
@@ -2689,7 +2756,7 @@ function prSlides() {
   if (st) a.push({ k: "exam", e: "Yeni sınaq", t: st.name, x: testSize(st, BK) + " sual səni gözləyir. Biliyini yoxla!", l: "#/t/" + encodeURIComponent(st.id), b: "Sınağa başla" });
   secs.slice(0, 2).forEach(function (s, i) {
     var az = /az[əe]rbaycan/i.test(s.name);
-    a.push({ k: az ? "az" : "world", e: az ? "Vətən tarixi" : "Qədim dünyadan bu günə", t: s.name, x: topicsOf(s.id).length + " mövzu, " + secStats(s.id).tot + " sual. Mövzunu seç və təkrar et.", l: "#/s/" + s.id, b: "Mövzulara bax" });
+    a.push({ k: az ? "az" : "world", e: az ? "Vətən tarixi" : "Qədim dünyadan bu günə", t: s.name, x: topicsOf(s.id).length + " mövzu. Birini seç və biliyini yoxla.", l: "#/s/" + s.id, b: "Mövzulara bax" });
   });
   a.push({ k: "time", e: "Xronologiya", t: "Tarixləri oyunla yadda saxla", x: "Hadisələri vaxt lentində gör, ardıcıllığı oyunda qur.", l: "#/timeline", b: "Lentə keç" });
   if (m) a.push({ k: "own", e: "Təkrar vaxtıdır", t: m + " səhvini düzəlt", x: "Səhv etdiyin suallar bir yerdə toplanıb.", l: "#/mistakes", b: "Təkrar et" });
@@ -2730,6 +2797,11 @@ function prArt(k, n) {
     for (i = 0; i < 5; i++) s += p("M" + (520 + i * 98) + " 170 h98 v176 h-14 v-104 a35 35 0 0 0 -70 0 v104 h-14Z", i % 2 ? "#e3b079" : "#ecbd88") + p("M" + (604 + i * 98) + " 170 h14 v176 h-14Z", "#a9683c", 0.5);
     s += r(500, 346, 500, 54, "#3a0716");
   }
+  function cl(x, y, z, o, q) { return '<g class="' + q + '"><path transform="translate(' + x + " " + y + ") scale(" + z + ')" d="M0 30 a17 17 0 0 1 9 -32 a27 27 0 0 1 50 -8 a20 20 0 0 1 33 14 a14 14 0 0 1 2 26Z" fill="#fff" opacity="' + o + '"/></g>'; }
+  function bd(x, y, z) { return '<path transform="translate(' + x + " " + y + ") scale(" + z + ')" d="M0 0 q8 -10 16 0 q8 -10 16 0" fill="none" stroke="#1b2436" stroke-width="3" stroke-linecap="round"/>'; }
+  if (k === "exam") s += '<path class="sh" d="M520 26 l-64 24" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0"/>' + cl(380, 84, 1.1, 0.12, "c1") + cl(620, 40, 0.8, 0.1, "c2");
+  else if (k !== "time") s += cl(430, 70, 1.25, 0.24, "c1") + cl(690, 42, 0.9, 0.2, "c2") + cl(560, 118, 0.7, 0.16, "c3") + '<g class="bd">' + bd(520, 96, 1) + bd(562, 78, 0.8) + bd(588, 108, 0.7) + "</g>";
+  else for (i = 0; i < 14; i++) s += c(430 + (i * 149) % 560, 380 - (i * 41) % 70, 2 + i % 3, "#f3cf7a", 0.7, "du d" + i % 4);
   return '<svg class="pr-art" viewBox="0 0 1000 400" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><defs><linearGradient id="' + g + '" x1="0" y1="0" x2=".75" y2="1"><stop offset="0" stop-color="' + C[0] + '"/><stop offset="1" stop-color="' + C[1] + '"/></linearGradient></defs><rect width="1000" height="400" fill="url(#' + g + ')"/>' + s + "</svg>";
 }
 function promoHTML() {
@@ -2813,20 +2885,26 @@ function setNav(t) {
   function a(href, key, icon, label, extra) {
     return '<a href="' + href + '" class="k' + ({ home: 2, tests: 4, mist: 3, time: 5 }[key] || 2) + (tab === key ? " on" : "") + '"' + (tab === key ? ' aria-current="page"' : "") + ">" + ico(icon, 22) + "<span>" + label + "</span>" + (extra || "") + "</a>";
   }
-  navEl.innerHTML = a("#/", "home", "book", "Mövzular") + (pubTests().length ? a("#/tests", "tests", "file", "Testlər") : "") +
+  navEl.innerHTML = a("#/", "home", "book", "Mövzular") + (pubTests().length + sinaqTests().length ? a("#/tests", "tests", "file", "Testlər") : "") +
     a("#/mistakes", "mist", "repeat", "Səhvlərim", c ? '<em class="badge">' + c + "</em>" : "") + a("#/timeline", "time", "clock", "Xronologiya");
 }
 
 function viewHome() {
-  var st = load().stats, m = mistakes().length, nt = pubTests().length;
+  var st = load().stats, m = mistakes().length, sn = sinaqTests(), nt = pubTests().length + sn.length, res = getRes();
   var h = '<div class="home">' + promoHTML() + '<section class="hero"><div><h1>' + esc(BK.settings.heading || "Mövzu testləri") + "</h1><p>Azərbaycan və dünya tarixi üzrə testlər, səhvlərin təkrarı və xronologiya.</p></div>" +
     '<div class="stats"><div class="stat"><b>' + st.a + "</b><span>cavab verilib</span></div>" +
     '<div class="stat"><b>' + st.c + "</b><span>düzgün</span></div>" +
-    '<div class="stat"><b>' + pctOf(st.c, st.a) + "%</b><span>dəqiqlik</span></div></div></section><div class=\"secs\">";
+    '<div class="stat"><b>' + pctOf(st.c, st.a) + "%</b><span>dəqiqlik</span></div></div></section>";
+  if (sn.length) {
+    h += '<h2 class="hh2">Sınaqlar</h2><div class="sngrid">';
+    sn.slice(-8).forEach(function (t, i) { h += testRow(t, res, "k" + i % KN); });
+    h += "</div>" + (sn.length > 8 ? '<p class="foot"><a href="#/tests">Bütün sınaqlar</a></p>' : "") + '<h2 class="hh2">Mövzular</h2>';
+  }
+  h += '<div class="secs">';
   sections().forEach(function (s) {
     var ss = secStats(s.id);
     h += '<a class="card sec k' + kOf(s.id) + '" href="#/s/' + s.id + '"><span class="sec-ic">' + ico(s.icon || "book", 26) + '</span><span class="sec-b"><b>' + esc(s.name) +
-      '</b><span class="meta">' + topicsOf(s.id).length + " mövzu · " + ss.tot + ' sual</span><span class="meter"><i style="width:' + ss.pct + '%"></i></span></span><span class="chev">' + ico("chev", 20) + "</span></a>";
+      '</b><span class="meta">' + topicsOf(s.id).length + ' mövzu</span><span class="meter"><i style="width:' + ss.pct + '%"></i></span></span><span class="chev">' + ico("chev", 20) + "</span></a>";
   });
   if (sinaqCount()) h += '<a class="card sec k4" href="#/sinaq"><span class="sec-ic">' + ico("zap", 26) + '</span><span class="sec-b"><b>Ümumi sınaq</b><span class="meta">bütün mövzulardan qarışıq suallar · cavablar sonda</span></span><span class="chev">' + ico("chev", 20) + "</span></a>";
   h += '</div><div class="tiles">' + (nt ? '<a class="card tile k4" href="#/tests"><span class="sec-ic">' + ico("file", 22) + "</span><span><b>Testlər</b><span class=\"meta\">" + nt + " test · vaxtlı və nəticəli</span></span></a>" : "") +
@@ -2840,8 +2918,8 @@ function viewSection(id) {
   var c = CI[id]; kset(kOf(id));
   var h = '<a class="back" href="#/">' + ico("back", 18) + "Ana səhifə</a>" + phead(c.icon || "book", esc(c.name), "Mövzunu seçin və testə başlayın.");
   topicsOf(id).forEach(function (t, i) {
-    var p = load().progress[t.id], n = QN[t.id], best = p ? Math.min(p.best || 0, n) : 0, pc = pctOf(best, n);
-    h += '<a class="topic" href="#/test/' + t.id + '"><span class="num">' + (i + 1) + '</span><span class="tb"><b>' + esc(t.name) + '</b><span class="meta">' + n + " sual" +
+    var p = load().progress[t.id], n = Math.min(QN[t.id], 25), best = p ? Math.min(p.best || 0, n) : 0, pc = pctOf(best, n);
+    h += '<a class="topic" href="#/test/' + t.id + '"><span class="num">' + (i + 1) + '</span><span class="tb"><b>' + esc(t.name) + '</b><span class="meta">' + n + (QN[t.id] > 25 ? " təsadüfi sual" : " sual") +
       (p ? " · ən yaxşı nəticə" : "") + '</span><span class="meter"><i style="width:' + pc + '%"></i></span></span>' +
       (p ? '<span class="pill ' + (pc >= 70 ? "good" : "mid") + '">' + best + "/" + n + "</span>" : '<span class="pill">Yeni</span>') + "</a>";
   });
@@ -2908,14 +2986,20 @@ function startExam(id) {
   startSession({ kind: "exam", title: "Ümumi sınaq: " + (id === "all" ? "bütün mövzular" : CI[id] ? CI[id].name : ""), back: "#/sinaq", qs: qs, show: "end", redo: function () { startExam(id); } });
 }
 
+/* bir testin sətri: «Testlər» bölməsində və ana səhifədə */
+function testRow(t, res, cls) {
+  var last = res.filter(function (r) { return r.tid === t.id; }).slice(-1)[0], cl = testClosed(t);
+  return '<a class="topic ' + (cls || "") + '" href="#/t/' + esc(t.id) + '"><span class="num">' + ico("file", 20) + '</span><span class="tb"><b>' + esc(t.name) + '</b><span class="meta">' + testSize(t, BK) + " sual" +
+    (t.time ? " · " + t.time + " dəq" : "") + " · keçid " + (t.pass || 0) + '%</span></span>' + (last ? '<span class="pill ' + (last.ok ? "good" : "mid") + '">' + last.pc + "%</span>" : cl ? '<span class="pill">' + (cl.soon ? "Tezliklə" : "Bağlıdır") + "</span>" : accOf(t) === "train" ? '<span class="pill">Məşq</span>' : '<span class="pill">Yeni</span>') + "</a>";
+}
 function viewTests() {
   kset(4);
-  var h = phead("file", "Testlər", "Müəllimin hazırladığı testlər. Nəticə sonda göstərilir."), res = getRes();
-  pubTests().forEach(function (t) {
-    var last = res.filter(function (r) { return r.tid === t.id; }).slice(-1)[0];
-    h += '<a class="topic" href="#/t/' + esc(t.id) + '"><span class="num">' + ico("file", 20) + '</span><span class="tb"><b>' + esc(t.name) + '</b><span class="meta">' + testSize(t, BK) + " sual" +
-      (t.time ? " · " + t.time + " dəq" : "") + " · keçid " + (t.pass || 0) + '%</span></span>' + (last ? '<span class="pill ' + (last.ok ? "good" : "mid") + '">' + last.pc + "%</span>" : testClosed(t) ? '<span class="pill">' + (testClosed(t).soon ? "Tezliklə" : "Bağlıdır") + "</span>" : accOf(t) === "train" ? '<span class="pill">Məşq</span>' : '<span class="pill">Yeni</span>') + "</a>";
-  });
+  var h = phead("file", "Testlər", "Sınağı seçin və başlayın. Nəticə sonda göstərilir."), res = getRes(), a = sinaqTests(), b = pubTests();
+  if (a.length && b.length) h += '<h2 class="sinh">Sınaqlar</h2>';
+  a.forEach(function (t, i) { h += testRow(t, res, "k" + i % KN); });
+  if (a.length && b.length) h += '<h2 class="sinh">Digər testlər</h2>';
+  b.forEach(function (t) { h += testRow(t, res); });
+  if (!a.length && !b.length) h += '<div class="empty"><p>Hələ test yoxdur.</p></div>';
   render(h);
 }
 /* şagirdin yadda saxlanmış adı: köhnə «Ad Soyad» tək sətri ilk boşluqdan bölünür */
@@ -3128,7 +3212,7 @@ function gameClick(a, t) {
 
 /* ===== 5. MÜƏLLİM PANELİ: çərçivə, panel səhifəsi, sual bankı ===== */
 var PA = {}, PI = {}, PC = {}, ED = null;
-var PF = { q: "", cat: "", type: "", lv: "", lvb: "", st: "act", sort: "new", compact: false, n: 20, open: false };
+var PF = { t: "", q: "", cat: "", type: "", lv: "", lvb: "", st: "act", sort: "new", compact: false, n: 20, open: false };
 var SC = {};
 var PSIDE = [["", "home", "Panel"], ["bank", "bank", "Sual bankı"], ["tests", "file", "Testlər"], ["cats", "folder", "Kateqoriyalar"], ["results", "chart", "Nəticələr"], ["settings", "gear", "Yayımla və ayarlar"]];
 
@@ -3143,7 +3227,7 @@ function setPstat() {
 }
 function paintSide(cur) {
   $("pside").innerHTML = PSIDE.map(function (x) {
-    var cnt = x[0] === "bank" ? '<em data-cnt="bank">' + W.qs.filter(function (q) { return !q.arch; }).length + "</em>" : x[0] === "tests" ? "<em>" + W.tests.length + "</em>" : "";
+    var cnt = x[0] === "tests" ? "<em>" + W.tests.length + "</em>" : "";
     return '<a href="#/panel' + (x[0] ? "/" + x[0] : "") + '"' + (cur === x[0] ? ' class="on" aria-current="page"' : "") + ">" + ico(x[1], 20) + "<span>" + x[2] + "</span>" + cnt + "</a>";
   }).join("") + '<div class="pside-f"><a href="#/">' + ico("out", 18) + "<span>Şagird səhifəsi</span></a></div>";
 }
@@ -3212,11 +3296,10 @@ function qText(q) {
 
 /* ----- panel səhifəsi ----- */
 function pHome() {
-  var act = W.qs.filter(function (q) { return !q.arch; }), arch = W.qs.length - act.length, res = getRes();
+  var res = getRes();
   var recent = W.qs.slice().sort(function (a, b) { return Math.max(b.added || 0, b.mod || 0) - Math.max(a.added || 0, a.mod || 0); }).slice(0, 5);
   var h = pHead("Panel") + cloudBanner() + (W.note ? '<div class="pwarn">' + ico("warn", 20) + "<div><b>Diqqət:</b> yayımlanmış versiya bu cihazdakından yenidir, amma sizdə yayımlanmamış dəyişikliklər var. Onları yayımlasanız, digər cihazdakı dəyişikliklər üzərinə yazıla bilər.</div></div>" : "") +
-    '<div class="kpis"><a class="kpi" href="#/panel/bank"><b>' + act.length + "</b><span>sual" + (arch ? " · " + arch + " arxivdə" : "") + '</span></a>' +
-    '<a class="kpi" href="#/panel/tests"><b>' + W.tests.length + "</b><span>test</span></a>" +
+    '<div class="kpis"><a class="kpi" href="#/panel/tests"><b>' + W.tests.length + "</b><span>test</span></a>" +
     '<a class="kpi" href="#/panel/cats"><b>' + W.cats.filter(function (c) { return !c.parent; }).length + " / " + W.cats.filter(function (c) { return c.parent; }).length + "</b><span>ana / alt kateqoriya</span></a>" +
     '<a class="kpi" href="#/panel/results"><b>' + res.length + "</b><span>nəticə (bu cihazda)</span></a></div>" +
     '<div class="pcard"><h3>Tez əməliyyatlar</h3><div class="qa"><a class="pbtn primary" href="#/panel/q/new">' + ico("plus", 18) + 'Yeni sual</a><a class="pbtn" href="#/panel/test/new">' + ico("file", 18) + 'Yeni test</a><a class="pbtn" href="#/panel/cats">' + ico("folder", 18) + 'Kateqoriyalar</a>' + pubBtn("pbtn" + (wDirty() ? " warn" : ""), "Yayımla", ico("upload", 18)) + '</div></div>' +
@@ -3238,13 +3321,15 @@ function pBank() {
     '<label>Sual növü<select class="psel" data-p="ftype"><option value="">Hamısı</option>' + [["mc", "Çoxvariantlı (tək cavab)"], ["mcm", "Çoxvariantlı (çox cavab)"], ["tf", "Doğru / Yanlış"], ["short", "Qısa cavab"], ["essay", "Açıq cavab (esse)"], ["sv", "Sorğu (bal verilmir)"], ["order", "Ardıcıllıq"], ["match", "Uyğunluq"]].map(function (x) { return '<option value="' + x[0] + '"' + (PF.type === x[0] ? " selected" : "") + ">" + x[1] + "</option>"; }).join("") + "</select></label>" +
     '<label>Səviyyə<select class="psel" data-p="flv">' + lvOpts(PF.lv, ["", "Hamısı"], "Təyin olunmayıb") + '</select></label>' +
     '<label>Status<select class="psel" data-p="fst">' + [["act", "Aktiv suallar"], ["arch", "Arxiv"], ["all", "Hamısı"]].map(function (x) { return '<option value="' + x[0] + '"' + (PF.st === x[0] ? " selected" : "") + ">" + x[1] + "</option>"; }).join("") + "</select></label>" +
-    '<label>Çeşidləmə<select class="psel" data-p="fsort">' + [["new", "Ən yenilər əvvəl"], ["old", "Ən köhnələr əvvəl"], ["az", "Mətn üzrə (A–Z)"], ["cat", "Kateqoriya üzrə"]].map(function (x) { return '<option value="' + x[0] + '"' + (PF.sort === x[0] ? " selected" : "") + ">" + x[1] + "</option>"; }).join("") + '</select></label><button class="pbtn" data-p="freset">Sıfırla</button>' + '<div class="lvbulk"><span>Göstərilən suallara səviyyə təyin et:</span><select class="psel" data-p="lvbsel" aria-label="Təyin ediləcək səviyyə">' + lvOpts(PF.lvb, ["", "Səviyyəni seçin…"], "Səviyyəni sil") + '</select><button type="button" class="pbtn" data-p="lvbulk">Tətbiq et</button></div>' + '</div><div id="blist"></div>');
+    '<label>Çeşidləmə<select class="psel" data-p="fsort">' + [["new", "Ən yenilər əvvəl"], ["old", "Ən köhnələr əvvəl"], ["az", "Mətn üzrə (A–Z)"], ["cat", "Kateqoriya üzrə"]].map(function (x) { return '<option value="' + x[0] + '"' + (PF.sort === x[0] ? " selected" : "") + ">" + x[1] + "</option>"; }).join("") + '</select></label><button class="pbtn" data-p="freset">Sıfırla</button>' + '<div class="lvbulk"><span>Göstərilən suallara səviyyə təyin et:</span><select class="psel" data-p="lvbsel" aria-label="Təyin ediləcək səviyyə">' + lvOpts(PF.lvb, ["", "Səviyyəni seçin…"], "Səviyyəni sil") + '</select><button type="button" class="pbtn" data-p="lvbulk">Tətbiq et</button></div>' + '</div><div id="bgh"></div><div id="blist"></div>');
   paintBank();
 }
 function typeKey(q) { return q.type === "mc" ? (q.sv ? "sv" : q.multi ? "mcm" : "mc") : q.type; }
 function bankRows() {
   var s = PF.q.trim().toLowerCase();
+  var tq = PF.t && PF.t !== "-" ? bankTestIds(testById(W, PF.t)) : null, fr = PF.t === "-" ? bankFree() : null;
   var r = W.qs.filter(function (x) {
+    if (tq && !tq[x.id] || fr && fr[x.id]) return false;
     if (PF.st === "act" && x.arch) return false;
     if (PF.st === "arch" && !x.arch) return false;
     if (PF.cat) { var c = catById(W, x.cat); if (x.cat !== PF.cat && !(c && c.parent === PF.cat)) return false; }
@@ -3254,6 +3339,7 @@ function bankRows() {
     return true;
   });
   r.sort(function (a, b) {
+    if (tq && PF.sort === "new") return tq[a.id] - tq[b.id];   // sınaqda sualın öz sırası
     if (PF.sort === "old") return (a.added || 0) - (b.added || 0);
     if (PF.sort === "az") return plain(a.q).localeCompare(plain(b.q), "az");
     if (PF.sort === "cat") return catPath(W, a.cat).localeCompare(catPath(W, b.cat), "az") || (a.added || 0) - (b.added || 0);
@@ -3261,11 +3347,32 @@ function bankRows() {
   });
   return r;
 }
+/* ----- suallar sınaqlar üzrə: PF.t = test id, "-" heç bir testdə olmayanlar, "*" hamısı, "" sınaqların siyahısı ----- */
+function bankTestIds(t) { var o = {}, k = 0; ((t && t.items) || []).forEach(function (i) { if (i.q) o[i.q] = ++k; }); return o; }
+function bankFree() { var o = {}; W.tests.forEach(function (t) { (t.items || []).forEach(function (i) { if (i.q) o[i.q] = 1; }); }); return o; }
+function bankHome() { return !PF.t && !PF.q.trim() && !PF.cat && !PF.type && (PF.lv === "" || PF.lv == null) && PF.st === "act" && W.tests.length > 0; }
+function bankGroups() {
+  var act = {}, used = bankFree(), free = 0, h = '<div class="bgrid">';
+  W.qs.forEach(function (q) { if (!q.arch) { act[q.id] = 1; if (!used[q.id]) free++; } });
+  function card(id, name, sub, k, ic) { return '<button type="button" class="bg k' + k + '" data-p="bgrp" data-id="' + esc(id) + '"><span class="tc-n">' + ico(ic, 24) + "</span><span><b>" + esc(name) + "</b><small>" + sub + "</small></span>" + ico("chev", 20) + "</button>"; }
+  W.tests.forEach(function (t, i) {
+    var n = Object.keys(bankTestIds(t)).filter(function (x) { return act[x]; }).length, rnd = (t.items || []).some(function (x) { return !x.q; });
+    h += card(t.id, t.name || "Adsız test", n + " sual" + (rnd ? " + təsadüfi suallar" : ""), i % 6, "file");
+  });
+  if (free) h += card("-", "Sınağa salınmayanlar", free + " sual", 2, "folder");
+  return h + "</div>";
+}
+PA.bgrp = function (t) { PF.t = t.getAttribute("data-id"); PF.n = 20; pBank(); window.scrollTo(0, 0); };
+PA.bback = function () { PF.t = ""; PF.q = ""; PF.cat = ""; PF.type = ""; PF.lv = ""; PF.st = "act"; PF.n = 20; pBank(); window.scrollTo(0, 0); };
 function paintBank() {
+  if (PF.t && PF.t !== "-" && !testById(W, PF.t)) PF.t = "";
+  if (bankHome()) { $("bcnt").textContent = W.tests.length + " sınaq"; $("bgh").innerHTML = ""; $("blist").innerHTML = bankGroups(); return; }
+  var tt = PF.t && PF.t !== "-" ? testById(W, PF.t) : null;
+  $("bgh").innerHTML = W.tests.length ? '<div class="bgh"><button type="button" class="pbtn sm" data-p="bback">' + ico("back", 18) + "Sınaqlar</button><b>" + esc(tt ? tt.name || "Adsız test" : PF.t === "-" ? "Sınağa salınmayanlar" : "Axtarış nəticəsi") + "</b></div>" : "";
   var r = bankRows();
   $("bcnt").textContent = r.length + " sual";
-  var h = "";
-  r.slice(0, PF.n).forEach(function (q, i) { h += qCard(q, i + 1); });
+  var h = "", no = tt ? bankTestIds(tt) : null;
+  r.slice(0, PF.n).forEach(function (q, i) { h += qCard(q, tt && PF.sort === "new" ? no[q.id] : i + 1); });
   if (!r.length) h = '<div class="pempty">' + ico("search", 28) + "<p>Heç bir sual tapılmadı.</p>" + (PF.st === "act" && !W.qs.length ? '<a class="pbtn primary" href="#/panel/q/new">İlk sualı əlavə et</a>' : "") + "</div>";
   if (r.length > PF.n) h += '<button class="pbtn more" data-p="bmore">Daha çox göstər (' + (r.length - PF.n) + " qalıb)</button>";
   $("blist").innerHTML = h;
@@ -3313,6 +3420,7 @@ PC.qlv = function (t) {
   if (PF.lv !== "") paintBank();
 };
 PA.lvbulk = function () {
+  if (bankHome()) return toast("Əvvəlcə sınağı açın");
   if (PF.lvb == null || PF.lvb === "") return toast("Əvvəlcə təyin ediləcək səviyyəni seçin");
   var r = bankRows(), lv = +PF.lvb;
   if (!r.length) return toast("Göstərilən sual yoxdur");
@@ -3322,7 +3430,7 @@ PA.lvbulk = function () {
     wSave(); toast(r.length + " sualın səviyyəsi dəyişdi"); pBank();
   });
 };
-PA.freset = function () { PF = { q: "", cat: "", type: "", lv: "", lvb: "", st: "act", sort: "new", compact: PF.compact, n: 20, open: true }; pBank(); };
+PA.freset = function () { PF = { t: "", q: "", cat: "", type: "", lv: "", lvb: "", st: "act", sort: "new", compact: PF.compact, n: 20, open: true }; pBank(); };
 PA.bmore = function () { PF.n += 20; paintBank(); };
 PA.qedit = function (t) { location.hash = "#/panel/q/" + t.getAttribute("data-id"); };
 PA.qdup = function (t) {
