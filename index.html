@@ -1494,6 +1494,15 @@ body:has(.qcard) .bgfx *{animation-play-state:paused}
 #panel .topl{max-width:560px}
 @media(max-width:480px){.appc{flex-wrap:wrap}.appc .btn{order:5;width:100%}.kf b{font-size:24px}.kard{height:260px}}
 
+.qcnt{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:4px 12px;border:1.5px solid var(--line);border-radius:18px;background:#fff;color:var(--aci);font:inherit;font-weight:700;cursor:pointer}
+.qnv{margin:18px 0 0;padding:16px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:var(--shadow)}
+.qnh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px}.qnh b{font-size:18px}.qnh span{color:var(--muted);font-size:15px}
+.qng{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:8px}
+.qn{height:44px;padding:0;border:1.5px solid #c9d3e3;border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-weight:600;cursor:pointer}.qn:hover{border-color:var(--ac)}
+.qn.dn{background:var(--acb);border-color:var(--acb);color:#fff}.qn.cu{outline:3px solid #e5b43c;outline-offset:1px}
+.qnl{display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0;color:var(--muted);font-size:14px}.qnl span{display:inline-flex;align-items:center;gap:7px}.qnl i{width:16px;height:16px;border-radius:4px;border:1.5px solid #c9d3e3}.qnl .dn{background:var(--acb);border-color:var(--acb)}.qnl .cu{outline:2px solid #e5b43c;outline-offset:1px}
+.qnv .btn{margin:0}
+
 </style>
 </head>
 <body class="m-student">
@@ -2620,7 +2629,7 @@ function startSession(o) {
   clearTimer();
   if (o.host) root = o.host;
   S = { kind: o.kind, title: o.title, back: o.back || "#/", cat: o.cat || null, test: o.test || null, nm: o.name || "", em: o.em || "", show: o.show || "each", limit: (o.time || 0) * 60, redo: o.redo || null,
-    items: o.qs.map(mkInst), i: 0, ans: [], chk: [], fr: [], noted: [], t0: Date.now(), done: false, sum: null,
+    items: o.qs.map(mkInst), i: 0, vis: [], ans: [], chk: [], fr: [], noted: [], t0: Date.now(), done: false, sum: null,
     rid: o.kind === "test" ? (o.rid || uid("r")) : "", code: o.code || "", qt: [], qa: null, qat: 0, lp: 0, away: false };
   S.items.forEach(function (it, i) { S.ans[i] = emptyAns(it); });
   if (S.limit) timer = setInterval(tick, 1000);
@@ -2689,15 +2698,15 @@ function withNo(h, n) {
   return m ? m[0] + b + h.slice(m[0].length) : b + h;
 }
 function qscreen() {
-  tqFlush(); tqStart();
+  tqFlush(); tqStart(); S.vis[S.i] = 1;
   var n = S.items.length, it = S.items[S.i], q = it.q;
   var hint = q.type === "mc" && q.sv ? (q.multi ? "Bir neçə cavab seçə bilərsiniz" : "Cavabı seçin") : q.type === "mc" && q.multi ? "Bir neçə düzgün cavabı seçin" : HINT[q.type] || "";
   if (q.type === "mc" && q.multi && q.mxa > 0) hint += " (ən çox " + q.mxa + ")";
   var mxl = q.showMax && ptsOf(q) > 0 ? '<div class="qmax">Maksimum bal: <b>' + fmtN(ptsOf(q)) + "</b></div>" : "";
   var back = S.kind === "prev" ? "" : S.kind === "test" || S.kind === "tprev" || S.kind === "exam" ? '<button class="back" data-act="quit">' + ico("back", 18) + "Çıxış</button>" : '<a class="back" href="' + S.back + '">' + ico("back", 18) + "Çıxış</a>";
-  render(back + '<div class="qhead"><span class="eyebrow">' + esc(S.title) + '</span><span class="count">' + (S.limit ? '<em class="tm" id="tm"></em>' : "") + (S.i + 1) + " / " + n + "</span></div>" +
+  render(back + '<div class="qhead"><span class="eyebrow">' + esc(S.title) + '</span><span class="count">' + (S.limit ? '<em class="tm" id="tm"></em>' : "") + (qnOn() ? '<button class="qcnt" data-act="qnvto" aria-label="Sual siyahısına keç">' + (S.i + 1) + " / " + n + ico("list", 18) + "</button>" : (S.i + 1) + " / " + n) + "</span></div>" +
     '<div class="pbar"><i style="width:' + Math.round(S.i / n * 100) + '%"></i></div><div class="qcard"><div class="qtx rtc">' + (S.kind === "prev" ? fmtQ(q.q) : withNo(fmtQ(q.q), S.i + 1)) + "</div>" + (hint ? '<div class="qhint">' + hint + "</div>" : "") + mxl +
-    '</div><div id="ans"></div><div id="fbk"></div><div id="act"></div>', S.kind === "prev");
+    '</div><div id="ans"></div><div id="fbk"></div><div id="act"></div><div id="qnv"></div>', S.kind === "prev");
   paintAns(); tickUI();
 }
 function paintAns() {
@@ -2716,7 +2725,38 @@ function paintAct() {
   } else {
     h = '<div class="nv">' + (i > 0 ? '<button class="btn" data-act="prv">' + ico("back", 18) + "Əvvəlki</button>" : "") + '<button class="btn primary" data-act="nxt">' + (last ? "Testi bitir" : "Növbəti") + "</button></div>";
   }
-  $("act").innerHTML = h;
+  $("act").innerHTML = h; paintQn();
+}
+/* sual siyahısı: şagird istədiyi suala keçir, cavabını dəyişir (cavablar sonda göstərilən testlərdə) */
+function qnOn() { return S.show !== "each" && S.kind !== "prev" && S.items.length > 1; }
+function qnDone(i) { return !!S.vis[i] && hasAns(S.items[i], S.ans[i]); }
+function paintQn() {
+  var e = $("qnv"); if (!e || !qnOn()) return;
+  var n = S.items.length, c = 0, h = "", i, d;
+  for (i = 0; i < n; i++) { d = qnDone(i); if (d) c++; h += '<button class="qn' + (d ? " dn" : "") + (i === S.i ? " cu" : "") + '" data-act="qgo" data-i="' + i + '" aria-label="Sual ' + (i + 1) + (d ? ", cavablanıb" : ", cavabsız") + '"' + (i === S.i ? ' aria-current="true"' : "") + ">" + (i + 1) + "</button>"; }
+  e.innerHTML = '<section class="qnv"><div class="qnh"><b>Suallar</b><span>' + c + " / " + n + ' cavablanıb</span></div><div class="qng">' + h + '</div><p class="qnl"><span><i class="dn"></i>cavablanıb</span><span><i></i>cavabsız</span><span><i class="cu"></i>indiki sual</span></p>' +
+    (S.i + 1 < n ? '<button class="btn" data-act="qend">Testi bitir</button>' : "") + "</section>";
+}
+function qGo(j) {
+  var i = S.i, k, q; if (!(j >= 0 && j < S.items.length) || j === i) return;
+  if (j > i) for (k = i; k < j; k++) {   // məcburi və «səhvdə dayandır» suallarının üstündən keçmək olmur
+    q = S.items[k].q;
+    if (q.force && !qnDone(k)) { toast((k + 1) + "-ci suala cavab verməlisiniz"); if (k !== i) { S.i = k; qscreen(); } return; }
+    if (k === i && stopNow(k)) return stopTest(k);
+    if (k !== i && q.stop && !S.vis[k]) { toast("Əvvəlcə " + (k + 1) + "-ci suala cavab verin"); S.i = k; qscreen(); return; }
+  }
+  S.i = j; qscreen();
+}
+function qEnd() {
+  var k, q, un = 0, lp0 = S.lp;
+  for (k = 0; k < S.items.length; k++) {
+    q = S.items[k].q;
+    if ((q.force && !qnDone(k)) || (q.stop && !S.vis[k])) { toast((k + 1) + "-ci suala cavab verməlisiniz"); if (k !== S.i) { S.i = k; qscreen(); } return; }
+    if (!qnDone(k)) un++;
+  }
+  if (stopNow(S.i)) return stopTest(S.i);
+  if (!un && !confirm("Testi bitirmək istəyirsiniz?")) { S.lp = lp0; S.away = false; return; }
+  if (un) finishAsk(); else { S.lp = lp0; S.away = false; finish(); }
 }
 function onOpt(o) {
   var it = S.items[S.i], q = it.q, a = S.ans[S.i];
@@ -2847,6 +2887,9 @@ function quizClick(a, t) {
       if (S.show !== "each" && S.i + 1 >= S.items.length) finishAsk(); else nextQ();
       return true;
     }
+    case "qgo": qGo(+t.getAttribute("data-i")); return true;
+    case "qend": qEnd(); return true;
+    case "qnvto": if ($("qnv")) $("qnv").scrollIntoView({ block: "center", behavior: "smooth" }); return true;
     case "prv": if (S.i > 0) { S.i--; qscreen(); } return true;
     case "quit": if (confirm("Test yarımçıq qalacaq və nəticə yazılmayacaq. Çıxmaq istəyirsiniz?")) { if (S.kind === "tprev") mclose(); else location.hash = S.back; } return true;
     case "preset": { var q = S.items[0].q; startPreview(q, root); return true; }
