@@ -6,7 +6,7 @@ self.addEventListener("fetch", function (e) {
   var r = e.request, u = new URL(r.url);
   if (r.method !== "GET" || u.origin !== location.origin) return;
   var page = r.mode === "navigate", key = page ? "./" : u.pathname.split("/").pop();
-  if (!page && CORE.indexOf(key) < 0 && key !== "data.js" && key !== "atlas.js") return;
+  if (!page && CORE.indexOf(key) < 0 && key !== "data.js" && key !== "atlas.js" && key !== "xeriteler.js") return;
   var net = fetch(r).then(function (x) {
     if (x.ok) { var y = x.clone(); e.waitUntil(caches.open(C).then(function (c) { return c.put(key, y); })); }
     return x;
