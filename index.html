@@ -6,6 +6,9 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#12294a">
 <meta name="description" content="Azərbaycan və dünya tarixi üzrə mövzu testləri, müəllim paneli və sual bankı.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-title" content="Tarix">
 <title>Tarix — Azərbaycan və dünya tarixi</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312294a'/%3E%3Cpath d='M10 26l22-12 22 12M16 26v20M26 26v20M38 26v20M48 26v20M8 50h48' fill='none' stroke='%23f3cf7a' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
@@ -1447,6 +1450,50 @@ body:has(.qcard) .bgfx *{animation-play-state:paused}
 .rqw{display:block;overflow:hidden;text-overflow:ellipsis}
 .rqa2 .rqt{white-space:normal}.rqa2 .rqe,.rqa2 .rqw{white-space:normal;overflow-wrap:anywhere}@media(max-width:600px){.rqa2 .rqm{display:none}}
 
+/* ===== əlavə bölmələr ===== */
+.izx{margin:10px 0 0;padding:12px 16px;border-left:4px solid var(--gold);border-radius:0 12px 12px 0;background:var(--gold-soft);text-align:left}
+.izx b{color:#7a4706;font-size:15px}.izx p{margin:3px 0 0;line-height:1.5}
+.xcard{text-align:left;padding:18px}.xcard h2{margin:0 0 8px;font-size:20px}
+.tpb{display:grid;gap:14px;margin-top:12px}
+.tpr{display:grid;grid-template-columns:1fr auto;gap:5px 12px;align-items:baseline}
+.tpn{font-weight:600;line-height:1.3;min-width:0}.tpv{color:var(--muted);white-space:nowrap;font-size:14px}.tpv b{color:var(--ink);font-size:16px}
+.tpm{grid-column:1/-1;height:9px;border-radius:5px;background:#e6ebf4;overflow:hidden}.tpm i{display:block;height:100%;border-radius:0 5px 5px 0}
+.tpm .hi{background:#1f8a4c}.tpm .mi{background:#d08a12}.tpm .lo{background:#c93a2b}
+.btn.certb{background:linear-gradient(120deg,#8a5a0c,#c8922a);color:#fff;border-color:transparent}
+.pgr{display:block;width:100%;height:auto;margin-top:8px}.pgr .gl{stroke:#dfe5ef;stroke-width:1}.pgr .gt{fill:#5b6b85;font-size:14px}.pgr .gv{fill:#14213a;font-size:15px;font-weight:700}
+.pgr .gp{fill:none;stroke:#2155c4;stroke-width:2.5;stroke-linejoin:round}.pgr .ga{fill:#2155c4;opacity:.09}.pgr .gc{fill:#2155c4;stroke:#fff;stroke-width:2}
+.mechips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.mech{min-height:44px;padding:8px 16px;border:1.5px solid var(--line);border-radius:22px;background:#fff;color:var(--ink);font:inherit;font-weight:600;cursor:pointer}.mech.on{background:var(--acb);border-color:var(--acb);color:#fff}
+.mel>div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-top:1px solid var(--line)}.mel>div:first-child{border-top:0}.mel .meta{display:block}
+.duo{display:grid;gap:16px;margin:0 0 20px}.duo .card{margin:0;padding:18px;text-align:left}
+@media(min-width:900px){.duo:not(.one){grid-template-columns:3fr 2fr;align-items:start}}
+.gsh{display:flex;gap:14px;align-items:center;margin-bottom:12px}.gsh .sec-ic{flex:none;width:46px;height:46px;border-radius:12px}.gsh b{font-size:20px;display:block;line-height:1.25}.gsh .meta{display:block}
+.gsq .qtx{margin-bottom:14px}
+.gso{display:grid;gap:8px}.gsa{display:flex;gap:12px;align-items:center;width:100%;min-height:48px;padding:9px 12px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.gsa i{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;background:var(--acs);color:var(--aci)}.gsa:hover:not(:disabled){border-color:var(--ac)}
+.gsa:disabled{cursor:default;color:var(--ink)}.gsa.ok{border-color:var(--ok);background:var(--ok-bg)}.gsa.ok i{background:var(--ok);color:#fff}.gsa.bad{border-color:var(--bad);background:var(--bad-bg)}.gsa.bad i{background:var(--bad);color:#fff}
+.gsr{margin:14px 0 0}.gsr.ok b{color:var(--ok)}.gsr.bad b{color:var(--bad)}
+.topl{list-style:none;margin:10px 0 14px;padding:0;display:grid;gap:8px}.topl li{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;background:#f6f8fc}
+.topl li>i{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;background:#dde4f0;color:#14213a}.topl .m1>i{background:#e5b43c}.topl .m2>i{background:#c3ccd8}.topl .m3>i{background:#d99a63}
+.topl li>span{flex:1;min-width:0}.topl li>span b{display:block}.topl .meta{display:block}.topl li>b{font-size:18px}
+.mapq{padding:14px 18px;margin:0 0 12px;text-align:left}.mapq h1{font-size:20px;line-height:1.35;margin:4px 0 6px}.mapq p{margin:0;min-height:24px}
+.mapb{border-radius:16px;overflow:hidden;background:#cfe6f3;border:1.5px solid #a9c8dc;-webkit-overflow-scrolling:touch}.mapb svg{display:block;width:100%;height:auto}.mapb.zz{overflow:auto;max-height:70vh}.mapb.zz svg{width:230%;max-width:none}
+.mapb svg.mz{max-height:none}@media(min-width:900px){.mapb:not(.zz) svg.mz{width:auto;height:76vh;margin:0 auto}}
+.mc{fill:#f6efdf;stroke:#8a7a62;stroke-width:1.3}.mw .mc{cursor:pointer}.mw .mc:hover{fill:#fbe2a8}.mc.ok{fill:#58b47c!important}.mc.bad{fill:#eb9a8f}
+.mlk{fill:#86c2e4}.mrv{fill:none;stroke:#5a9ccc;stroke-width:3}.mpt{cursor:pointer}.mpt .d{fill:#8e1b2d;stroke:#fff;stroke-width:4}.mpt.ok .d{fill:#157347}.mpt.bad .d{fill:#d03a2b}.mz .mc{pointer-events:none}
+.mpl{font-size:34px;font-weight:700;paint-order:stroke;stroke:#fff;stroke-width:8px;stroke-linejoin:round;pointer-events:none}.mpl.ok{fill:#0c5230}.mpl.bad{fill:#8e1b12}
+.tok{color:var(--ok)}.tbad{color:var(--bad)}.mapf{display:flex;gap:10px;margin-top:12px}.btn.sm2{width:auto;margin:0;padding:10px 18px;min-height:46px}.mapf .primary{flex:1}
+.kard{display:block;width:100%;height:300px;padding:0;border:0;background:none;perspective:1200px;cursor:pointer;font:inherit;color:inherit}
+.kin{position:relative;display:block;width:100%;height:100%;transform-style:preserve-3d;transition:transform .45s}.kard.fl .kin{transform:rotateY(180deg)}
+.kf,.kb{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;border-radius:20px;backface-visibility:hidden;-webkit-backface-visibility:hidden;text-align:center;box-shadow:0 10px 30px rgba(18,41,74,.18)}
+.kf{background:linear-gradient(135deg,var(--aci),var(--ac));color:#fff}.kf b{font-size:28px;line-height:1.25}.kf small{font-size:15px}.kb{background:#fff;border:2px solid var(--ac);transform:rotateY(180deg)}.kb b{font-size:20px;line-height:1.45;font-weight:600}
+.kda{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}.kda[hidden]{display:none}.kda .btn{margin:0}.kdn{margin:0 0 12px}
+@media(prefers-reduced-motion:reduce){.kin{transition:none}}
+.appc{display:flex;align-items:center;gap:14px;padding:14px 16px;margin:0 0 18px;text-align:left}.appc img{border-radius:12px}.appc>span{flex:1;min-width:0}.appc .meta{display:block}.appx{flex:none;width:44px;height:44px;border:0;background:none;color:var(--muted);cursor:pointer;display:grid;place-items:center}
+#panel .stw{margin-top:12px}#panel .stw a{display:flex;align-items:center;gap:14px;padding:12px 4px;border-top:1px solid var(--line);color:inherit;text-decoration:none}#panel .stw a:hover{background:#f5f8fd}
+.stn{flex:1;min-width:0}.stn b{display:block}.stn .meta{display:block;overflow-wrap:anywhere}.stv{text-align:center;min-width:52px}.stv b{display:block}.stv small{color:var(--muted);font-size:13px}.std{min-width:48px;text-align:right;font-weight:700;color:var(--muted)}.std.up{color:var(--ok)}.std.dn{color:var(--bad)}
+#panel .topl{max-width:560px}
+@media(max-width:480px){.appc{flex-wrap:wrap}.appc .btn{order:5;width:100%}.kf b{font-size:24px}.kard{height:260px}}
+
 </style>
 </head>
 <body class="m-student">
@@ -1870,17 +1917,39 @@ function cget(url, ms) {
       .catch(function () { fin({ ok: false, err: "net" }); });
   });
 }
+/* yayımlanmış bank IndexedDB-də saxlanılır (şəkillərlə 5 MB-dan böyük olur, localStorage-ə sığmır): növbəti açılış sürətli olur, internetsiz də işləyir */
+function pubDB(cb) {
+  try {
+    var r = indexedDB.open("tarix_pub", 1);
+    r.onupgradeneeded = function () { r.result.createObjectStore("kv"); };
+    r.onsuccess = function () { cb(r.result); }; r.onerror = function () { cb(null); };
+  } catch (e) { cb(null); }
+}
 function pubSave(url, stamp, bank) {
-  try { localStorage.setItem(PKEY, JSON.stringify({ url: url, stamp: +stamp, at: Date.now(), bank: bank })); }
-  catch (e) { try { localStorage.removeItem(PKEY); } catch (e2) {} }   // yer çatmırsa köhnə keş də silinir; bu açılışda yaddaşdakı bank işləyir
+  var v = { url: url, stamp: +stamp, at: Date.now(), bank: bank };
+  function ls() { try { localStorage.setItem(PKEY, JSON.stringify(v)); } catch (e) { try { localStorage.removeItem(PKEY); } catch (e2) {} } }
+  pubDB(function (db) {
+    if (!db) return ls();
+    try { var x = db.transaction("kv", "readwrite"); x.objectStore("kv").put(v, "bank"); x.oncomplete = function () { try { localStorage.removeItem(PKEY); } catch (e) {} db.close(); }; x.onerror = x.onabort = function () { ls(); }; } catch (e) { ls(); }
+  });
+}
+function pubUse(c) {
+  var u = pubUrl();
+  if (!u || !c || typeof c !== "object" || c.url !== u || !(+c.stamp > (+STATIC.stamp || 0)) || !bankOk(c.bank)) return false;
+  if (PUB.cached && +c.stamp <= (+BASE.stamp || 0)) return false;
+  c.bank.stamp = +c.stamp; BASE = BK = c.bank; PUB.cached = true; return true;
 }
 /* açılışda: keşdəki bank data.js-dən yenidirsə, dərhal ondan istifadə olunur */
-(function () {
-  var c = lsGet(PKEY, null), u = pubUrl();
-  if (!u || !c || typeof c !== "object" || c.url !== u || !(+c.stamp > 0) || !bankOk(c.bank)) return;
-  if (+c.stamp > (+STATIC.stamp || 0)) { c.bank.stamp = +c.stamp; BASE = BK = c.bank; PUB.cached = true; }
-  else { try { localStorage.removeItem(PKEY); } catch (e) {} }   // data.js daha yenidir: köhnə keş lazım deyil
-})();
+function pubCache(cb) {
+  var fin = false;
+  function done(c) { if (fin) return; fin = true; pubUse(c); cb(); }
+  pubUse(lsGet(PKEY, null));
+  setTimeout(function () { done(null); }, 2000);
+  pubDB(function (db) {
+    if (!db) return done(null);
+    try { var q = db.transaction("kv").objectStore("kv").get("bank"); q.onsuccess = function () { done(q.result); db.close(); }; q.onerror = function () { done(null); }; } catch (e) { done(null); }
+  });
+}
 function pubApply() { if (PUB.next) { BASE = PUB.next; PUB.next = null; } }
 function pubStart() {
   if (!pubUrl() || !window.fetch) return;
@@ -2543,7 +2612,7 @@ function fbHTML(it, f, a) {
   else if (f > 0) h = '<div class="fb info">' + ico("check", 20) + "<span>Qismən düzgündür (" + Math.round(f * 100) + "%)</span></div>";
   else { ct = correctText(it); h = '<div class="fb bad">' + ico("x", 20) + "<span>" + (hasAns(it, a) ? "Səhvdir." : "Cavab verilməyib.") + (ct ? " Düzgün cavab: " + esc(ct) : "") + "</span></div>"; }
   var x = f >= 1 ? q.fbOk : q.fbBad;
-  return h + (x ? '<div class="fbx rtc">' + x + "</div>" : "");
+  return h + (x ? '<div class="fbx rtc">' + x + "</div>" : "") + izHTML(q);
 }
 
 /* ----- test sessiyası ----- */
@@ -2743,9 +2812,12 @@ function result() {
     (S.stop != null ? '<p class="muted">Test dayandırıldı: ' + (S.stop + 1) + "-ci suala düzgün cavab verilmədiyi üçün sonrakı suallar qiymətləndirilmədi.</p>" : "") +
     '<p class="muted">' + msg + '</p><div class="rs-row"><div class="rs g"><b>' + s.full + "</b><span>düzgün</span></div><div class=\"rs r\"><b>" + s.bad + "</b><span>səhv</span></div>" +
     (s.pend ? '<div class="rs"><b>' + s.pend + "</b><span>yoxlanılacaq</span></div>" : "") + (s.blank ? '<div class="rs"><b>' + s.blank + "</b><span>cavabsız</span></div>" : "") + '<div class="rs"><b>' + p2(Math.floor(s.dur / 60)) + ":" + p2(s.dur % 60) + "</b><span>vaxt</span></div></div></div>";
+  if (certOk()) h += '<button class="btn certb" data-act="cert">' + ico("print", 20) + "Sertifikatı yüklə (PDF)</button>";
+  h += resTopics();
   if (S.show !== "none" && S.kind !== "prev") h += '<button class="btn" data-act="review">' + ico("eye", 20) + "Cavablara bax</button>";
   if (S.kind === "mist") { if (left) h += '<button class="btn primary" data-act="startm">Qalan səhvləri təkrar et (' + left + ")</button>"; }
   else if (S.redo) h += '<button class="btn primary" data-act="again">Yenidən başla</button>';
+  if (S.kind === "test" && S.nm) h += '<a class="btn" href="#/me">Nəticələrimin qrafiki</a>';
   if (S.kind !== "mist" && left && S.kind !== "prev") h += '<a class="btn" href="#/mistakes">Səhvlərimə bax (' + left + ")</a>";
   h += S.kind === "tprev" ? '<button class="btn" data-act="mclose">Bağla</button>' : '<a class="btn" href="' + S.back + '">Bağla</a>';
   render(h, S.kind === "prev");
@@ -2792,6 +2864,11 @@ function quizChange(e) {
   var t = e.target;
   if (S && S.items && t.getAttribute && t.getAttribute("data-act") === "msel") { S.ans[S.i][+t.getAttribute("data-i")] = +t.value; paintAct(); }
 }
+
+/* ===== mövzu və izahlar: köhnə suallar üçün (sualda «tp»/«iz» yazılıbsa, o əsas götürülür) ===== */
+var TOPL = ["Qədim Şərq və hunlar", "Qədim Yunanıstan və Roma", "Orta əsrlər: ərəblər və türk dövlətləri", "İngiltərə tarixi", "Fransa tarixi", "Almaniya və İtaliya tarixi", "ABŞ tarixi", "Rusiya və SSRİ tarixi", "Osmanlı dövləti və Türkiyə", "Çin, Hindistan və Yaponiya", "Dövlətlərarası münasibətlər", "Birinci Dünya müharibəsi", "İkinci Dünya müharibəsi", "İbtidai icma və ilk dövlət qurumları", "Manna və Midiya", "Atropatena və Albaniya", "Orta əsrlər Azərbaycan dövlətləri", "Şimali Azərbaycan: işğal, üsyanlar, islahatlar", "Şimali Azərbaycan: XIX əsrin II yarısı – XX əsrin əvvəli", "Şimali Azərbaycan 1914–1918-ci illərdə", "Azərbaycan Xalq Cümhuriyyəti", "Sovet Azərbaycanı", "Cənubi Azərbaycan"];
+var XT = {}, XI = {"qmy6wc499s0": "1603-cü ildə I Elizabetin ölümü ilə taxta Stüart sülaləsindən I Yakov çıxdı. 1660-cı ildə isə respublika dövründən sonra Stüartlar II Karlın simasında hakimiyyətə qayıtdı.", "qmy6wc499s1": "1777-ci ildə Saratoqa yaxınlığında ingilis ordusunun məğlub olması müharibədə dönüş yaratdı və ABŞ-ın beynəlxalq nüfuzunu artırdı.", "qmy6wc499s2": "Danimarkanın Şlezviq və Holşteynin verilməsinə razı olması 1864-cü ilə, Sadova döyüşü 1866-cı ilə aiddir. Deməli, 1 və 2 yerini dəyişməlidir; 3 (1867) və 4 (1871) düzgün yerdədir.", "qmy6wc499s3": "1871-ci ildə Fransa ilə Frankfurt sülhü, 1940-cı ildə isə məğlub Fransa ilə Kompyen barışığı imzalandı. İmperiya yalnız 1871-ci ildə elan edilmişdi.", "qmy6wc499s4": "1783-cü ildə İngiltərə ABŞ-ın müstəqilliyini tanıyan müqavilə imzaladı, 1814-cü ildə isə Gent müqaviləsi ikinci İngiltərə–ABŞ müharibəsini bitirdi.", "qmy6wc499s5": "Vyana konqresində (1815) Polşanın bir hissəsi Rusiyaya keçdi, Berlin konqresində (1878) Makedoniya və Şərqi Rumeli Osmanlıya qaytarıldı. Çində “Açıq qapı” prinsipi isə Vaşinqton konfransında təsdiqləndi.", "qmy6wc499s6": "Cənubi Qafqazın işğalı və Krım müharibəsində Rusiyaya qarşı Avropa bloku I Nikolayın, Stolıpin islahatları və Birinci Dünya müharibəsi II Nikolayın dövrünə aiddir. Hər ikisi mütləqiyyətə qarşı çıxışlara divan tutmuşdur.", "qmy6wc499s7": "Stolıpin kənd icmalarını dağıdıb torpağı kəndlinin şəxsi mülkiyyətinə vermək istəyirdi. Şəxsi azadlıq isə hələ 1861-ci ildə verilmişdi.", "qmy6wc499s8": "“Yeni xətt” kənd təsərrüfatında əkin sahələrini və istehsalı məhdudlaşdırıb qiymətləri qaldırmağa yönəlmişdi, yəni dövlət nəzarəti gücləndirilmişdi.", "qmy6wc499s9": "Fransada İkinci imperiya 1852–1870-ci illərdə mövcud olmuşdur. Prussiya 1864-cü ildə Danimarkaya qarşı müharibəyə başlamışdır, “Üçlər İttifaqı” isə 1882-ci ildə yaranmışdır.", "qmy6wc499s10": "Xəritədə İngiltərə (1) və Osmanlı dövlətinin (2) ərazisi göstərilib. XVII əsrdə hər ikisi Səfəvilərlə müqavilə imzalamışdır; məsələn, Osmanlı ilə 1639-cu il Qəsri-Şirin sülhü.", "qmy6wc499s11": "Sipahilər üsyanı 1857-ci ildə başlamış, Hindistan Milli Konqresi 1885-ci ildə yaradılmışdır. İşğalın başlanması və Ost-Hind şirkətinin inhisarının ləğvi daha əvvələ aiddir.", "qmy6wc499s12": "XVII əsrin ortalarında sədrəzəm Köprülü Mehmed paşa Anadoludakı üsyanları yatırmış, ordu və donanmanı gücləndirmişdir.", "qmy6wc499s13": "III Napoleonun dövründə (1852–1870) Fransada sənaye çevrilişi başa çatdı. Luiziana isə ABŞ-a hələ 1803-cü ildə, I Napoleon tərəfindən satılmışdı.", "qmy6wc499s14": "İngiltərə müstəmləkələri sayəsində blokadanın təsirini azaltdı, Napoleonun məğlubiyyəti isə onun Avropa və dünyada mövqeyini möhkəmləndirdi. Deməli, 2 və 3 doğrudur.", "qmy6wc499s15": "Rusiyada 1861-ci il və sonrakı islahatlar, Yaponiyada 1868-ci ildən sonra Meyci islahatları kapitalizmin inkişafına yol açdı. Rusiyada parlament və konstitusiya quruluşu yalnız XX əsrin əvvəlində yarandı.", "qmy6wc499s16": "Sual uyğun gəlməyənləri soruşur. Proteksionist tədbirlər əsasən I Pyotrun dövrü ilə bağlıdır, “müvəqqəti mükəlləfiyyətli” kəndlilər isə 1861-ci il islahatından sonra yaranmışdır.", "qmy6wc499s17": "Yeniçəri ordusunu II Mahmud 1826-cı ildə ləğv etdi. Hərbi islahat və Rusiya ilə sülh müqaviləsi hər iki sultanın dövründə olmuşdur.", "qmy6wc499s18": "1907-ci ildə müqavilə imzalayan dövlətlər İngiltərə (3) və Rusiyadır (4). Fransa (2) Misirə hücum edən tərəf olduğu üçün uyğun gəlmir.", "qmy6wc499s19": "Osmanlıda ilk konstitusiya 1876-cı ildə, Yaponiyada isə 1889-cu ildə qəbul edilmişdir.", "qmy6wc499s20": "Milli azadlıq hərəkatının qələbəsi ilə Sevr müqaviləsi qüvvədən düşdü və 1923-cü ildə Lozanna sülhü imzalandı.", "qmy6wc499s21": "1840–1842-ci illərdəki I Tiryək müharibəsində məğlub olan Çin Nankin müqaviləsini imzaladı və Honkonqu İngiltərəyə verdi.", "qmy6wc499s22": "1915-ci ildə İtaliya Üçlər İttifaqını tərk etdi. 1916-cı ildə Çanaqqala döyüşləri başa çatdı və Verden döyüşü baş verdi. Marna 1914-cü, ABŞ-ın müharibəyə qoşulması isə 1917-ci ilə aiddir.", "qmy6wc499s23": "Çanaqqalada Dördlər İttifaqı qalib gəldi, Sarıqamışda isə rus qoşunları üstün oldu və Təbrizi tutdu. Hər iki döyüş Birinci Dünya müharibəsində, Antantanın iştirakı ilə baş vermişdir.", "qmy6wc499s24": "Versal müqaviləsindən sonra imperiyaların yerində yeni dövlətlər yarandı və Avropanın siyasi xəritəsi dəyişdi. BMT isə yalnız 1945-ci ildə yaradılmışdır.", "qmy6wc499s25": "Lənkəran üsyanına Mirhəsən xan başçılıq etmişdi və səbəblərindən biri komendant idarə üsulu idi. Şəki üsyanının başçısı Məşədi Məhəmməd idi.", "qmy6wc499s26": "1846-cı il reskripti kəndliləri mülkədar tabelisi adlandırdı, tiyul və mülkü bir kateqoriyaya saldı. Pay torpağı və münasibətlərin hüquqi aydınlaşdırılması 1847-ci ilə, bəylərin inzibati və polis hüququ isə hər ikisinə aiddir.", "qmy6wc499s27": "Səlim xan 1806-cı ildə Rusiya ilə əlaqəni kəsdi. Həmin il Bakı xanlığı da rus qoşunları tərəfindən işğal olundu.", "qmy6wc499s28": "Düzgün sıra belədir: Gəncənin işğalı (1804), Qarabağ (1805), Şəkidə Müvəqqəti idarə, Gilgilçay döyüşü, Aslandüz (1812). Ona görə 3 və 4 yerini dəyişməlidir.", "qmy6wc499s29": "Neft sənayesində iltizam sistemi 1872-ci ildə ləğv edildi, buxar mühərrikinin tətbiqi isə ondan sonra başladı. Ona görə 3 və 4 yerini dəyişməlidir.", "qmy6wc499s30": "1920-ci ildə Xiyabaninin başçılığı ilə Təbrizdə Milli hökumət yaradıldı. Əncümənlər, fədai dəstələri və konstitusiya Məşrutə hərəkatı ilə bağlıdır.", "qmy6wc499s31": "ABŞ-da quldarlıq 1863-cü ildə ləğv edildi. Həmin il Şimali Azərbaycanda Zaqatala üsyanı baş verdi.", "qmy6wc499s32": "İkinci müharibə 1826–1828-ci illəri əhatə edir. Navarin döyüşü 1827-ci ildə, Qacarların Gəncə yaxınlığında məğlubiyyəti 1826-cı ildə olub. Ədirnə müqaviləsi (1829) bu dövrdən kənardadır.", "qmy6wc499s33": "XIX əsrin sonlarında Təbrizdə taxıl möhtəkirlərinə qarşı xalq üsyanı olmuşdur. Digər bəndlərdə anlayış izaha uyğun gəlmir: məsələn, tiyul rəiyyətin torpaq payı deyildi.", "qmy6wc499s34": "Məşrutə hərəkatının yatırılmasında Rusiya (3), Xiyabani hərəkatının yatırılmasında isə İngiltərə (5) Qacarlara kömək etmişdir.", "qmy6wc499s35": "Güzəştli ticarət tarifi ləğv ediləndən sonra Avropa malları yüksək gömrük haqqına görə Cənubi Qafqaza çətin daxil olurdu. Qalan bəndlərdə nəticə hadisədən doğmur.", "qmy6wc499s36": "1919-cu ildə Naxçıvan general-qubernatorluğu, 1924-cü ildə isə Naxçıvan MSSR yaradıldı: hər ikisi yeni idarəçilik formasıdır.", "qmy6wc499s37": "Batum müqaviləsi 1918-ci il iyunun 4-də, I hökumət dövründə imzalandı. Bakı XKS qoşunlarına qarşı əsas döyüşlər isə II hökumətin fəaliyyətinə düşür.", "qmy6wc499s38": "1969-cu ilin iyulunda Heydər Əliyev respublikaya rəhbər seçildi və həmin qərarın icrasına imkan vermədi.", "qmy6wc499s39": "1978-ci il fevralın 18-də Təbrizdə baş verən “29 Bəhmən üsyanı” İran inqilabının ilk müjdəçisi sayılır.", "qmy6wc499s40": "XIX əsrin 60-cı illərində Dərbənd quberniyası ləğv edildi. Onun mərkəzi Xəzər sahilində yerləşən Dərbənd (1) idi.", "qmy6wc499s41": "60-cı illərin aqrar islahatı kəndlilərin böyük hissəsini torpaq sahibi etdi, 1978-ci ildə isə Təbrizdə Pəhləvi monarxiyasına qarşı xalq çıxışı başladı. Milli hökumət və Təbriz Universiteti 1945–1946-cı illərə aiddir.", "qmy6wc499s42": "Hər iki qurum 1917-ci ildə yaranmışdı və Petroqraddakı bolşevik (sovet) hakimiyyətini tanımırdı.", "qmy6wc499s43": "1919-cu ildə şimaldan Denikinin Könüllü ordusu hər iki respublikanı təhdid edirdi. Pakt bu təhlükəyə qarşı imzalandı.", "qmy6wc499s44": "F. Xoyskinin hökuməti 1918-ci ildə Osmanlı ilə Batum müqaviləsini imzalayıb hərbi yardım aldı. Xiyabaninin hökumətinin belə müttəfiqi yox idi.", "qmy6wc499s45": "Hərbi kommunizm və Savadsızlıqla Mübarizə Komitəsi 20-ci illərə, dənizdə neft çıxarılması 40-cı illərə aiddir. Repressiyalar və ermənipərəst siyasət hər iki dövrdə olub.", "qmy6wc499s46": "“Ağ inqilab” İran şahı Məhəmməd Rza Pəhləvinin 1963-cü ildə elan etdiyi islahatlardır. Xəritədə İran 4 rəqəmi ilə göstərilib.", "qmy6wc499s47": "Mətndə kiçik müəssisələrin iflası və böyüklər tərəfindən udulmasından danışılır. Bu, istehsalın iri müəssisələrdə cəmləşməsi, yəni təmərküzləşmədir.", "qmy6wc499s48": "Xiyabani Azərbaycan Demokrat Partiyasına rəhbərlik etmiş, Pişəvərinin Milli hökuməti isə “Əmək haqqında qanun” vermişdir. Cənubi Azərbaycan İrandan ayrılıb ayrıca dövlət elan edilməmişdi.", "qmy6wc499s49": "Fədai dəstələri Məşrutə inqilabında yaradıldı, İran inqilabında ruhanilərin rolu artdı, Təbrizdə isə hər ikisində şaha qarşı çıxışlar oldu. 1906-cı il konstitusiyası yalnız Məşrutəyə aiddir."};
+(["qmy69lb6zf0 qmy68o8ius3 qmy6aodhys0 qmy6aodhys1 qmy6aodhys2 qmy6aodhys3 qmy6aodhys4 qmy6aodhys5 qmy6aodhys6 qmy6aodhys7 qmy6aodhys8 qmy6aodhys9 qmy6aodhys11 qmy6aodhys15", "qmy68o8ius1 qmy69brkje0 qmy68o8ius5 qmy68o8ius4 qmy68o8ius7 qmy68o8ius6 qmy691msyd2 qmy6aodhys10 qmy6aodhys12 qmy6aodhys13 qmy6aodhys14 qmy6aodhys16 qmy6aodhys17 qmy6aodhys18 qmy6aodhys19", "qmy691msyd11 qmy68o8ius9 qmy69brkje8 qmy68o8ius13 qmy69brkje14 qmy68o8ius12 qmy68o8ius15", "qmy2gbz38422v qmy35s8vrp0 qmy35s8vrp9 qmy35s8vrp11 qmy3znmjzs0 qmy6wc499s0 qmy6wc499s14", "qmy2gbz6lxghb qmy3znmjzs4 qmy6wc499s13", "qmy2gbzbqs2wq qmy3znmjzs12 qmy3znmjzs15 qmy3znmjzs17 qmy6wc499s2 qmy6wc499s3 qmy6wc499s9", "qmy35s8vrp3 qmy3znmjzs13 qmy6wc499s1 qmy6wc499s4 qmy6wc499s8", "qmy35s8vrp5 qmy35s8vrp6 qmy6wc499s6 qmy6wc499s7 qmy6wc499s15 qmy6wc499s16", "qmy35s8vrp2 qmy3znmjzs1 qmy3znmjzs5 qmy6wc499s12 qmy6wc499s17 qmy6wc499s19 qmy6wc499s20", "qmy35s8vrp1 qmy35s8vrp10 qmy3kihskr2 qmy3kihskr3 qmy3znmjzs2 qmy3znmjzs3 qmy6wc499s11 qmy6wc499s21", "qmy2gbzgx961h qmy35s8vrp7 qmy35s8vrp8 qmy3kihskr0 qmy3kihskr1 qmy3kihskr4 qmy3kihskr5 qmy3kihskr6 qmy3kihskr7 qmy3kihskr8 qmy3kihskr11 qmy3kihskr12 qmy3kihskr13 qmy3kihskr14 qmy3znmjzs8 qmy3znmjzs9 qmy3znmjzs10 qmy3znmjzs11 qmy3znmjzs14 qmy3znmjzs16 qmy6wc499s5 qmy6wc499s10 qmy6wc499s18 qmy6wc499s24", "qmy2gci17b4ma qmy35s8vrp12 qmy3kihskr9 qmy3kihskr10 qmy3znmjzs6 qmy3znmjzs7 qmy6wc499s22 qmy6wc499s23", "qmy2gci9q4dip qmy35s8vrp4 qmy35s8vrp13 qmy3kihskr15 qmy3kihskr16 qmy3kihskr17 qmy3kihskr18 qmy3kihskr19 qmy3znmjzs18 qmy3znmjzs19", "qmy69lb6zf18 qmy68o8ius17 qmy6aodhys20 qmy6aodhys21 qmy6aodhys22 qmy6aodhys23 qmy6aodhys26 qmy6aodhys27 qmy6aodhys29 qmy6aodhys30 qmy6aodhys40", "qmy69lb6zf16 qmy69brkje17 qmy68o8ius24 qmy6aodhys24 qmy6aodhys25 qmy6aodhys28 qmy6aodhys31 qmy6aodhys32 qmy6aodhys33 qmy6aodhys34 qmy6aodhys36 qmy6aodhys42", "qmy691msyd21 qmy691msyd22 qmy68o8ius25 qmy68o8ius20 qmy6aodhys35 qmy6aodhys37 qmy6aodhys38 qmy6aodhys39 qmy6aodhys41 qmy6aodhys43 qmy6aodhys44 qmy6aodhys45 qmy6aodhys46 qmy6aodhys47 qmy6aodhys48 qmy6aodhys49", "qmy69brkje27 qmy68o8ius26 qmy69lb6zf20 qmy68o8ius27 qmy68o8ius32 qmy69brkje32 qmy69lb6zf29 qmy68o8ius28 qmy69brkje28 qmy68o8ius33 qmy68o8ius31 qmy69brkje36 qmy68o8ius37 qmy68o8ius38 qmy68o8ius39", "qmy2gcie2wq5h qmy2gcij0x3eu qmy2gcilcewok qmy35s8vrp29 qmy3kihskr20 qmy3kihskr21 qmy3kihskr22 qmy3kihskr23 qmy3kihskr24 qmy3kihskr25 qmy3kihskr26 qmy3znmjzs20 qmy6wc499s25 qmy6wc499s26 qmy6wc499s27 qmy6wc499s28 qmy6wc499s32 qmy6wc499s35 qmy6wc499s40", "qmy2gcinl4le0 qmy2gd4a9kyg2 qmy35s8vrp14 qmy35s8vrp16 qmy35s8vrp27 qmy35s8vrp28 qmy3kihskr28 qmy3kihskr29 qmy3kihskr30 qmy3kihskr31 qmy3kihskr32 qmy3kihskr34 qmy3znmjzs21 qmy3znmjzs22 qmy3znmjzs23 qmy3znmjzs24 qmy3znmjzs25 qmy3znmjzs26 qmy6wc499s29 qmy6wc499s31 qmy6wc499s47", "qmy2gd4hm3anw qmy2gd4k2d2un qmy35s8vrp17 qmy35s8vrp26 qmy35s8vrp31 qmy3kihskr35 qmy3kihskr36 qmy3kihskr37 qmy3znmjzs27 qmy3znmjzs28 qmy3znmjzs29 qmy3znmjzs30 qmy6wc499s42", "qmy2gd4top9au qmy35s8vrp18 qmy35s8vrp19 qmy35s8vrp25 qmy35s8vrp30 qmy35s8vrp32 qmy3kihskr38 qmy3kihskr39 qmy3kihskr40 qmy3kihskr41 qmy3kihskr42 qmy3kihskr43 qmy3kihskr47 qmy3znmjzs31 qmy3znmjzs32 qmy3znmjzs33 qmy3znmjzs34 qmy3znmjzs35 qmy3znmjzs36 qmy3znmjzs37 qmy3znmjzs38 qmy3znmjzs39 qmy3znmjzs40 qmy3znmjzs41 qmy3znmjzs42 qmy3znmjzs43 qmy3znmjzs44 qmy6wc499s37 qmy6wc499s43 qmy6wc499s44", "qmy2gd4xgfyzy qmy2gd4yn94w1 qmy35s8vrp20 qmy35s8vrp21 qmy35s8vrp22 qmy35s8vrp23 qmy35s8vrp24 qmy3kihskr46 qmy3kihskr48 qmy3kihskr49 qmy3znmjzs46 qmy3znmjzs47 qmy3znmjzs48 qmy3znmjzs49 qmy6wc499s36 qmy6wc499s38 qmy6wc499s45", "qmy2gd4cqfp7t qmy35s8vrp15 qmy3kihskr27 qmy3kihskr33 qmy3kihskr44 qmy3kihskr45 qmy3znmjzs45 qmy6wc499s30 qmy6wc499s33 qmy6wc499s34 qmy6wc499s39 qmy6wc499s41 qmy6wc499s46 qmy6wc499s48 qmy6wc499s49"]).forEach(function (s, i) { s.split(" ").forEach(function (id) { if (id) XT[id] = i; }); });
 
 /* ===== REKLAM ÇARXI: ana səhifədə fırlanan lövhələr ===== */
 var PR = { i: 0, n: 0, tm: null, stop: 0, hold: 0, x: null };
@@ -2956,6 +3033,8 @@ function viewHome() {
     '<div class="stats"><div class="stat"><b>' + st.a + "</b><span>cavab verilib</span></div>" +
     '<div class="stat"><b>' + st.c + "</b><span>düzgün</span></div>" +
     '<div class="stat"><b>' + pctOf(st.c, st.a) + "%</b><span>dəqiqlik</span></div></div></section>";
+  h += '<div id="appw">' + appHTML() + "</div>";
+  var gsh = gsHTML(), tph = topHTML(); if (gsh || tph) h += '<div class="duo' + (gsh && tph ? "" : " one") + '">' + gsh + tph + "</div>";
   if (sn.length) {
     h += '<h2 class="hh2">Sınaqlar</h2><div class="sngrid">';
     sn.slice(-8).forEach(function (t, i) { h += testRow(t, res, "k" + i % KN); });
@@ -2970,7 +3049,10 @@ function viewHome() {
   if (sinaqCount()) h += '<a class="card sec k4" href="#/sinaq"><span class="sec-ic">' + ico("zap", 26) + '</span><span class="sec-b"><b>Ümumi sınaq</b><span class="meta">bütün mövzulardan qarışıq suallar · cavablar sonda</span></span><span class="chev">' + ico("chev", 20) + "</span></a>";
   h += '</div><div class="tiles">' + (nt ? '<a class="card tile k4" href="#/tests"><span class="sec-ic">' + ico("file", 22) + "</span><span><b>Testlər</b><span class=\"meta\">" + nt + " test · vaxtlı və nəticəli</span></span></a>" : "") +
     '<a class="card tile k3" href="#/mistakes"><span class="sec-ic">' + ico("repeat", 22) + '</span><span><b>Səhvlərim</b><span class="meta">' + m + " sual</span></span></a>" +
-    '<a class="card tile k5" href="#/timeline"><span class="sec-ic">' + ico("clock", 22) + '</span><span><b>Xronologiya</b><span class="meta">lent və oyunlar</span></span></a></div>';
+    '<a class="card tile k5" href="#/timeline"><span class="sec-ic">' + ico("clock", 22) + '</span><span><b>Xronologiya</b><span class="meta">lent və oyunlar</span></span></a>' +
+    '<a class="card tile k0" href="#/map"><span class="sec-ic">' + ico("eye", 22) + '</span><span><b>Xəritə oyunu</b><span class="meta">hadisəni xəritədə tap</span></span></a>' +
+    '<a class="card tile k4" href="#/cards"><span class="sec-ic">' + ico("book", 22) + '</span><span><b>Termin kartları</b><span class="meta">' + TERMS.length + ' termin və tarixlər</span></span></a>' +
+    '<a class="card tile k2" href="#/me"><span class="sec-ic">' + ico("chart", 22) + '</span><span><b>Nəticələrim</b><span class="meta">inkişaf qrafiki</span></span></a></div>';
   if (lsGet("tarix_teacher", 0)) h += '<p class="foot"><a href="#/panel">Müəllim paneli</a></p>';
   render(h + "</div>"); prStart();
 }
@@ -3271,11 +3353,341 @@ function gameClick(a, t) {
   return false;
 }
 
+/* ===== interaktiv xəritə: sadələşdirilmiş sərhədlər (Natural Earth, ictimai istifadə) və suallar ===== */
+var GEO = {"w":{"h":597,"c":[["Özbəkistan","M865 307l12-4-4-9 3-6 5-2 0-5 6 0-5-3 3-2 1-2 4 2 3-1 5 2 4-2 3 1 1 4 3 0-1 3 2 4 5 1 4-2 6-2 2-2 5 1 5 5 5 4 3 3 4 2 12 2 4 2 6 1 2-1 6 1 14 2 2-2 11 0 0-22-2 0 0-4 2-4 0-18-6 0-1-3-3-2-11 7-3-1-7-9-5 3-6-15-3 4-6-5-3 0-6-3-4 5-13 5-12 8-13-6-3-2-32-7-24 19z"],["Men adası","M239 106l-1-3-4 4 1 1z"],["Böyük Britaniya","M244 50l-4-2-2 2 2 5 3 1-1 2 4-1-3-3zM219 83l-7 5-5 1 1 4 4 4 4-3 1 6 4 1 2 2 5-2 2-6-2-1 2-1-1-8-3-2zM249 36l-8 1-1 3 1 2-2 2 6-2zM241 150l-9 6-7-3-3-1-5 2-1 3-11 4-2 0 2 4 6-2 6 1 3 4 2-1 4-4 4 0 4 3 5 2 0-1 5 1 2-2 5 4 6 1 4 3 8 0 5-3 1-3-6-2-1-3 4 1-1-3 6 0 3-3 4-5 1-5-5-5-5-2-3 2-2-2 5-3-1-6-3-4 4 2-1-7 2-1-4-8-3-4-1-2 2-13-3-7-3-3-4 0-2-2 7-3-4-2 6-1 5-4 4-5 3-3-1-4-8-3-3-1-7 0 4-3 0-3 8-3 3-4-14-3-2-2-1 4-3 0-2 2 1 4-4-2-2 3 1 2-3 2 1 3-5 4 1 1-4 1 3 4 5-2-3 3-5 6-6 10 2 1 4-6 1-3 3-1-2 3 4-1-2 5 0 4-8 8 1 3 2-2 2 3 3-1 2 2 6-1-4 7 1 7 3 0-3 4 0 3-2 2 0 3-2-1-9-1-8 4 6 1-1 6-6 3-8 1-2 1 2 5 3-1 4 3 4 6 2 1z"],["BƏƏ","M957 541l-2 1-2-6-1 0-1 5-4 7-3 9-4 6-2 10-6 5-9 3-10 2-5 5-5 1-3-3-3 0 1 3 20 14 26-5 13-3 1-1-2-6 1-12-2-3 7-5-2-2-2 0-3-10 2-2 2 3 3-6-3-9z"],["Ukrayna","M648 267l-1-7 5-3 1-3 9-1 1-7-2-4-2 0 1-4 2-1-3-2 4-4-2-6-3 1-7-3-2 1-7-3-2 2-4-2-3-5-7 3-1 2-8-3-2 1-3-2 0-3-2-5-3-3-3 1-5 0-2-7 3-2-7-8-6 0-2 2-4-1-2 3-5 1-8 1-3 4-1 3 0 6-4-4-8 2-2-3-4 3-1-2-14-1-1-2-3-1-9-2-6 0-9 0-4 5-3-1-1 2 0 3 5 8-2 6-3 1-7 7-4 6 1 8-3-1-5 10 7 5 1 3 3-2 3 2 8 1 4 0 3 4 6-3 8-2 1-3 4-1 2-2 4 0 4-1 9 6 4-1 2 3 1-1 1 4 0 5 4 3 1 4 3 2 1 5 2 2-3 1-8-3-2 2 0 6-5 6 0 3-3 1 3 2 4 1 5-3 3 1 2 1-1-6 6-4 3-3 3-8 8-2 7 1 5-1-3 3-8-1 5 2-3 1 8 4 8-2 5 3-5 3-7 6 1 2 4-1 3 3 4 1 1 2-1 6 5 3 4-3 5-5 4 0 4-5 4 1 6-2 1-6-4 0-7 2-2 0-7-9 0-3 4-4 0 2 6-6 5-1 11-6 2-2z"],["Türkmənistan","M865 307l-4 2-5-2-6-5-3-2-8-1-9 5-3 4-3 5 7 7-2-6-1-5 2-3 5-2 2-1 6 8 7 3 3 4-4 2 2 2-7 3-3-2-5 2-3-2 0 10 5 7 0-2 6 0 1 3 3 2-5 0 1 6 1-2 5 0 4 5 4 14 4 8 4-1 6-4 0-4 1-4 5-5 8-2 2-4 9-3 3 3 10 0 4 0 5-2 6 0 5 3 6 1 7 3 9-4 1 1 7 14 5 0 5-2 6 2 4-3 3-5 0-4-2-1 7-7 6-9-2-13 2-3 5-3 0-5 7-1 0-10-11 0-2 2-14-2-6-1-2 1-6-1-4-2-12-2-4-2-3-3-5-4-5-5-5-1-2 2-6 2-4 2-5-1-2-4 1-3-3 0-1-4-3-1-4 2-5-2-3 1-4-2-1 2-3 2 5 3-6 0 0 5-5 2-3 6 4 9z"],["Türkiyə","M539 357l-6 0-3-2-8 2-3 4 3 2 0 3-3 2 0 4-4 4 1 2 8 0-6 5-1 4 7-7 6-3 3-5 5 0 3-1 7 1 2 0 1-4-8-3-4-7zM642 447l3 0 3-2 0-3 3-2-2-3 1-6 6 2 4 0 9-6 4 1 4 2 8-1 8-4 8-6 10-1 9-5 1 3 5-6 4 0 5 1 4-1 4-2 3 5 3-4 2 0 0-3-3-1-1-5-5-2 1-7-1 0-2-7-5-8 4-2 1-5 3 1 0-1-7-4-4 1-4-1-2-5 1-4-5-5-9-6-3 3-7 0-1 1-4 0-5 6-8 5-5 0-5-1-12 5-8-2-8 0-4-3-3 2-4-2-2-4-6 2-3-1-4-5-3 2-16 0-12 6-3 2-7 5-2 3-6 1-5-2-5 1-7-1-3 1-1 3 4 3 6 1-11 2-2 1 4 2-5 1-10 0-4 1-3-2-6 1-6 5-1 1-1 8 9-1 1 1-3 3 2 3 0 3 2 1-3 2 1 3 3 2-6 0-1-3-3 5 4 2 1-1 7 4 0 4-2 1 2 4 4 4-4 1 1 1 12 0-4 4-6 1 2 1 9-3 5 2 4 0 1 5 3 2 5 1 6-2 3 1 2-5 0-5 9 0 9 4 5 5 6 2 11-3 4-3 3-4 4-4 3 0 7 3 8-6 2 3-4 6 3 5z"],["Tunis","M293 410l-6 6 2 2-4 8 0 11-4 6-2 3-4 1-6 4-1 4 1 10 4 4 1 3 1 6 7 10 0 30 6-1 6-6 1-4 0-7 3-3 2 0 6-5 10-3 0-4 3-8-4-2-1-5-1-2-4 2 1-3-4 0-3-4 0-6 7-4 6-5 4-5 0-6-5-5 0-5 1-2 4-2 5-5 0-3-7 1-2 2-2-5 1-3-6-3-8 1-4 2z"],["Tacikistan","M1006 280l0-8-2 4 0 4z"],["Suriya","M642 447l-1 5 3 5 0 6 1 4 6-1-1 2 3 1 1 3-3 5 1 2-4 0-1 3 1 2-2 2 1 8-1 3 4 3 5 2 6 0 24-20 23-19 3-2 2-6-1-8 1-6-3-7 0-5 1-2 5-2 5-9-1-3-9 5-10 1-8 6-8 4-8 1-4-2-4-1-9 6-4 0-6-2-1 6 2 3-3 2 0 3-3 2z"],["İsveçrə","M341 249l-3-3-4-1-2-2-3 2-8-2-3 2-3-1-1 2-6 4-2 0-1 3-3 2-2 2-1 5 5-4 4 1-1 4 1 4 1 1 5 0 3 2 4-3 0-2 4-2 0 3 4 8 1-3 4-4 0-2 2 0 1 3 4 0 2 2 0-4 2-2 2 2 1-5 0-2-3 2-5-5 0-3z"],["İsveç","M395 71l-1-1-1 10 0 6 2 3-1 4 4 14 3 6-2 2 0 3-2-1 2 9-1 6 3 1 5 0 3 1 2-2 0-5 5-4 12 0 4-7 2-6 0-3 2-4 0-5 3-6-1-4 2-2-5-2 6 1 5-3 7-3 3-5-3 0 7-5-1-6-4-5-2-4-2 1-3-3 1-17 2 1 0-4 3-9 3-2 0-4 4-1 2-4 3-1 3-4 3 1 1-3 7-4 2-5 3-2-66 0-3 4-3 5 1 5-2 6 1 6-3 9 4 7-2 5-3 0 0 9-1 6-6 3-3 4 1 5-3 5zM458 100l-1-1-4 1-4 4-1 4 2 4-2 2 8-7-1-5z"],["İspaniya","M202 276l-7-1-5-4-2 1-5-5-11-2-11-8-16-7-4-5-7 0-1 3-4 0-3-2-4 1-2 2 2 4-2 3 2 0-1 6-3 2 0 2 7 0-2 4 9 5 3-1 6 3-1 4 3 4-11 4-1 6-2 4-3 1 0 3-4 4-6-2 1 4 0 6 1 2-5 3-2 4 1 7-2 0-7 5-1 6 6 3 3 5 0 14 4 4 4 0 4-4 7 2 4-2 7 2 5 3 2 0 5 2 3 0 5 3 4-2 3-4 7-3 7 2 5-8 4-3 9-2-3-7 1-7 4-4 8-5 4-4 4 0-2-2 5-3 13 1 3-2 10-2 3-2 1-5 1-3-3-1-4 1-4-3-3 0-2-3-3 0 0-2-1-2-6-5-1 2-8-2-2-3-3-1-2-3-7-4 2-3zM240 346l-3 0-8 3 1 3 2-1 1 3 3 2 3 0 4-5-4-2z"],["Slovakiya","M480 243l-5-2-4-4-5 0-2 1-3-1-5 0-1 3-3-1 0-3-3-4-3 3-4-2-2 0-5 3-1 3-4 3-6 0-3 3-1 4 2 6 6 4 11 1 1-3 7-1 2-2 3 2 4-2 2-4 6 1 4 0 4 3 3-1z"],["Sloveniya","M413 278l-2-6-2-1-2 3-11 0-5 2-9-3-4 3 3 2-2 2 0 3 3 4-2 1-2 0 3 2 2-1 4 1 2-2 3 3 5 1 0-4 4-1 1-6 7-2 2-2z"],["Serbiya","M478 320l-2-4 3-2-3-2-5 2-8-5 2-5-5-3-2-2 0-5-5-6-8-1-4 2-3 1-1 1 2 5-1 2 3 3-2 1-2 5 4 0-3 5 0 4 4 4-4 1 3 4-1 3-3 0 4 5 8 6 0 1 4-3 2-3 3 3 3 5 5 2-3 6 8-1 1 1 2-2 0-7 3 0 3-5-4-4-2-4 1-5z"],["Səudiyyə Ərəbistanı","M958 594l-1 1-13 3-26 5 51 0 0-1zM897 586l-4 0 0-4-2 0-4 2-4-3-5-3-3-5-3-2-6-7 2-1-1-3-3-3-2-4-10-4-4-3 0-1-7-2-1-4-3-2-4-6-11 3-5-6-13 1-3 2-23 3-30-16-12-7-26-9-17-1-2 2-27 12 16 15-4 3-2 6-9 3-4 6-6 6-15-1-1 14-2 6 8 1 4 5 3 4 12 13 4 7 250 0-20-14z"],["Rusiya","M471 143l-4 4-5 1-1 3-3 4 5 1 18 3 6 0-1-2 2-6-2-4-5 0-7-4-1 6-6-1zM550-6l3 3 0 3-4 5 4 4 6 5 3 5-2 5-12 18-3 4-7 7-5 6 6-2 1 5 4 3 5-1 4 4 0 2-8-2-2 3-4-1-1 3-3-1 0 4 1 2-2 2-1 4-2 3 0 9 2 7-1 1-2 5 4 4-1 7 1-1 3 5 0 7 4 1 2 2 3-1 2 1 2 4 4-3 4 1 5 4-1 4 2 4-2 4 4 3 2 6 4 2 0 4 7 2 3 5-6 5-7-2-1 3 3 4 1 7 2 4 5-1 2-3 4 1 2-2 6 0 7 8-3 2 2 7 5 0 3-1 3 3 2 5 0 3 3 2 2-1 8 3 1-2 7-3 3 5 4 2 2-2 7 3 2-1 7 3 3-1 2 6-4 4 3 2-2 1-1 4 2 0 2 4-1 7-9 1-1 3-5 3 1 7 7-2 3-2 1 3-8 5 1 3-3 0-5 1 2 4 2 0 5 4-3 0-1 3-2-1-2 6 0 4-7 3-3 2 6 2 3 4 5-1 4 4 6 2 8 5 9 6 1-3 6 0 12 3 9-2 7 1 1 1 9 3 0 2 3 0 5-4 4 1 0-2 7 2 4 0 0 4 4 2 6 1 4 0 7 4 1 2 7 0 2-4 3-3 1-5-5-4-12-11-2-7-3-7-5-4-4-1 0-3 3-4 2-11-1-2 7-5 2-3 3 0-1-3 4-2 1-3-8-2-1-3 4-1-7-7-6-6-7 1-1 2-3-3-3-5-4-1-1-6 2-5-3-4 0-8 3-4-1-3 3-3 7 6 3 1 3-4-5-9 2 0 4-5 1-4 6-6 3-8 4 0 3 2 2-1 3-4 3-1 3 3 8-3 4 3 4 0 6 4 1 3 1-2-1-5 10 3 3-1 4-8 5-3 5 1 2-4 5-2 7 4 6-2 2 2 2-2 0-5 3 1 6-3 4-4-1-6-3-2-10 0-6-3 5-5 1-5-4-4 1-4 8-4-1-2-4 0-4 1-1-3 2-2-5 0-1-5 1-2 6-1 9-7 0-1 7-5 3-4 6-2 0-5 6-4 11-9 3-5-1-2 2-2 2-4 5-2 7-1 3-4 3 1 6 6 3 6 2 0 7-6 4 3 0-3 7-2 1-2 2 1-1 3 1 4 2 1 2-5 5 0 0-3 1-4 2-2 2-7 3-6 3-4 2 5-2 1 3 2 14 1 2 0 21 10 0-46-397 0 0 2-4 3-8-2-2-3z"],["Rumıniya","M540 302l-1-9 1-10-2-6-2-2-6-8-3-8-4-2-4 1-1 3-8 2-6 3-3-4-4 0-8-1-3-2-3 2-3 3-4 0-3 4 0 1-8 12-1 3-3 3-4 1-4 0 5 6 0 5 2 2 5 3-2 5 8 5 5-2 3 2-3 2 2 4 4 3-2 3 4 0 11 2 2-1 13 3 3-2 5-4 10-2 4 2 5 1 2 2 6 2 0-9 4-11 1 3 6-1 1-7-2-1-3-1-5 3-4-1z"],["Qətər","M891 582l2-1 1-6-1-3-4-5-1-6-5-3-3 4-1 9 4 9 0 1 4 3z"],["Portuqaliya","M118 266l-2 2-3 12-8 11 0 1-8 7-3 2-6 8 4 1 4-3-2 3-4 1-1 3 4 2-1 4-2 3-1 4-2 4-5 5 5 1 8 5 7 0 1-6 7-5 2 0-1-7 2-4 5-3-1-2 0-6-1-4 6 2 4-4 0-3 3-1 2-4 1-6 11-4-3-4 1-4-6-3-3 1-9-5 2-4z"],["Polşa","M493 205l-1-2 2-7-4-3 2-4 4-2 1-6-3-10-1-5 0-4-4-3-2 0-6 0-18-3-5-1-6 1-3-1-3-7-10 1-7 2-4 3-14 3-5 0 0 1 3 2 0 3-3-2 0 7-3 6 3 6-1 3 2 4-2 4 0 5 2 5-3 6 3-2 2 1 1 2 6 4 4 2-3 2 5 5 3-1-1-4 5 4 3 0-1 2 2 3 2-1 5 3 2 6 4 2 3-3 3 4 0 3 3 1 1-3 5 0 3 1 2-1 5 0 4 4 5 2 3 1-1-8 4-6 7-7 3-1 2-6-5-8z"],["Pakistan","M993 453l9 4 4 4 0-10z"],["Oman","M957 541l0-2-2-9-3 4 0 2 1 0 2 6zM962 551l-3 6-2-3-2 2 3 10 2 0 2 2-7 5 2 3-1 12 2 6 11 8 0 1 37 0 0-41-4-2-4 2-3 0-8 1-7 0-5-1-6-4z"],["Norveç","M419-6l-3 4-3 5 1 5-2 6 1 6-3 9 4 7-2 5-3 0 0 9-1 6-6 3-3 4 1 5-3 5-2-2-4-3-1-7-1 1-1 4-3 4-4-1-12 9-4 2-6 0-4-1 0-2-3 0 1-2-2-1-5-5 0-4 2-4 3 3-1-3 2-4 3-3-9 4-1-1 1-4 3-4 3 2 4-2-4-2 5-5 4-2-1 4 3-5-5 2-8 7-4 1 3-6 2-1-1-3 1-4-1-3 1-5 8 1 9 2 4 0-7-2-11-1-1-3 0-3 3 0-2-5 1-3 4 1 4 3 1-1-7-3 0-4 7-2 1 1 3-3 4 0 6 2 0-1 4-1-10-1 3-4 5-1 4 1 3 5-3-6 5-3-2-2 10 0 2 4 6 0 0-3 3-1z"],["Niderland","M317 191l0-4 3-2 2-5-1-5 2-1 2 1 4 0 0-3 3-1 1-3-2-2 1-3 2 1 3-5 1-5-3-3-7-1-5 1-3 2-7 2-4 8-7 6 1 4-7-1 3 3 3 1 6 0 2 1 1 2 3 2 3 3-3 4z"],["Mərakeş","M22 475l7-15 1-1 17-4 3 1 6-1 6 3 3-3 10 4 5 0 5-2 4-3 10 0 6-2 4 1 1-1-2-3 3-7 5 1 7 0 2-2 7 1 14 6 2-4 3-1-3-8 0-8 2-3 0-3 4-11-1-3 1-2-3-5 0-2-7-3 0-5-4 1-6-2-8-2-6-4-2-4-1-5 2-2-9-2-11 13-9 7-3 2-10 1-11 0-5 1-5 2-7 3-5 6-6 4-4 3-6 10 1 5-3 5-4 4-13 7-11 1-4 1 0 29 2 2 3 1 4 3 5-2 9 4 1-1 2-7z"],["Qərbi Sahara","M19 480l3-5-2-1-2 7-1 1-9-4-5 2-4-3-3-1-2-2 0 17 17 8z"],["Monteneqro","M437 328l-3 0 1 3-2-1-2 2-1 3-2 1 0 5-1 1 1 2 4 4 4 6 0-5 5-7 2 3 3-1 0-3 3-1 0-1-8-6z"],["Moldova","M540 302l-1-9 1-10-2-6-2-2-6-8-3-8-4-2 2-2 4 0 4-1 9 6 4-1 2 3 1-1 1 4 0 5 4 3 1 4 3 2 1 5 2 2-3 1-8-3-2 2 0 6-5 6 0 3z"],["Mavritaniya","M57 538l-20-30-18-28-8 19-17-8 0 112 15 0 7-24 16-52z"],["Malta","M366 442l-2-3 0 3z"],["Mali","M57 538l-25-11-16 52-7 24 92 0-14-20-17-26z"],["Şimali Makedoniya","M463 350l-3 2-3-1-3 1-2 4-1-1-2 6 0 4 3 6 2 1 8 0 4-3 7 0 5-3 2-6-2-5-6-5-1-1z"],["Lüksemburq","M316 201l-2-1-3 3 0 4-1 2 1 1 4 1 3-4-3-4z"],["Litva","M487 159l2 0 4 3 0 4 7 0 1 1 5-1 0-3 7-3 3-9 4-4 3 0 2-2-3-1 1-5-3-2-6-6-5-1-1-3-7 2-3-1-8-2-7-1-4 2-6 3 0 4 1 6 0 3 7 4 5 0 2 4-2 6z"],["Liviya","M501 521l-1-4-5-2-8 0-4-3-7-1-2-2 0-5-12-5-8-1-3 2-5 0-10 5-3 3-3 6 0 5 2 7-3 5-4 4-7 3-4 0-4-3-6-6-11-6-8-4-9-2-5-3-3-4-1-5 1-3-2-4-9-4-3-3-8-3-4-3-8 1-6-2-5-5-4-2-3 8 0 4-10 3-6 5-2 0-3 3 0 7-1 4-6 6-6 1-3 1 3 9 1 11-2 7-1 12-4 7 0 8-1 5-7 2-1 4 5 14 0 5 225 0 1-42-4-17 3-4 2-5-2-9z"],["Livan","M645 467l-3 6 0 4-6 16 4-1 2-3 4-3 2-2-1-2 1-3 4 0-1-2 3-5-1-3-3-1 1-2z"],["Latviya","M523 139l4-3 5 1 3-5 2-1 0-7-3-5-1 1 1-7-4-4-3-2-4 1-5-5-8-3-6 3 0 9-1 2-6 3-3-2-1-4-4-5-1-2-7 2-3 4-1 5-3 3-1 12 6-3 4-2 7 1 8 2 3 1 7-2 1 3 5 1 6 6z"],["Küveyt","M833 531l-6-5-3-6-5 0 3-4 2 0-4-6-4 0-5 1-2 2-2 8-3 8 13-1 5 6z"],["Kosovo","M449 340l-3 1 0 3 2 4 2 2 1 5 1 1 2-4 3-1 3 1 3-2 3-6-5-2-3-5-3-3-2 3z"],["Qazaxıstan","M768 255l0-3 6-4 4-5 1-1 5-5 6 0 5 1 3-3 5-1 4 3 0 2 2 6-1 10 6 2-7 2-9 2-3 2-2 7 1 2 6 3-4 2-4-1-4 1-1 4 1 1 6 0 6 8 2 2 2 4 3-1 6 4 2-1 5 0 2 5 0 5 2 5 3-5 3-4 9-5 8 1 3 2 6 5 5 2 4-2-20-55 24-19 32 7 3 2 13 6 12-8 13-5 4-5 6 3 3 0 6 5 3-4 6 15 5-3 7 9 3 1 11-7 3 2 1 3 6 0 0-2-1-2 1-5 0-205-21-10-2 0-14-1-3-2 2-1-2-5-3 4-3 6-2 7-2 2-1 4 0 3-5 0-2 5-2-1-1-4 1-3-2-1-1 2-7 2 0 3-4-3-7 6-2 0-3-6-6-6-3-1-3 4-7 1-5 2-2 4-2 2 1 2-3 5-11 9-6 4 0 5-6 2-3 4-7 5 0 1-9 7-6 1-1 2 1 5 5 0-2 2 1 3 4-1 4 0 1 2-8 4-1 4 4 4-1 5-5 5 6 3 10 0 3 2 1 6-4 4-6 3-3-1 0 5-2 2-2-2-6 2-7-4-5 2-2 4-5-1-5 3-4 8-3 1-10-3 1 5-1 2-1-3-6-4-4 0-4-3-8 3-3-3-3 1-3 4-2 1-3-2-4 0-3 8-6 6-1 4-4 5-2 0 5 9-3 4-3-1-7-6-3 3 1 3-3 4 0 8 3 4-2 5 1 6 4 1 3 5 3 3 1-2 7-1 6 6 7 7-4 1 1 3z"],["İordaniya","M646 497l-3 2 0 4 2 10-1 5 0 6-3 11 0 5-1 10 0 3 15 1 6-6 4-6 9-3 2-6 4-3-16-15 27-12 2-2 1-4-3 2 0-3-6-14-24 20-6 0-5-2z"],["İtaliya","M308 267l-3 3 3 6-2 2-5 1 1 3 2 4-3 3 0 2 4 5 4 1-4 5 8-1 6-5 3-1 5 3 5 4 3 2 2 3-1 6 1 6 0 3 2 1 5 9 3 3 2 3 3 3 5 9 4 4 2 0 6 2 3 7 4 2-1 2 5-1 2 5-1 2 4 4 4 2 3 10 1 10-3 0-3 6-2 2 0 4 5 0 3-4 4-2 0-5 3-2 5-1 0-7-3-3-2-1-1-4 6-9 3 0 4 3 4 1 2 6 3 2 2-4-1-5-4-4-5-4-4-4-13-8 0-3 3-1 0-3-2-1-9-1-4-2-7-8-1-4-2-11-1-4-9-7-2-5-1-8 4-3-2-5 1-3 2 0 7-1 2-2 4 1 1 3 2-1-3-4 0-3 2-2-3-2 4-3-5-2-8-3-2-4 0-3-4 1-7 0-2 2-6-3-1 5-2-2-2 2 0 4-2-2-4 0-1-3-2 0 0 2-4 4-1 3-4-8 0-3-4 2 0 2-4 3-3-2-5 0zM320 350l-4-5-6 4-3 1-4-2-1 4 2 6-2 6 1 1-3 5 0 5 1 5 3 0 3-4 5 3 2-3 4-12 0-3 3-4zM385 406l-2-1-5 1-3 0-5 1-10-1-3-3-3-1-3 2-2-3-3 2-2 3 3 5 3 0 11 10 3 0 3 6 8 2 1-3 2-1-1-8 2-5z"],["İsrail","M646 486l-4 3-2 3-4 1-4 19-2 6 1 0-4 6 8 16 4 11 1-1 1-10 0-5 3-11 0-6-5 2-3 0 1-3 3-3-3-2-1-4 1-5 1-2 5 2 0-4 3-2 1-3z"],["Fələstin","M644 518l-5 2-3 0 1-3 3-3-3-2-1-4 1-5 1-2 5 2 2 10z"],["İrlandiya","M219 83l3-1-1-3-4 1-6-2-3 3-5 2 5 3-1 2-5 0 0 2-6-4-7-2 1 3-2 3 3 1-4 1 1 3-4-1-1 2 3 2 1 3 5 3-4 0-4 4-5 1 4 0 3 2 2-1 2 2-9-2-3 1 0 3-3-2-3 1 4 2-6 2 2 3 3 0-5 2 6 1-4 2 5 2 5 1 13-1 2-1 12 2-1-2 4-2 4-5 3-10 1-7 1-1-4-1-1-6-4 3-4-4-1-4 5-1z"],["İraq","M721 416l-5 9-5 2-1 2 0 5 3 7-1 6 1 8-2 6-3 2-23 19 6 14 0 3 3-2-1 4 17 1 26 9 12 7 30 16 23-3 3-2 3-8 2-8 2-2 5-1 4 0 2-1 6 0-4-5-5-1-2-8-5 1-2-7 1-6-6-5-3-4-3 1-12-5-4 0 0-4-5-5-2 0-6-5 1-3-2-4 2-3 0-3 2-5 3-2-4-5 2-6-6 1-5-1-3-5-3-2-6-9-2 0-3 4-3-5-4 2-4 1-5-1-4 0z"],["İran","M862 374l4 6 0 2-4 1 3-2-7 3-13 8-5 2-9 0-8-1-7-5-8 1-6-1-2-3-3-8-4 1-2-2-6-3 2-3-3-5 2-1-5-4-2 1-9 11-4 5-4 1-7 0-6-2-6-6-3-1-1 5-4 2 5 8 2 7 1 0-1 7 5 2 1 5 3 1 0 3 6 9 3 2 3 5 5 1 6-1-2 6 4 5-3 2-2 5 0 3-2 3 2 4-1 3 6 5 2 0 5 5 0 4 4 0 12 5 3-1 3 4 6 5-1 6 2 7 5-1 2 8 5 1 4 5 4-4-1-4 1-2 3-1-1 3 8 3 6-5 2 4 9 6 2 4 3 1 1 3 3 1 2 3 4 6 7 2 5-1 7 1 5 4 5 2 7 0 5 3 8-2 6 1 3-2 5-6 2 0 2-5 3-2 5-5 7 0 3 2 5 7 7 8 9-2 4 0 9-3 4 1 5-3 4 0 0-66-4-4-9-4 5-20-1-4-4-4-11 4-2-3-3-9-8-9-1-2 2-8-6 1-3-7 0-4 3-1-3-2 2-4-1-7-2-8-7-14-1-1-9 4-7-3-6-1-5-3-6 0-5 2-4 0-10 0-3-3-9 3-2 4-8 2-5 5-1 4 0 4-6 4z"],["Macarıstan","M475 253l-3 1-4-3-4 0-6-1-2 4-4 2-3-2-2 2-7 1-1 3-11-1-6-4-1 5-6-2 1 5-2 1-1 6-4 1 2 1 2 6 2 1 6 9 4 3 7 1 6-2 3-1 4-2 8 1 4 0 4-1 3-3 1-3 8-12 0-1 3-4 4 0 3-3-1-3z"],["Yunanıstan","M478 366l-5 3-7 0-4 3-8 0 1 3-3 3-2 5-5 2 1 3-2 2-3-1 3 6 6 6 4 0-1 2-3-1 3 9 5 1 6-1 3 1 3-1 6 4 3 1-3 3-5-3-9-4-2 3-3-1-4 5 5 6 1 3-1 4 3 6 1-4 2-1 4 6-1 3 4-4 2 0 2 4 2 1-1-3 0-6-3-6 0-3 5 4 4-1-3-3-2-5 2-1 5 0 5 5 1 0-1-9-4-2-5-5-8-4 5-2-1-4 5 0-4-5-4-7 1-7 4-2-1 3 5 3 1 4 0-4 3 1 4 4 0-3-3-2 2-2-1-6 4 1 5-4 3 2 4-2 9 2 2 2 4-4 0-4 3-2 0-3-3-2-3 0 1 5-11 2-9-5-5 0-5 2zM481 402l-5 3 4 1 6 6 4 1 2 4 4 3 0-3-3-1-2-8-3 0-5-3zM485 458l-1-2-2 4 1 3 3 0 11 3 1 2 19-1 0-5-1 2-6 1 0-3-3 0-10-2-5 1-1-2zM519 398l-2 0-4 3 3 2 6 0z"],["Almaniya","M389 238l-3-4-5-6-2-3-2-5 2-2-3-4 3-3 11-3 1-1 9-1 2-2 2 3 3-6-2-5 0-5 2-4-2-4 1-3-3-6 3-6 0-7-3-3-1-5-3 0-3-5-4-2-5 4-3 0-4 3-5-2 3-6-3 0-5-3-3-1 2-3-2-2-3-1-6-3 1 6-3 2 2 3-1 5 3 2-6-2-3 6-1-2-1 2-2-4-6-2-4 5 1 1-1 5-3 5-2-1-1 3 2 2-1 3-3 1 0 3-4 0-2-1-2 1 1 5-2 5-3 2 0 4 2 3 0 4-3 3-1 2 3 4-3 4 3 6 7 2 1 2 5 2-4 5-5 8-2 6 1 1 8 2 3-2 2 2 4 1 3 3 2 0 5 5 2-3 5 1 1 2 3 0 5-1 5 0 1-1 4 1 3 4 1-3-1-1 1-3-1-4 7-3 1-3 2 2z"],["Gürcüstan","M722 351l9-4 7-1 2-2 3-3 5 0 1 2 5-1 4 1 1-3-5-3-2-3 2-3-6-1-4-2 0-4-4 0-7-2 0 2-4-1-5 4-3 0 0-2-9-3-1-1-7-1-9 2-12-3-6 0-1 3 7 4 3 0 4 3 5 2 5 10 0 4-2 4 4 0 1-1 7 0 3-3z"],["Fransa","M321 243l-1-1 2-6 5-8 4-5-5-2-1-2-7-2-3-6-4-1-1-1-3-1-2-3-3-3 1-5-2 2-6-2 2-4-5-2 0-2-3-2 0-5-3 1-1-3 0-4-7 0-4 2-2 8-5 2-7 1-5 1-1 2 2 2-6 0-9-4 0-5-6-2 0 1 0 7-2 6 1 3-10-4-3 1-2-5-2-2-5 0-4-1-7 0-1 3 3 4-5 0 3 5 4 1 6 6 3 4 3 2-1 2 5 2-3 1 1 3-1 3 1 5 5 6-2 9-1 0 2 3 0 4-2-5-3 6-4 8-4 8-4 6-4 1 3 4-2 3 7 4 2 3 3 1 2 3 8 2 1-2 6 5 1 2 3 0 0 2 2 3 3 0 4 3 4-1 3 1-1-3 1-5 4-3 11-4 0 2 5 3 5 1 3 4 4 3 3 2 5-1 3-2 7-3 3-1 4-5-4-1-4-5 0-2 3-3-2-4-1-3 5-1 2-2-3-6 3-3-1-4 1-4-4-1-5 4 1-5 2-2 3-2 1-3 2 0 6-4 1-2 3 1zM325 319l-1-1-2 5-2-1-5 2-3 2 1 5-1 2 2 4-1 2 3 4 4-5 1-3 2-3z"],["Aland adaları","M469 59l-2 2 0 3 2 0 2-3z"],["Finlandiya","M550-6l3 3 0 3-4 5 4 4 6 5 3 5-2 5-12 18-3 4-7 7-5 6-2 1-2-1-9 2-3 2-1-1-4 3-7 2-7 1-5 2 2-3-2-3-1 2-3 0 2-5-3-1-7-3 0-7 3-10-2-7 1-4-2-6 1-3 4-4-1-3 6-1 2-6 6-4 6-8z"],["Estoniya","M530 109l2-5 1-1-2-7 0-9 2-3 1-4 2-2-1-2-1 2-7-1-3-2-10-1 0 2-9 0-3 3-5 2 0 4 0 6 2 3 3 2 4-1-2 8 6-3 8 3 5 5 4-1zM489 90l-3 1-3 0 0 4 2 2 5-1 5-4-3-2z"],["Misir","M639 551l-4-11-8-16 0-2-4 3-10 2-1-1-7 2-4-3-3 3-2-2-3-1 1-4-5 2-6-2-1 2-6 1 5-3-7 2-2 4-4 0-7 5-4 2-3 0-6-3-8-1-2-1-4-1-4-2-18-4-8 1-3-2-4 5 2 9-2 5-3 4 4 17-1 42 136 0-3-5-2-6-6-9 0-5-5-4-5-6-4-6-2-7-3-4 2-5 3 7 6 7 3 8 8 8 7 4 2-5 0-5 2-7 1-8z"],["Danimarka","M367 136l1-3-3-1 3-4 0-3 7-5 2-5 5-1 1-3-3-1-2-2 2-6 2-3 1-6 1-2-5 1-5 5-3 1-6-1-3 4 0 3 3 0 3-5 3 1-2 5-1-2-4 4-4-3-3 8 1 2-2 6 3 4-1 8 6 3zM378 125l-7 0 0 6 3 2 4 0 1-3zM397 121l-3-2-4 2-1 5-1-4-1-1-2 3-4 0 2 8 3 1 1 7 1 0 2-6 3-1-1-3 4-3z"],["Çexiya","M442 233l-2-6-5-3-2 1-2-3 1-2-3 0-5-4 1 4-3 1-5-5 3-2-4-2-6-4-1-2-2-1-3 2-2-3-2 2-9 1-1 1-11 3-3 3 3 4-2 2 2 5 2 3 5 6 3 4 2 3 7 1 3-2 1-3 3 0 7 5 5 0 4 2 0 1 3-3 6 0 4-3 1-3 5-3z"],["Şimali Kipr","M619 462l-1-3 7-7-6 4-8 3-7-1 0 4-2 0 2 1 7-1 2 1z"],["Kipr","M602 462l-2 0-3 4 2 3 6 2 3-2 5-2 2-3 4 0 0-2-6 1-2-1-7 1z"],["Xorvatiya","M378 288l0 7 3 5 5-7 2 1 3 3 0 6 5 8-4 0 4 6 4 5 1 2 4 0 6 3 7 8 0-1-3-5 0-2-6-6-4-8-1-4-4-5 2-7 3 1 2 3 3-3 5 0 2 1 7 3 2-1 8 2 1 3 2 1 2-5 2-1-3-3 1-2-2-5 1-1-6 2-7-1-4-3-6-9-2-1-2-1-2 2-7 2-1 6-4 1 0 4-5-1-3-3-2 2-4-1-2 1z"],["Bolqarıstan","M539 357l-4-6-3-2 5-5 1-7 2-3 4 0 1-5-6-2-2-2-5-1-4-2-10 2-5 4-3 2-13-3-2 1-11-2-4 0 2-3-4-3-3 3-1 5 2 4 4 4-3 5-3 0 0 7-2 2 6 5 2 5-2 6 9-1 5-2 5 0 9 5 11-2-1-5 3 0 3-4 8-2 3 2z"],["Bosniya və Herseqovina","M437 328l3 0 1-3-3-4 4-1-4-4 0-4 3-5-4 0-2-1-1-3-8-2-2 1-7-3-2-1-5 0-3 3-2-3-3-1-2 7 4 5 1 4 4 8 6 6 0 2 3 5 0 1 1 1 8 6 1-1 0-5 2-1 1-3 2-2 2 1-1-3z"],["Belçika","M302 176l-4 2-4-4-9 2 0 4 1 3 3-1 0 5 3 2 0 2 5 2-2 4 6 2 2-2-1 5 3 3 2 3 3 1 1-2 0-4 3-3 2 1 3-3 0-4-2-3-3-3 3-4-3-3-3-2-1-2-2-1z"],["Belarus","M574 195l-2-4-1-7-3-4 1-3 7 2 6-5-3-5-7-2 0-4-4-2-2-6-4-3 2-4-2-4 1-4-5-4-4-1-4 3-2-4-2-1-3 1-2-2-4-1-2 1-3 5-5-1-4 3-1 5 3 1-2 2-3 0-4 4-3 9-7 3 0 3-5 1-1-1-7 0 1 5 3 10-1 6-4 2-2 4 4 3-2 7 1 2 1-2 3 1 4-5 9 0 6 0 9 2 3 1 1 2 14 1 1 2 4-3 2 3 8-2 4 4 0-6 1-3 3-4z"],["Bəhreyn","M873 559l-1 1 1 4 2 2z"],["Azərbaycan","M797 377l-2-6 0-6 3 1 1-5-2-4 0-10 4-3 5-1-1-1-4-2-3 1-8-5-3-4-8-7-1 5-3 3-2 4-7 0-1-2-7-4-4 0-2 3 2 3 5 3-1 3-4-1-5 1-1-2-5 0-3 3 8 5-1 4 3 3 5 2 0 3-4 2 9 4 4 0-1 3 3 1-2 1 2 5 4-5 9-11 2-1 5 4-2 1 3 5-2 3 6 3 2 2zM762 378l-6-7-1-2-3 2-6-4-3 2 0 1 6 6 6 2z"],["Avstriya","M340 253l0 3 5 5 3-2 0 2 6 3 2-2 7 0 4-1 0 3 2 4 8 3 5 2 9 3 5-2 11 0 2-3 4-1 1-6 2-1-1-5 6 2 1-5-2-6 1-4 0-1-4-2-5 0-7-5-3 0-1 3-3 2-7-1-2-3-2 4-2-2-1 3-7 3 1 4-1 3 1 1-1 3-3-4-4-1-1 1-5 0-5 1-3 0-1-2-5-1-2 3-5-5-2 0z"],["Ermənistan","M743 369l3-2 6 4 3-2 1 2 6 7 4-1-2-5 2-1-3-1 1-3-4 0-9-4 4-2 0-3-5-2-3-3 1-4-8-5-2 2-7 1-9 4 5 5-1 4 2 5 4 1 4-1z"],["Andorra","M233 301l3 0 0 2-3 0z"],["Cəzair","M282 518l0-30-7-10-1-6-1-3-4-4-1-10 1-4 6-4 4-1 2-3 4-6 0-11 4-8-2-2 6-6-8 0-3-4-5-2 0 2-4 0-5-4-3 1-12 1-3 0-4-5-12-4-4 1-6-2-6 2-17-4-10 1-6 1-2 2-3 0-3-1-9 1-5 2-8 2-4-2 0 2 3 5-1 2 1 3-4 11 0 3-2 3 0 8 3 8-3 1-2 4-14-6-7-1-2 2-7 0-5-1-3 7 2 3-1 1-4-1-6 2-10 0-4 3-5 2-5 0-10-4-3 3-6-3-6 1-3-1-17 4-1 1-7 15-3 5 18 28 20 30 13 19 17 26 14 20 171 0 0-5-5-14 1-4 7-2 1-5 0-8 4-7 1-12 2-7-1-11-3-9z"],["Albaniya","M436 354l3 2-2 5-1 8-1 4 1 7 4 3 1 6 3 1 2-2-1-3 5-2 2-5 3-3-1-3-2-1-3-6 0-4 2-6-1-5-2-2-2-4-3 1-2-3-5 7z"],["Əfqanıstan","M960 366l2 8 1 7-2 4 3 2-3 1 0 4 3 7 6-1-2 8 1 2 8 9 3 9 2 3 11-4 4 4 1 4-5 20 13-2 0-139-7 1 0 5-5 3-2 3 2 13-6 9-7 7 2 1 0 4-3 5-4 3-6-2-5 2z"]],"q":[["Böyük Britaniya","1689-cu ildə “Hüquqlar haqqında Bill” qəbul edilən ölkə"],["Fransa","1789-cu il iyulun 14-də Bastiliya qalası alınan ölkə"],["Almaniya","1871-ci ildə Otto fon Bismarkın səyi ilə vahid imperiyaya çevrilən ölkə"],["İtaliya","1922-ci ildə Benito Mussolininin hakimiyyətə gəldiyi ölkə"],["İspaniya","1936–1939-cu illərdə vətəndaş müharibəsi gedən ölkə"],["Portuqaliya","Hindistana dəniz yolunu açan Vasko da Qamanın vətəni"],["Rusiya","1861-ci ildə təhkimçilik hüququ ləğv edilən ölkə"],["Türkiyə","1923-cü ildə Mustafa Kamal Atatürkün başçılığı ilə respublika elan edilən ölkə"],["Misir","1869-cu ildə Süveyş kanalı açılan ölkə"],["İran","1979-cu ildə inqilab nəticəsində şah hakimiyyəti devrilən ölkə"],["İraq","Şumer şəhər-dövlətlərinin ərazisi indi bu ölkədədir"],["Yunanıstan","E.ə. 490-cı ildə Marafon döyüşü baş verən ölkə"],["Polşa","1939-cu il sentyabrın 1-də Almaniyanın hücum etdiyi ölkə"],["Avstriya","1814–1815-ci illərdə paytaxtında Avropa dövlətlərinin böyük konqresi keçirilən ölkə"],["Ukrayna","Kiyev Rus dövlətinin mərkəzi indi bu ölkədədir"],["Macarıstan","1956-cı ildə paytaxtında sovet hakimiyyətinə qarşı xalq üsyanı baş verən ölkə"],["İsveç","Şimal müharibəsində (1700–1721) Rusiyaya məğlub olan XII Karlın ölkəsi"],["Liviya","1911–1912-ci illər müharibəsi nəticəsində Osmanlıdan İtaliyaya keçən ərazi"],["Azərbaycan","1918-ci il mayın 28-də müstəqilliyini elan edən respublika"],["Suriya","Əməvilər xilafətinin paytaxtı Dəməşq yerləşən ölkə"],["Rumıniya","1989-cu ildə Nikolae Çauşeskunun devrildiyi ölkə"],["Cəzair","1954–1962-ci illərdə Fransaya qarşı müstəqillik müharibəsi aparan ölkə"]]},"a":{"h":639,"c":[["Yəmən","M106 314l-1-7 0-18-26-7-9 0-7 4-3 2-4 0-2-4-3-1-7-5-2-2-8-3-2-1-3-4-3 1-3 5-4 1-4 6-3 11-2 5 0 4-2 3 0 5 3 4 7 1 4 2 7-2 10 3 6 1 7-1 6 3 8-2 8 1 4 0 10 1 7-1 3-5z"],["Vyetnam","M599 345l-6 0-6-3-2-4 2-4-2-1-6 0-5-3-4 2 0 2-4 2-3 0-1 2-2-2-3 0-3 3-5-2-2 3 5 7 2-1 0 4 2 4 5 1 3-2 5 2 1 3 3 3-4 4-4 0-1 3 7 5 4 1 0 2 4 2 2 4 8 7 2 5 7 3-2 2 5 6-1 5-1 6 3 6-1 4 1 5-1 3-9 4 0 2-4 0-1 4 3 3 0 2-4-1-7 1-2 4-4 1 7 5-2 3 0 10 3-1 4-5 6-3-1-3 5 0-5-5 5 3 2-3-4-1 5-1 0-3 3 2 16-10 2-4-1-9 2 0-2-7 0-5-3-8-3-7-9-8-8-5-7-7 0-2-6-5-3-4 3-10 5-3 1-5 0-2 4 0 2-3z"],["Özbəkistan","M320 131l-15 5-5 3 0 2-4-2 0-4-8-1 0-2 0-7-3-1 3-9-2 1-1-5-3-5-3 1-8-4-9-1-3-8-1-2-12-17-18-1-13 33 7 3 1-5 4-2 3 1 3-2 2 3-1-4 3 0 5 6 2 1 1 5-2 4 2 2 9 5 2 12 8 12 8 10 2 0 5 4-2 6 8 4 1-3 5-4 0-6 1-3-3-1-2-3 4-3 5 2 5-4 2 0 1-4 2-1 1 1 6-2 2 3-3 2 1 3 2 0 5 3 12-4-3-2-5-4-1-3-3 3-4-2-3-4 6-3z"],["BƏƏ","M164 245l0-4-2 2-13 5-5 3-4 0-10-4-7-1-1-4-1 2 4 13 19 11 1 0 1-3 5-5 1-2 4 0-1-2 2-5 2 2 4-1z"],["Ukrayna","M128 3l3-3 5-1 5 3 3-3 1-5-50 0 1 3-9 0 4 7-4 4 2 3 7-1 2 2 4-1 5 3 3-2-2-2-5-2 0-7 1-2 3 1 5-1 10 3 2-1z"],["Türkmənistan","M215 107l-3 0-2-8-4-6-6-1-7 2 1 6 3-7 7 2-1 5 2 5 0 3-3 0-4-1-4-3 0-3-4 5-1 5 4 2 0 3-3-1-1 3 3 2 0 3-4 8-1 6 6 0 4-2 4 0 5 2 2-1 5 2 0 2 7 6 2 1 3 3 1 3 2 2 2 5 6 2-2 9 4 3 2 4 6-1 2-3 6 0 5-2 5-6 5 0 3-2 5 4 2-6-5-4-2 0-8-10-8-12-2-12-9-5-2-2 2-4-1-5-2-1-5-6-3 0 1 4-2-3-3 2-3-1-4 2-1 5z"],["Türkiyə","M42 7l-3-2-3-3-8 11 5-1 5 2 3 4 3-1-3-5zM122 62l-11 0-5-4-7-3-10-9-1-5-4-4 0-3-2 0-8-6-8-2-7 0-3 1-11-9-2 1 3 5-6-3 0 2-10-6-3-2-13 18-1 3-1 6-1 0 5 4-5 0 4 2 4 4-1 3 2 4 5 2 5-3 4 3 3 5 1 4 1 3 7 3 9-1 4 4 6 0-1 3-4 1-1 4 1 1 5-1 3-4 5 4 6 1 2 4 4 2 5 1 6 1 5 3 6 1 0 1 4 0 4 3 5 2-1 3 4 0 2-5-2-3 3-3 2-10 3 1 2-2 1 2 0-1-1-5-3-3 2-4 0-4-2-6-3 0z"],["Şərqi Timor","M823 631l4-4 10-6 5-4 3-5-4 0-3 3-9 2-7 4-2 4 3 1-2 2z"],["Tailand","M529 360l-5 0 0 1-4 2-1 2-8 1-2 2-1 8-2 1 3 8 6 7 3 8-2 1 0 6-4 2 1 4 8 10 0 6 3 6 2 7-4 7-4 4-1 5-3 9-1 7 1 4 2-2 5 5 3 5 3 0 1 5 4 4 1-2 9 4-1 5 1 1 5-3 3 1 2-4-6-6-5 0-6-3-2-3 1-3 1 3-2-8-3-4-1-4-1-2-4 1-2-6 0-5 3-6 1-6 4-7-1-5 1-3 0-3 6-2 3 1-1 7 6 1 2-1 8 5 4 4-2-4 0-3-2-2-2-9 2 0 3-6 3-2 14-1 4 0 3-2 0-8 1-3-3-3-3-1-3-5 0-6-7-8-7-2-2 4-3 1-6-2-9 7-2-1 2-5-1-3 2-6-1-5-5 1-2-3 1-3z"],["Tacikistan","M337 184l2-1 0-11-3-2-4-1 1-8-8-1-3 1-3-1-1-4-6 1-1-2-9-2 1-4 5-1 4 3 3-2-2 0-1-3 3-2-2-3-6 2-1-1-2 1-1 4-2 0-5 4-5-2-4 3 2 3 3 1-1 3 0 6-5 4-1 3 2 2 7-1 2 2 3-3 5 0 1-3 6-3 2 2 0 4 1 0-2 7 2 5 7-2 2-2 5-1 1 3 4-1 3 1z"],["Tayvan","M713 312l1-17-4-2-4 3-5 14 0 5 4 5 5 5 0-5z"],["Suriya","M59 87l-3 2 0 3-3 5 3 2-1 4-5 1-3 2-4 6 2 5 3 2 18 0 17-1 3 1 3-3 5-6 1-4 3-3 3 1 6-3 0-1-6-1-5-3-6-1-5-1-4-2-2-4-6-1-5-4-3 4-5 1z"],["Sudan","M-2 202l-4-2 0 16 3-5 0-5z"],["Şri-Lanka","M334 455l-5 10 0-1-1 13 1 7 2 2 4 1 10-3 3-5 1-4-3-8 0-4-6-10-3-5-3 0z"],["Cənubi Koreya","M723 169l2 5 2 3-3-1-2 2 2 1 4 8-1 2-1 5 3 3-2 1 3 3 5-5 1 2 2-5 5-1 0-2 5-2 1-9-2 0-1-6-2-5-8-6-3-4-1 4-8 2z"],["Somali","M49 346l-8 16-15 9-20 7-12 4 0 28 17-7 11-6 6-5 7-6 12-8 5-4 6-4 5-8 4 1-1-3 2-6 4-4-4-3-8 1z"],["Somali","M26 371l15-9 8-16-2-2-7-1-5-3-9 0-6-4-10 0-5-2-3-6-2-9-5 3-1 1 0 18 2 4 21 22z"],["Sinqapur","M574 547l-2-1-2 1z"],["Səudiyyə Ərəbistanı","M105 289l29 2 12-16-1-7-1 0-19-11-4-13 1-2-1-4-3-3-1-4 0-10 2-1 0-5-3-5 0-4-2-3 0-8-6-3 0-5-6-4-1 0-12-7-8-18-3-8-8-13-7-7-2 1-16-4 2 12-3 0-3 2-6-2-3 2-5 0-7-6-5 6-3 2 3 4 0 6 1 10 0 5 0 9-2 4 0 6 3 2 1 7 0 10-1 3-3 4-2 5 0 9 6 11-1 7-1 4 1 9 2 6 0 8 0 3 4-1 3-5 3-1 3 4 2 1 8 3 2 2 7 5 3 1 2 4 4 0 3-2 7-4 9 0z"],["Rusiya","M740 120l-1-3 3-1 3-7 1 1 2-3 1 4 7 0 3-2 7-10 2-9 2-2 2-8 3-8 2-8 0-5 1-4 1-6 3-7-2-11-4-9-1-7 1-11-3-1-3-9-17 0-4 6-3 0 2-4-3-1 0 3-3 1-1-5-594 0-1 0-1 0-1 5-3 3-5-3-5 1-3 3 7 2-1 2-6 0 0 1-5-2 2 7-4-1-5 4-4-2-3 0 3 4 0 2 2 2 1 4 2 3 4 11 4 2 5 6 5 2 6 9 1 2 6 1 4 5-1 2 3 6 2 1 1 6 4 3 7-3-2-14 2-4 1-5-1-7 3-1 6-5 5 0 8-2-2-4 3 0-2-12-4-2 0-5-1-3 2-3 3-2 0-3 7-6 2 0 2 7 3-1 2-6 5 0 2-2 5 0 5-3 2 4 7 1 0 2 5 2 2 5 2 6 1-3 4 6 2 0 5-2 4 1 2 2 3-1 3 2 2 4 5 3 2-2 5 4 3-1 3-3-1-3-5-4-1-3 4-1 3-2 0-3 2-2 5 2 1-2-4-3 3-1-3-3 3-3 3 2 7 1 9-1 4 2 3-2 4 1 10 0 8-3 7 4 3-1 1 8-1 4 7 1 7 5-2 1-1 4 4-1 2 1 1-1 9-3 7-2-2 5 5 7 4 8 4 12 2 8 3-1 1-3 2 0 3 6 7 1 6-2 3 3 2 5 4 3 1 4 6 2 3-1 4 6 3-1 3-2 5 0 5-2 0-2 6-3 12-6 4 3 8 1 2 5 3 1 5 0 7 1 1 2 6-4 1-4-3-5 1-4 6-7 7 3 3 0 6 3 5 1 1 8 3 1 6 3 11-4 5 1 3 0 4 3 5 0 1 3 4 2 4 0 6 1 4 0 3-3 11-4 0-2 7-5 3 0 4 2 5-1 4 1 8 2 3-4 5-4-2-3 4-13 3-5-1-5-4 0 0-2 4-6 6-3 9-3 8 3 6-1 5 6 7 12 7 7 0 4 4 2 5-2 2 2 3-1 5 3 3 0 3 4 0 4 3 2 10-4 0-2 4-3 5-4 2 0 3 5-3 5 2 11-3 8 0 5-8 0-2 4-2 1 4 7 2 7 0 5-4 2 1 2zM777 3l2 5 3 2 3 4 1 5 4 8 1 8 5 6 0 5 2 4 1 6 4 5 0-9 5 0 3 4 0-3-2-4-2 1-8-7-1-3-1-12 3-2 3-1 5 3-5-4-6-8-7-10-4-5-2-7-10 0z"],["Qətər","M121 238l4-3 3-7-2-3-2 0-4 4-2 6z"],["Filippin","M722 404l5 5 3 5 3 1 2-4-1-5-4-2zM701 460l7-6 3-5 3-7 3-2 4-6-3-7-1 5 0 4-2 1-8 13-1 0-4 6zM715 357l-1 8 2 7 0 4 1 3-2 2-3-2 5 13 4 3 0-4 4 2-2 5 1 3 2-1 4 2 4-4 10 4-3-5 1-1 6 4 2 3 6 0 2 3 0-5-3 0-4-4 3-2-6-2 0 4-4-4-4 0-1 3-2 1-3-1-2-6-4-5 1-6 4-3 2-10-5-4 0-7-4 2-7-2zM740 417l2 2 0 8 1 4 7-6 2-4 0-3-5 1zM759 439l-3-5 2-10-4-1-2 1-1 4 2 4-4 2 0 3 5 3 2 2zM769 403l-8 2 2 4 5 3 5 5 4-1-3-4-1-6zM763 415l3 6 2-1 2 2 1 5 2 1-1-3 3 0-3-4-3-6-2 2zM761 430l2-5-2-7-1 9-2 5 1 6zM783 431l-5 0 2 6-3 2-3 0 0 4-3 0-1 4-4 3 0-4-5-1-2 2-2 4-5 2-2 3 1 9 1 0 2-8 3-1 1 1 2-2 4 2 0-4 5 0 3 3-1 5 3 6 9 2 2-3 1 4 3-4-2-5-2-2 3-7 6 9-2-5 3-5-5-11-3-1 2-3z"],["Papua–Yeni Qvineya","M998 570l2 1 6-3 0-67-6-1-6 1-8 1-13-1-2 1 15 39 1 4 2 2z"],["Pakistan","M349 201l-2-2-3-1-1-2 0-6-3-3-6-2-4 1-1-1-9-1-8 2-4 2 1 6 0 3-6 5-1 4-9 0 1 6-6 1-3 5-1 4-4 2-5-3-5 2 0 1-3 1-3-2-5 2-5 10-8 0-5-2-4 1-4-3-9-2-11-8 2 6 1 6 1 3 6 4-3 9 4 3-2 4-6-1-6 1-5 9 6 2 2 0 8 2 0-1 5 2 4 3 1-1 8 2 6-1 2 4-1 3 4 3-1 5 2 4 5 1 4 0 1-3 7 2 1 1 8 0 1 2 3-1 1-2-2-8 0-2-3-1 0-4 1-4-5-4 2-3 9-6 3 4 8-1 6-6 5-1 6-8 3-1 2-3 7-4 0-6 8-4-5-3-4-8 2-2-1-8 2-3 2-1 11 5 7-1 4-3z"],["Oman","M106 314l5 1 5-1 8 3 7-6 7 2 3-1 2-3 6-1 5 1 1-6 4-5 3-2 3 2 5-5 6-2 5-5 1-2-2-2-4-12-10-7-3-6 0-5-4 1-2-2-2 5 1 2-4 0-1 2-5 5-1 3 1 7-12 16-29-2 0 18z"],["Şimali Koreya","M733 158l-5-3-3 0 0-6 4-4 8-10-2-8 3-7 2 0-2-2-3-3-2 0 0 5-3 2-2 4-5 2 2 3 0 2-7 1-3-2-4 10-7 6-3 5 3 3 1-2 5 1 0 7 1 2-3 6 4-1-1 2 3 1 2-3 3 2 2-2 2 0 1-5 8-2z"],["Nepal","M428 286l-8-1-4-3-5 1-2-3-5-1 1-3-4 0-4-4 0-3-4 0-3-4-3-1-5-5 0-2-6-1-3 1-4 2-3 4-3 5 9 6 5 6 1-1 6 5 4 2 7 0 4 2 0 2 5 4 2-1 9 5 3-1 2 2 7 0 1-3-1-4z"],["Monqolustan","M444 83l-1 3 2 3 3 2 3 4 4 1 4 3 4 8 0 4 0 5-3 4 2 4 4 1 9 1 6 2 7 5 4 1 4 10 3 5 6 0 16 2 4-2 12 2 2 3 8 1 4 2 6-1 0 2 5-1 11-6 10-2 9-1 6-4 4-6 6-4-5-6 3-7 12 1 3-2 2-5 8-2 3-4 2-5 5-1 6-5 3-1 6 1 1-3-2-3-9-6-5 1-2 3-5-1-5 3-3-3 5-19-4-1-5 1-4-2-3 0-7 5 0 2-11 4-3 3-4 0-6-1-4 0-4-2-1-3-5 0-4-3-3 0-5-1-11 4-6-3-3-1-1-8-5-1-6-3-3 0-7-3-6 7-1 4 3 5-1 4-6 4-1-2-7-1-5 0-3-1-2-5-8-1-4-3-12 6-6 3 0 2-5 2-5 0z"],["Malayziya","M712 501l1-2 3 1 6-4-5-2 0-2 5-1 4-2 0-3-6-1-6-2-1-1-4 1 0-5-4-1-2-3-3 4-1-4-2 5-3 5-2 6-4 2 2 3-4 3 3 5-3 0-1-5-3 2 2 4-2 4-6-5-1 3-8 12-3 2-10 4-3 2 0 3-1 0-1 11-8-3-4 1-4-3 1 4 9 7 5-2 9-1 3-2 0-3 3-2 5-1 1 2 7 1 2-3 7-1 2-6-1-2 4-3-1-4 3-3 1-4-1-5 3-5 12-2zM532 495l2 5 1 4 2 9 2 8 6 7 1 2-1 2 15 10 7 3 2 2 2-1 3-1 3 1-1-4-5-8-4-4 0-6-1-2 1-7-1-5-5-6-4-4-2-3-3 0-2 4-3-1-5 3-1-1 1-5-9-4z"],["Livan","M53 97l-13 9 2 1 5-1 3-2 5-1 1-4z"],["Laos","M547 340l-4-1-2 2 2 4 1 7-5-1-1-3-3 2-4 6-2 4 4 2-1 3 2 3 5-1 1 5-2 6 1 3-2 5 2 1 9-7 6 2 3-1 2-4 7 2 7 8 0 6 3 5 3 1 3 3-1 3 0 8-3 2 7 4 2-2-1-2 5-3 3 2 6-4 1-5-5-6 2-2-7-3-2-5-8-7-2-4-4-2 0-2-4-1-7-5 1-3 4 0 4-4-3-3-1-3-5-2-3 2-5-1-2-4 0-4-2 1z"],["Qırğızıstan","M315 149l-3 2-4-3-5 1-1 4 9 2 1 2 6-1 1 4 3 1 3-1 8 1 2-1 1-4 7-1 1-2 5 0 0 3 6 0 3-4 10 0 2-2 7-3 7-1 0-2-4-3-2-3-15-5-13-2-6-4-5 1-1 5-11-6-4 0-3 4-1 2-6 3 3 4 4 2 3-3 1 3 5 4 3 2-12 4z"],["Küveyt","M114 195l0-9-2-1 4 0 0-4-1-2-5-1-8 5 6 4 0 5z"],["Qazaxıstan","M320 131l3-4 4 0 11 6 1-5 5-1 6 4 13 2 15 5 2 3 4 3 1-4 5-4-2-10 2-6-3-1 1-2 11-1 5 3 1-3-1-2 6-13 2-2 5 3 4 1 1 1 5-2 1-1 0-7 2-4 5-1 2-5 4 0-4-6-3 1-6-2-1-4-4-3-2-5-3-3-6 2-7-1-3-6-2 0-1 3-3 1-2-8-4-12-4-8-5-7 2-5-7 2-9 3-1 1-2-1-4 1 1-4 2-1-7-5-7-1 1-4-1-8-3 1-7-4-8 3-10 0-4-1-3 2-4-2-9 1-7-1-3-2-3 3 3 3-3 1 4 3-1 2-5-2-2 2 0 3-3 2-4 1 1 3 5 4 1 3-3 3-3 1-5-4-2 2-5-3-2-4-3-2-3 1-2-2-4-1-5 2-2 0-4-6-1 3-2-6-2-5-5-2 0-2-7-1-2-4-5 3-5 0-2 2-5 0-2 6-3 1-2-7-2 0-7 6 0 3-3 2-2 3 1 3 0 5 4 2 2 12-3 0 2 4 2-1 4 1 10-1 4 4 6 2 0 3-2 4-4 5 1 3-4-2-7-3-4 4 2 4-7-4-2 1 3 4 0 7-1 3 2 1 1 4 4 2-5 9 7-2 6 1 4 6 2 8 3 0 13-33 18 1 12 17 1 2 3 8 9 1 8 4 3-1 3 5 1 5 2-1-3 9 3 1 0 7 0 2 8 1 0 4 4 2 0-2 5-3z"],["İordaniya","M43 112l-4 1-5 7-2 3-5 4-6 7-1 1 7 6 5 0 3-2 6 2 3-2 3 0-2-12 16 4 2-1 3-11-18 0-3-2z"],["Yaponiya","M766 197l-1-1-4 1 0 2-5 5 3 5 3-5 4 4-2 5 2 5 0 3 3 0-1-5 2 3 0 3 4-5 0-12 1-2-2-4-2 1 0-3zM820 72l-9-3-7-4-1 4 3 3 1 7 1 8-6 1 1 2-2 6 0 2 4 4 2 4 2-5 3-1-7-3 0-2 4 0 5-4 11 1 0-6 3-5 2-1 5-4-5-4 0-6-2 5zM812 103l0 4 2-2 1 3-3 1-3-2 0 4-1 3 1 2 0 4 3 1 1 3 0 13-3 4-2 7-8 7-2-3 2-4-3 2 1 6-2 9 1 2-2 3-5-1-6 4-6 3-3 1-9 13-2 1 0 4 6-3 4 1-1-3 7-3 10-8 6 1-2 2 2 3 3 3 3-1 2-7 3-3-4-2 2-4 1 2 10-2 1-5 4 3 0-6 3 0 0-5 2 0-1 3 2 3 3-4-1-3 2-3-3-2-1-4 1-5-2-5-2-4 0-3 2-2-1-6 2-1-2-7-3-4-4-1-3-7zM786 184l-2 4-6 2-1 6 3 6 3-2 0-5 3-2 4 1 1-4 2-3-2-3z"],["İsrail","M47 106l-5 1-2-1-9 8-3 1-3 2-4 17 6-7 5-4 2-3-4-1 4-2 0-4 4-2 1 2 4-1z"],["Fələstin","M34 120l-4-1 4-2 0-4 4-2 1 2z"],["İraq","M107 101l-6 3-3-1-3 3-1 4-5 6-3 3-3-1-17 1-3 11 7 7 8 13 3 8 8 18 12 7 1 0 8-5 5 1 1 2 2 0 3 2-2-6 2-5-3-1 5-6-1-7-2-1-3-7-1-7-2-5 2-3 4-3 4-1 1-3 2-3-4-4 0-12-4 0 1-3-5-2-4-3z"],["İran","M187 137l-2 4-4-2-9-1-7-5-3-4-1-4-6-6 1-7-2-1-2-5 5-4-3-4-12 2-2-1-3-2-3-8-1-2-2 2-3-1-2 10-3 3 2 3-2 5 0 12 4 4-2 3-1 3-4 1-4 3-2 3 2 5 1 7 3 7 2 1 1 7-5 6 3 1-2 5 2 6 5-1 2 4 5 0-1 3 2 10 0 9 2 4 5 4 1 3 5 9 9 5 8-1 6 0 4 4-1 11 12 9 13 5 5 4 2 0 5-9 6-1 6 1 2-4-4-3 3-9-6-4-1-3-1-6-2-6 10-6 1-5-6-3 2-7 1-8 4-3-3-2 1-4 5-4 6-8 2-9-6-2-2-5-2-2-1-3-3-3-2-1-7-6 0-2-5-2-2 1-5-2-4 0-4 2z"],["İndoneziya","M504 546l-3 1 6 9 2 0 1-4zM491 507l-3-2-4-2-2 4 3 5 9 10 6 3 4 6 2 1 1 6 9 4 3 5 4 12 5 2 3 5 4 5 2 5 5 7 0 2 8 11 6 5 5 5 4 4 11 6 9 9 0-4 5 2 3-3 3 3 3-2 0-7-1-9 0-4-1-2 2-6-5-7-7-1-3 3 0-2 1-3-4-3-2-8-7-2-3-3 0-4 4-3-2-2-3-2-6 3 3-3-3-2-4-1-3-5-4-3-4-1-4-6-3 0 1 3-5-3-7-9-15-9-1-4-3-5-4-3zM596 576l-3 0-5 6 8 1 2 7 8 2-1-2 2-4-5 0-3-7zM633 535l-3 1-2 5-1 7 0 5 4 3-1 5 2 3 6 3 3 3 0 6 1 0 4 11 3-1 4 1 4-2 5 1 1 5 5-3 3 1 4-3 1-3 3 3 3-1 3 3 3-3 4 2 1-1 3 8 12-8 1-3 2-3 0-7 2 0-3-8-1 1 4-6 8-8-2-4-1-6 3-10 3 2 4 0 4-3-4-2-6-3-4-3 2-4-6-7-3 0-2-5 6-1-4-4 1-1-5-1-12 2-3 5 1 5-1 4-3 3 1 4-4 3 1 2-2 6-7 1-2 3-7-1-1-2-5 1-3 2 0 3-3 2-9 1-5 2-9-7zM794 518l2-6-3-1-6 8-4 3-6 1-4 1-5 0-9 1-2-1-5 0-2 5-4 0-2 3-2 9 3 8-2-2-1 3-1 6 1 5-2 7-2 3 2 7 2 1 4-1 3 5 1 5 0 11 4 2 2-1 6-1-3-5 0-5-1-7 0-4-4-7 4-5 4 0 1 5-1 4 9 5 0 5 1 2 4 0 3-4 7-4-1-2-8-4 1-5-8-8-6-3 3-2 7-7 3-5 2-1 4 1-1-4-2-1-3 3-6 1-3 3-5 0-4 7-4 1-2-4-6-3-1-4 1-6 2-3 6 0 8-2 13-3 3 1 5-1 6-3zM789 581l-2-1-1 9-1 4 3 1 3-5-2-1zM786 586l-2-3-3 2 0 6 4 0zM624 588l-3-3-5 1 0 7 7-2zM693 626l-1-1-12 2-1 3 8 0zM796 626l-1-3-6 5-4-1-5 3-10-2-8 4 0 3 1 1 7-2 6 1 4-2 3 0 5-3 4-1zM613 623l-3 2-8-1-2 2-1 4-3 4 5 1 7 2-1 3 10 1 7 2 6 0 4-2 13 1 11 3 22 0 6-2 11 2 5 0-3-3 0-6-5-2-9 2-5-1-1-3-3-4-5 0-7-2-4 1-3-2-2 0-3 6-20 0-5-5-7 0zM741 632l-4 1 1 2 5 2-4 2-4-3-4 1-4 2 1 6 3 0 12-5 2-2 2 2 7-4-3-3-3 1-1-1-3 1zM726 638l-4-2-4 3 1 4-2 1 6 1zM707 637l-1 1-6 1 2 2 2 1 6 3 0-2 4-3-2-2zM822 511l3-5-3-4 1-4-3 4-1 7 3 3 1 4 2 2 1 5 5 4 2 0-4-4-2-6 0-2 10 0-3-2-5-1 4-5-2-5-4 3-2 7zM822 556l-5 3 3 4 5 1 6-4-1-2-3-2zM815 629l-1 3-3 0-3 4 0 4 1 4 3 0 6-4 5-9-2-3 2-2-3-1zM971 502l-4 0-9 2-14-1-10 0-5 6 1 2-3 3-4 2-1 4-5 11-5 1-3-4-2 1-2-4 0 4-6-6-2-4 0-4-5-6-5 2-10-1-4 2-3 4-5 3-1 7 3-1 7-1 2 4 4 2 7-2 10-5 0 3-2 3-5 0-4 5-5 1-3 2 10 3 2 4 3 3 3-1 2-9 5 4 3 0 5-1 1 2 6 1 9-2 7 1 6-1 12 2 1 2 4 1-1 1 4 4 6 4-2 1 5 2-3 1 5 3 0 7 2 1 2-3 2 0 6-3 15 6-9-23-2-2-1-4zM853 545l-4 2-1-1-9 3-3 5 2 3 1-4 4 1 3-2 8 0 4-3 2 1 10 2-1-3-7-5-4 1zM918 558l-3-2-2 4 0 4 4 2 3-3zM970 568l1-5-4-2-5 2-2 4-1 8 1 1 6-2zM891 590l-2-6-3 5 0 5 2 1z"],["Hindistan","M256 293l2 7 4 4 4 2 7 0-4 3-10 1 6 12 3 4 5 2 9-2 3-3-1-3 3-3 3 3-2 2 4 1-4 1 1 4-1 5-3 6 0 4-1 7 1 11-1 11 0 4 3 7 0 3 2 7 1 6 0 8 2 11 4 7 2 13 0 7 1 6 3 5 5 5 6-2 2-5 3-2 5-1 1-4 5-5 4 0 2-8 0-4 1-4 5-6 2-6-1-9 1-3 0-5 3-6 4-1 2 2 4-5 4 0 5-1 1-4 3-3 6-2 5-4 4-1 7-8 7-4-3 0 3-2 1 2 7-2 4-3 2-3 0-5 2-3 5-1 5-4-1 4 4 1 1-4 1 5 3-1 0-4-1-9-2-6 2-5-6-4 4-5 4 0-1-3-5-4 4-6 1 3 3-1 2 3 3-1 1 3 0 6 5 1 14 1 2 2-4 7-5 1-2 5 1 4 3 1 3-4 3-2 1 10 1 6 3 0 2-3 0-3 2-4 1-5-1-4 7 2 5-11-1-2 5-7 0-5 8-6 5-1 3 2 0-5 3-3 0-2-6-2-3 0 3-3-2-5-3-2-5 4-6-3-6 5-6 2-4 3-1 2-6 2-2 0-1 2 3 1 1 5-11 0-4-1-5 2-7-3 0-4 0-5-1-2-5 2-1 6 1 4-1 3-7 0-2-2-3 1-9-5-2 1-5-4 0-2-4-2-7 0-4-2-6-5-1 1-5-6-9-6 3-5 3-4 4-2-6-4 0-2-4-3-3-5-3 1 1-6-2-6 2 0 2 2 2-1 1-6-2-3 0-6 2-2-5-4-2-8-6 2-4 3-7 1-11-5-2 1-2 3 1 8-2 2 4 8 5 3-8 4 0 6-7 4-2 3-3 1-6 8-5 1-6 6-8 1-3-4-9 6-2 3 5 4-1 4 0 4 3 1 0 2 2 8-1 2-3 1-1-2-8 0-1-1-7-2-1 3z"],["Yunanıstan","M10 53l3-2-5-1-1 2z"],["Gürcüstan","M132 72l11 3 2 0 6 7 2-1-1-6 2 0-3-6 1-2-4-5-6-1-1-2-6-9-5-2-5-6-4-2 3 6 3 6-2 7-3 3 5 4 3 0z"],["Efiopiya","M26 371l-9-4-21-22-2-4 0 41 12-4z"],["Eritreya","M-3 307l2 2 6-1-4-7 0-4-3-6-1-8-3-5 0 16z"],["Misir","M-2 202l-1-8-3-4 1-5 3-4 2 1-2-7 1-13 1-10 1-3 1-6 1-3-1-8 2-10 3-2-1 4 0 5-1 5 0 6 2 4 3-1 8-8 3-1 4-17 0-1-3 0-9-5-1-2-2 0-2-3 2-2-2 0-8-6-6 0 0 102z"],["Cibuti","M-5 322l5-3-5-3 8-1 2-1 0-6-6 1-2-2-3 2 0 12z"],["Şimali Kipr","M42 86l1-2 6-1-9-2-3-2-2 1z"],["Kipr","M35 80l-4 0 0 2 2 3 9 1z"],["Çin","M599 345l4-2 0-2 5 4 8-1-2 3 1 5 4 3 3-3-3-3 1-5 2 1 3-3 5-1 3-3 3 1 11-6-1-4-2-2 2-3 0 3 4 2 2 0 5-2 3-2 3 1 6-4 2 0 1-4 10-10 0-2 0-2 4 0 2-4 2-5 3 0 0-6-3 1 4-4-3-4 4 0 1-4 4-12 4-2-1-2 2-5 0-5-4 2 4-4-8-3-4 3-2-2 3-1 5-5 3-2-3-3-9-4 10 0-5-5-5-2 0-3-4-5-3-6-9-3 1-5 3-6 4-4 2-4 6-5 5-1-1-5-7 2-7-2-9 8-4-1 1-4-2-3-7 0-4-3 1-5 4 0 4-2 4-8 5-4 4-7 5-1 3 2-2 6-2 2 0 4 4 0-1 2-4 3 1 2 3-2 4-6 5-4 7-3 1-2 3-5 7-6 4-10 3 2 7-1 0-2-2-3 5-2 2-4 3-2 0-5 2 0 3 3-1-2 4-2 0-5-2-7-4-7 2-1 2-4 8 0 0-5 3-8-2-11 3-5-3-5-2 0-5 4-4 3 0 2-10 4-3-2 0-4-3-4-3 0-5-3-3 1-2-2-5 2-4-2 0-4-7-7-7-12-5-6-6 1-8-3-9 3-6 3-4 6 0 2 4 0 1 5-3 5-4 13 2 3-5 4-3 4-8-2-5 19 3 3 5-3 5 1 2-3 5-1 9 6 2 3-1 3-6-1-3 1-6 5-5 1-2 5-3 4-8 2-2 5-3 2-12-1-3 7 5 6-6 4-4 6-6 4-9 1-10 2-11 6-5 1 0-2-6 1-4-2-8-1-2-3-12-2-4 2-16-2-6 0-3-5-4-10-4-1-7-5-6-2-9-1-4-1-2-4 3-4 0-5 0-4-4-8-4-3-4-1-3-4-3-2-2-3 1-3-3 1-4 0-2 5-5 1-2 4 0 7-1 1-5 2-1-1-4-1-5-3-2 2-6 13 1 2-1 3-5-3-11 1-1 2 3 1-2 6 2 10-5 4-1 4 0 2-7 1-7 3-2 2-10 0-3 4-6 0 0-3-5 0-1 2-7 1-1 4-2 1-1 8 4 1 3 2 0 11-2 1-3 0 0 1 6 2 3 3 0 6 1 2 3 1 2 2 4 3 3 0 2 8 5 4-2 2 0 6 2 3-1 6-2 1-2-2-2 0 2 6-1 6 3-1 3 5 4 3 0 2 6 4 3-1 6 1 0 2 5 5 3 1 3 4 4 0 0 3 4 4 4 0-1 3 5 1 2 3 5-1 4 3 8 1 5-2 1 2 0 5 6-7 4-1 3 2 10 2 1 2 2 0 6-2 1-2 4-3 6-2 6-5 6 3 5-4 3 2 2 5-3 3 3 0 6 2 3-3 3 4 2 5 3 0 1 7-1 9-4 2-6 11 1 5 4-1 7-1-2 3 2 6 4 1 1 2-2 7 6 1 3 5 3 0 5-3 0 2 1 3 5 1-1-7-2-4 2-2 4 1 2-3 5 2 3-3 3 0 2 2 1-2 3 0 4-2 0-2 4-2 5 3 6 0 2 1-2 4 2 4 6 3zM624 355l-12 4 0 1-5 5 1 7 7 3 8-6 1-4 3-7z"],["Honkonq","M650 329l3 2-1-2z"],["Kamboca","M600 410l-6 4-3-2-5 3 1 2-2 2-7-4-4 0-14 1-3 2-3 6-2 0 2 9 2 2 0 3 2 4 2 2 1 6 3-3 2 3-1 3 4 0 4 1 4-1 2-4 7-1 4 1 0-2-3-3 1-4 4 0 0-2 9-4 1-3-1-5 1-4-3-6z"],["Myanma","M529 360l2-4 4-6 3-2 0-2-5 3-3 0-3-5-6-1 2-7-1-2-4-1-2-6 2-3-7 1-4 1-1-5 6-11 4-2 1-9-1-7-3 0-2-5-3-4-3 3 0 2-3 3 0 5-3-2-5 1-8 6 0 5-5 7 1 2-5 11-7-2 1 4-1 5-2 4 0 3-2 3-3 0 0 7-4 0 1 4 3 5 3 0 0 2 3 1 5 6-1 2-3-2 4 5 1-4 0 4 3 7 1 6-4 15 5-4-1 5 2-1 1 2 4-2 0 3 4-4 8-4 3-7 4 7 3 0-1 5 1 2 1 9 4 11 3 6 2 15-1 6-2 3 1 7 1-2 1-5 4-4 4-7-2-7-3-6 0-6-8-10-1-4 4-2 0-6 2-1-3-8-6-7-3-8 2-1 1-8 2-2 8-1 1-2 4-2 0-1z"],["Bolqarıstan","M42 7l-3-2-3-3 6-8 12 0 1 1-3 2-4 0-3 3-3 1z"],["Bruney","M685 498l-3 2 2 4-2 4-6-5 2-1 5-4z"],["Butan","M434 291l6-7 4-1 3 2 10 2 1 2-1 2 3 1 1 5-11 0-4-1-5 2-7-3z"],["Banqladeş","M432 340l2 4 6-3 2 2 4-3-2-5 2-8 0 5 3 5 5-3 4 12 0 5 2 3-1-4 4 0 0-7-1-6-1-10-3 2-3 4-3-1-1-4 2-5 5-1 4-7-2-2-14-1-5-1 0-6-1-3-3 1-2-3-3 1-1-3-4 6 5 4 1 3-4 0-4 5 6 4-2 5 2 6z"],["Azərbaycan","M156 112l4-6 1 1 7-8 6 2-3-5-2-5-1-9-7 3-4-3-1-6-2-1-2 0 1 6-2 1-6-7-2 0 2 6-3 1 2 5-3 1 2 6-1 6 12-2 3 4-5 4 2 5z"],["Avstraliya","M892 635l-3-1 3 5 6 2 4-6 1-2-4-2-3 3zM960 638l3-3 3 0 0-3-1-2 2-7-6-3-2 3 1 4-2 0-3-2-2 1 0-3-6 6-6-1-6 2-4-1-9 1-2-2-4 2-6-2-5 2 5 2 4-2 2 1 1 5-1 4-2-1-9 4-3-2-2 4 63 0z"],["Ermənistan","M134 88l2 0 4 6 0 5 2 1 1-6-2-6 3-1-2-5 3-1-2-6-11-3 0 4-2 4 3 3z"],["Əfqanıstan","M277 168l-5-4-3 2-5 0-5 6-5 2-6 0-2 3-6 1-2-4-4-3-6 8-5 4-1 4 3 2-4 3-1 8-2 7 6 3-1 5-10 6 11 8 9 2 4 3 4-1 5 2 8 0 5-10 5-2 3 2 3-1 0-1 5-2 5 3 4-2 1-4 3-5 6-1-1-6 9 0 1-4 6-5 0-3-1-6 4-2 8-2 9 1 1 1 4-1 0-1 3 0-1-2-3-1-4 1-1-3-5 1-2 2-7 2-2-5 2-7-1 0 0-4-2-2-6 3-1 3-5 0-3 3-2-2-7 1-2-2z"],["Kəşmir","M350 206l6-2-3 0-4-3z"]],"q":[["Çin","1851-ci ildə Taypinlər hərəkatı başlayan ölkə"],["Hindistan","1857-ci ildə Sipahilər üsyanı baş verən ölkə"],["Yaponiya","1868-ci ildə Meyci islahatları başlayan ölkə"],["Monqolustan","1206-cı ildə Çingiz xanın qurduğu dövlətin mərkəzi olan ölkə"],["Vyetnam","1975-ci ildə ABŞ-ın iştirak etdiyi müharibə başa çatan və şimalla cənubu birləşən ölkə"],["Özbəkistan","Əmir Teymurun paytaxtı Səmərqənd indi bu ölkədədir"],["Əfqanıstan","1979-cu ildə SSRİ qoşunlarının daxil olduğu ölkə"],["Pakistan","1947-ci ildə Britaniya Hindistanının bölünməsi ilə yaranan ölkə"],["İndoneziya","1945-ci ildə Niderland müstəmləkəçiliyindən müstəqilliyini elan edən ada dövləti"],["Qazaxıstan","1961-ci ildə Yuri Qaqarinin kosmosa uçduğu Baykonur bu ölkədədir"],["Filippin","1898-ci ildə İspaniyadan ABŞ-ın hakimiyyətinə keçən ada dövləti"],["Tailand","Cənub-Şərqi Asiyada müstəmləkəyə çevrilməyən dövlət (keçmiş Siam)"],["Myanma","1885-ci ildə İngiltərənin tamamilə tutduğu ölkə (keçmiş Birma)"],["İran","1501-ci ildə qurulan Səfəvi dövlətinin ərazisinin böyük hissəsi indi bu ölkədədir"]]},"z":{"h":1047,"c":[["Türkiyə","M117 995l1-2-1-12 6-10-1-4-11-13-17-13-4-2 1-13 1-11-2-9-3-5 0-4 7-10-4-6-24-17-9-8-16-3-2-5 3-11 6-13 10-13 3-7 4-12 1-8 11-12 1-3-4-5-7-2-9-1-3-3-1-6 2-26-2-16-3-11 3-26-5-5-9-14-3-11 2-4 2-7 2-10 0-7-9-7-5-8-1-8-2-9-3-8-1-5 3-3 11-1 17 1 14 1 9-4 11-46 9-12 11-7 19 17 8 6 5 1-5-7-2-4-5-8-24-27-22-22-16-8-16 0-25 3-10-2-20-10 0 529 11-8 8 0 7 3 6 4 6 6 1 9-1 28 2 8 4 6 5 1 7-6 12-9 14-9 11-9 6-3 10 1 9 2z"],["Rusiya","M380 105l15 4 2 11 2 2 6-1 11-5 8 4 11 13 15 14 8 9 3 7 8 6 11 7 8 12 8 26 8 6 29 11 10 2 29 3 10-3 14-22 13-24 12-5 23-12 12-10 6-12 12-22 8-13-14-11-7-3-6-6-12-23-10-19-21-33-18-24-312 0-5 21-8 23 0 6 12 9 16 9 9 8 6 6 14 6 16 3 7 1 8 5 20 11z"],["İraq","M117 995l-5-4-9-2-10-1-6 3-11 9-14 9-12 9-7 6-5-1-4-6-2-8 1-28-1-9-6-6-6-4-7-3-8 0-11 8 0 86 137 0-9-43-5-14z"],["İran","M733 756l-4 0-30 7-7-2-26-33-5-3-11-1-7-6-6-9-2-6-28-18-3-7-1-5 4-5 5-5 12-4 16-4 4-3 3-5 0-8-3-7-22-14-2-5-1-8 1-7 3-6 18-8 9-9-5-9-19-21-23-23-15 0-18 7-28 20-15 8-20 14-22 16-18 16-12 14-20 6-10 11-34 34-10 0-25-2-22 8-8-2-28-6-51-13-14-7-13-17-7-8-12-11-10-4-6-8-4-10-6-10-11-12-25-43-5-1-8-6-19-17-11 7-9 12-11 46-9 4-14-1-17-1-11 1-3 3 1 5 3 8 2 9 1 8 5 8 9 7 0 7-2 10-2 7-2 4 3 11 9 14 5 5-3 26 3 11 2 16-2 26 1 6 3 3 9 1 7 2 4 5-1 3-11 12-1 8-4 12-3 7-10 13-6 13-3 11 2 5 16 3 9 8 24 17 4 6-7 10 0 4 3 5 2 9-1 11-1 13 4 2 17 13 11 13 1 4-6 10 1 12-1 2 0 1 5 14 9 43 875 0 0-25-17-10-30-25-20-35-6-7-7-5-23-7-38-6-39-2-14-4-31-14-14-13-10-20-9-21-5-24-4-24-5-47z"],["Gürcüstan","M175 214l31-24 9-5 20 5 41 17-2 10 4 5 9 7 18 8 16 4 8-3 12-3 15 9 15 10 7 5 3 1 12-4 13-13 5-16 2-8-8-11-16-12-17-10-11-9-7-18-7-2-2-2-1-7 0-8 3-7 7-2 7-1 7-6 8-13 4-6-3-3-20-11-8-5-7-1-16-3-14-6-6-6-9-8-16-9-12-9 0-6 8-23 5-21-288 0 0 245 7-1 17-4 24-4 10-3 12-2 35 6 13-3 39 0 1-1-5-6 0-2 24-3z"],["Azərbaycan","M173 266l3-2 1-5-1-5-3-1-5 1-1 5 2 5zM733 756l-3-72 0-4 10-23 5-22 7-11 15 9 0 10 2 5 6-5 5-8 9-40 8-8 6-5 1-9-7-19 0-20 12-44 8-47 10-21 17-10 17-8 19-6 32-2 32 7-9-25-9-9-9-8-10-5-18-7-20 0-11-1-9-4-24-20-14-15-34-42-8-17-5-20-5-15-8-14-33-47-23-30-13-11-8 13-12 22-6 12-12 10-23 12-12 5-13 24-14 22-10 3-29-3-10-2-29-11-8-6-8-26-8-12-11-7-8-6-3-7-8-9-15-14-11-13-8-4-11 5-6 1-2-2-2-11-15-4-4 6-8 13-7 6-7 1-7 2-3 7 0 8 1 7 2 2 7 2 7 18 11 9 17 10 16 12 8 11-2 8-5 16-13 13-12 4-3-1-7-5-15-10-15-9-12 3-8 3-16-4-18-8-9-7-4-5 2-10-41-17-20-5-9 5-31 24 3 9 8 9 10 4 5 6 0 4-17 4-2 2 1 3 6 1 23 13 14 0 7 4 3 7 11 10 10 10 0 3-2 5-26 18-3 6-1 6 11 21 16 22 24 17 32 18 0 12-5 13-5 9-2 6-4 2-33-1-5 2-2 3-1 2 12 4 19 14 10 14 11 7 12 11 10 10 16 14 18-5 23 13 1 8-2 7-15 7-1 3-1 3 2 4 9 6 10 10 11 14-5 4-11 1-8-2-3 3 0 4 11 11 2 8-1 14 0 17 10 0 34-34 10-11 20-6 12-14 18-16 22-16 20-14 15-8 28-20 18-7 15 0 23 23 19 21 5 9-9 9-18 8-3 6-1 7 1 8 2 5 22 14 3 7 0 8-3 5-4 3-16 4-12 4-5 5-4 5 1 5 3 7 28 18 2 6 6 9 7 6 11 1 5 3 26 33 7 2 30-7zM250 343l-5 3-5-1 0-8 4-3 4 0 4 3zM326 672l-5-14-5-12-13-31 4-12-8-7-18-13-5-6 3-7 3-13-2-11-5-3-9-1-12 2-22 10-15-6-10-8-4-5-13 4-2-2 0-14-4-8-6-9-7-4-24 8-15 2 2 4 5 7 25 43 11 12 6 10 4 10 6 8 10 4 12 11 7 8 13 17 14 7 51 13z"],["Ermənistan","M250 343l-5 3-5-1 0-8 4-3 4 0 4 3zM132 512l15-2 24-8 7 4 6 9 4 8 0 14 2 2 13-4 4 5 10 8 15 6 22-10 12-2 9 1 5 3 2 11-3 13-3 7 5 6 18 13 8 7-4 12 13 31 5 12 5 14 8 2 22-8 25 2 0-17 1-14-2-8-11-11 0-4 3-3 8 2 11-1 5-4-11-14-10-10-9-6-2-4 1-3 1-3 15-7 2-7-1-8-23-13-18 5-16-14-10-10-12-11-11-7-10-14-19-14-12-4 1-2 2-3 5-2 33 1 4-2 2-6 5-9 5-13 0-12-32-18-24-17-16-22-11-21 1-6 3-6 26-18 2-5 0-3-10-10-11-10-3-7-7-4-14 0-23-13-6-1-1-3 2-2 17-4 0-4-5-6-10-4-8-9-3-9-4 2-24 3 0 2 5 6-1 1-39 0-13 3-35-6-12 2-10 3-24 4-17 4-7 1 0 199 20 10 10 2 25-3 16 0 16 8 22 22 24 27zM173 266l3-2 1-5-1-5-3-1-5 1-1 5 2 5z"]],"p":[["Bakı",872,383],["Gəncə",367,333],["Şuşa",421,507],["Şəki",483,236],["Şamaxı",694,343],["Quba",674,205],["Lənkəran",730,697],["Naxçıvan",224,608],["Təbriz",350,823],["Ərdəbil",648,792],["Dərbənd",641,73],["Tiflis",148,132],["İrəvan",98,421],["Marağa",341,953],["Qəbələ",580,278],["Bərdə",477,393],["Urmiya",165,920],["Zaqatala",408,154]],"lk":"M176 364l7 8 5 1 0 10 6 2 6-2 2 5-1 25 1 8 3 6 5 4 6 1 7 1 4-1 6-4 3 0 6 4 8-5 7 1 3-1 2-2 2-3 1-5-2-9-9-14-14-7-7-11-4-5-7-4-1 4 1 1-1 2-7-2-1 0 0-4-11-10-17-11-1-3-15-5-2 2 1 5 3 3 1 3-6 4-1 3 1 3 3 1 7 1M453 308l5 8 9-4 4 0 10 5 0-5-4-4-23-8-10-8-25-12-5-4-4-6-2-8-3-1-10 4-4 0-12-2 0 2 4 2 8 11-6 6-16 3-5 5 7 2 10-2 23-1 40 11 9 6M288 949l-5-3-7-11 0-4-1-1-1-3-4-1-6-7-2-2-1-7-4-2-3-3 1-1 16 2 3-1 1-5-3-2-2-4-1-5-2 2-5-2-9-8-19 0-1 5-3 2-2-5-4-2-5-7-1-3-1-16 5-7 5-4-2-3 5-2-2-3 2-6-2-2 5-10-1-11-2-2-3-2-7-9-8-8-8-2-31 0-7 3 0 9-3 0-3 6-1-1-1 3 0 5 4 2 3 0 10-6 2 5 2 1 2-2 2-5 1 0 0 2 3 5 1 3-2 10-2 4-6 3-7 1-5 5-2 6 1 19 13 5 4-1 2 3 5 3 5 9 1 12-4 3 0 2 4 10-3 2 5 6 0 3-3 10 4 6 5 16-3 3-4 2 3 5 2 13 3 3 3 8 2 2 4 1 10 14 5-2 1-2 1 0 3 0 5 4 3-2 2-3 3-8 1-13 6-9 6-2-1 3 1 2 3 2 4 0 10-7 2-5 2-1 6-3 5 2 0-5-3-4","rv":"M364 292l7-1 26-6 24 3 7 2 15 7 11 7 3 2 4 9M0 66l7-2 20 7 11-1 4 1 11 7 17 4 11 8 18 4 12 7 25 9 5 3 2 5 0 7 6 11 9 6 0 2 7 3 6 11 5 2 1 3-1 6 4 9 5 18 4 2 0 7 7 7 9 4 9 6 16 2 9 3 7 0 7 6 4 9 6 1 6 6 7 0 1 8 9 2 2 7 10 4 4 4 2 1 6-1 7 7 1-4-1-2 3-1 6 9 5-3 6 5 5-4 8 5 14 6M461 315l5 3 1 7 3 2-3 6 1 2 5 0 4-1 2 3 2 5 5 0-2 10 7 7-1 2 0 4 6-5 3 2-2 7 6 6 0 1 7 0-1 5-4 3 8 3 1 2-3 5 3 1 5-1 2 2-2 7 2 2 1 3 12 1-6 6 9 15 7-5 4 1 3 4 4-1 2 1 4-6 2 0 1 8 7 1 3 11 6-1 4 1 3 4 3-3 7 3 2-9 1-1 5 3 6-4 2 0 2 7 11 5 0 4 5-3 5 0 3 3 1 3 7-3 3 3 7-1 3 1 3-2 7 4 6-3 8-9 2-3 2 0 6 5 5-1 1 5 10 3 2 3 13 3 11 11-1 7 5 9 0 6 2 5-2 4 8 9 0 2-6 10 6 2 2 6 2 4 1 2-4 5 3 3 1 5-1 3-5 7 3 3 11 1 6 4 18 0 11 5 4 3 4 5M0 441l10 7 17 3 11-5 4 3 18-3 5 0 5 2 20 12 12 12 2 7 3 3 1 6 2-2 5 7 7 2 13 20 1 7 2 3 3 2 6 1-1 1 3 2 2 4 3 19 2 3 3 3-1 4 4 3 4 0 6 6 5 7 7 14 2 12 4-1 15 6 4-2 0 5 5 2 1 2-1 3 5 5 2 8 6 4-2 5 2 4 13 7 15 3 13 0 11 4 30 8 10 4 9 2 11-1 13-8 13-2 20 8 8-2 5-4 7-14 14-9 4-8 5-4 7-10 5-3 10 3 10-6 12-22 28-14 17-18 6-3 13-4 10-9 20-12 11-10 17-2 5-6 1-8 3-8 4-1 3-3 2 2 3-8 1-1 3 0 1-3 7 0 5-3 6 0 7-6 8-3 13-9 5-7","q":[["Gəncə","1918-ci ilin yayında Azərbaycan hökumətinin müvəqqəti yerləşdiyi şəhər"],["Bakı","1918-ci il sentyabrın 15-də azad edilən şəhər"],["Şuşa","XVIII əsrin ortalarında Pənahəli xanın saldırdığı qala-şəhər"],["Şəki","XVIII əsrdə Hacı Çələbinin yaratdığı xanlığın mərkəzi"],["Şamaxı","1859-cu il zəlzələsindən sonra quberniya mərkəzi buradan Bakıya köçürüldü"],["Quba","Fətəli xanın dövründə güclənən xanlığın mərkəzi"],["Lənkəran","1813-cü il yanvarın 1-də rus qoşunlarının hücumla aldığı qala"],["Naxçıvan","Möminə xatun türbəsinin yerləşdiyi şəhər"],["Təbriz","1501-ci ildə Səfəvi dövlətinin ilk paytaxtı olan şəhər"],["Ərdəbil","Səfəvilərin əcdadı Şeyx Səfiəddinin türbəsi yerləşən şəhər"],["Dərbənd","Ərəblərin “Bab əl-əbvab” (Qapılar qapısı) adlandırdığı şəhər"],["Tiflis","1918-ci il mayın 28-də İstiqlal Bəyannaməsinin qəbul edildiyi şəhər"],["İrəvan","1827-ci ildə Paskeviçin qoşunlarının tutduğu Azərbaycan xanlığının mərkəzi"],["Marağa","XIII əsrdə Nəsirəddin Tusinin rəsədxana qurduğu şəhər"],["Qəbələ","Qədim Albaniyanın ilk paytaxtı"],["Bərdə","944-cü ildə slavyanların tutub qarət etdiyi şəhər"],["Urmiya","XVIII əsrdə Fətəli xan Əfşarın xanlığının mərkəzi"],["Zaqatala","1863-cü ildə çarizmə qarşı üsyanın baş verdiyi yer"]]}};
+
+/* ===== 4b. ƏLAVƏLƏR: izah, mövzu faizi, nəticələrim, sertifikat, günün sualı, həftənin ən yaxşıları, xəritə, termin kartları, telefon tətbiqi ===== */
+var CERT_NM = "Rüstəmov Kərəm";
+
+/* ----- mövzu və izah ----- */
+function tpOf(q) { if (!q) return ""; if (q.tp != null) return q.tp; return XT[q.id] == null ? "" : TOPL[XT[q.id]]; }
+function izOf(q) { if (!q) return ""; return q.iz != null ? q.iz : XI[q.id] || ""; }
+function izHTML(q) { var x = izOf(q); return x ? '<div class="izx"><b>İzah</b><p>' + esc(x) + "</p></div>" : ""; }
+/* L: [[mövzu, 0..1], …] → [{n, c, pc}], zəifdən güclüyə */
+function tpGroup(L) {
+  var m = {}, out = [];
+  L.forEach(function (x) { if (!x[0]) return; var g = m[x[0]] || (m[x[0]] = { n: x[0], c: 0, f: 0 }); g.c += x[2] || 1; g.f += x[1] * (x[2] || 1); });
+  Object.keys(m).forEach(function (k) { m[k].pc = Math.round(m[k].f / m[k].c * 100); out.push(m[k]); });
+  return out.sort(function (a, b) { return a.pc - b.pc || b.c - a.c; });
+}
+function tpBars(a, unit) {
+  return '<div class="tpb">' + a.map(function (g) {
+    var k = g.pc >= 70 ? "hi" : g.pc >= 40 ? "mi" : "lo";
+    return '<div class="tpr"><span class="tpn">' + esc(g.n) + '</span><span class="tpv"><b>' + g.pc + "%</b> · " + g.c + " " + (unit || "sual") + '</span><span class="tpm"><i class="' + k + '" style="width:' + Math.max(2, g.pc) + '%"></i></span></div>';
+  }).join("") + "</div>";
+}
+function qdTopics(rows, find) {
+  var L = [];
+  rows.forEach(function (r) { (r.qd || r.det || []).forEach(function (e) { var q = e && find(e[0]); if (q && !isEssay(q) && !isSurvey(q)) L.push([tpOf(q), +e[1] || 0]); }); });
+  return tpGroup(L);
+}
+function resTopics() {
+  if (S.show === "none" || S.kind === "prev") return "";
+  var L = [];
+  S.items.forEach(function (it, i) { if (!isEssay(it.q) && !isSurvey(it.q) && !(S.stop != null && i > S.stop)) L.push([tpOf(it.q), +S.fr[i] || 0]); });
+  if (L.length < 5) return "";
+  var g = tpGroup(L); if (g.length < 2) return "";
+  var w = g.filter(function (x) { return x.pc < 60; }).slice(0, 3);
+  return '<section class="card xcard"><h2>Mövzular üzrə nəticə</h2>' + (w.length ? '<p class="meta">Təkrar etməyə buradan başla: <b>' + w.map(function (x) { return esc(x.n); }).join("; ") + "</b></p>" : '<p class="meta">Bütün mövzularda nəticən yaxşıdır.</p>') + tpBars(g) + "</section>";
+}
+
+/* ----- sertifikat ----- */
+function certSet(b) { var c = (b && b.settings && b.settings.cert) || {}; return { off: c.off ? 1 : 0, min: clampI(c.min, 1, 100, 80), nm: String(c.nm == null ? CERT_NM : c.nm).slice(0, 60) }; }
+function certOk() { var c = certSet(BK), s = S.sum; return S.kind === "test" && !!S.nm && !c.off && S.show !== "none" && !s.pend && S.items.length >= 10 && s.pc >= c.min; }
+function certPDF(d) {
+  var D = pdfDoc({ land: true, title: "Sertifikat" }), PH = D.PH, PW = D.PW, cx = PW / 2, NV = [0.071, 0.161, 0.29], GD = [0.78, 0.58, 0.2], y;
+  D.add();
+  function mid(s, base, sz, bold, c) { s = pdfClean(s); while (sz > 8 && pdfW(s, sz, bold) > PW - 150) sz -= 1; D.text(cx - pdfW(s, sz, bold) / 2, base, s, sz, bold, c); }
+  function poly(p, c) { D.cur.push(pdfCol(c) + " rg " + p.map(function (q, i) { return pdfFix(q[0]) + " " + pdfFix(PH - q[1]) + (i ? " l" : " m"); }).join(" ") + " h f"); }
+  function disc(x, y0, r, c) { var a = [], i; for (i = 0; i < 48; i++) a.push([x + r * Math.cos(i * Math.PI / 24), y0 + r * Math.sin(i * Math.PI / 24)]); poly(a, c); }
+  function star(x, y0, r, c) { var a = [], i, z; for (i = 0; i < 10; i++) { z = i % 2 ? r * 0.42 : r; a.push([x + z * Math.sin(i * Math.PI / 5), y0 - z * Math.cos(i * Math.PI / 5)]); } poly(a, c); }
+  function frame(m, w, c) { D.rect(m, m, PW - 2 * m, w, c); D.rect(m, PH - m - w, PW - 2 * m, w, c); D.rect(m, m, w, PH - 2 * m, c); D.rect(PW - m - w, m, w, PH - 2 * m, c); }
+  D.rect(0, 0, PW, PH, [0.995, 0.985, 0.955]); frame(20, 9, NV); frame(34, 1.6, GD);
+  [[34, 34, 1, 1], [PW - 34, 34, -1, 1], [34, PH - 34, 1, -1], [PW - 34, PH - 34, -1, -1]].forEach(function (k) { poly([[k[0], k[1]], [k[0] + 46 * k[2], k[1]], [k[0], k[1] + 46 * k[3]]], GD); });
+  poly([[cx - 20, 92], [cx - 34, 142], [cx - 16, 132], [cx - 4, 142], [cx, 92]], [0.7, 0.14, 0.2]); poly([[cx + 20, 92], [cx + 34, 142], [cx + 16, 132], [cx + 4, 142], [cx, 92]], [0.7, 0.14, 0.2]);
+  disc(cx, 84, 30, GD); disc(cx, 84, 25, [0.98, 0.9, 0.66]); star(cx, 85, 17, NV);
+  mid("SERTİFİKAT", 200, 44, true, NV); D.rect(cx - 90, 213, 180, 1.6, GD);
+  mid("Bu sertifikat təqdim olunur", 244, 14, false, PDFC.mute);
+  mid(d.nm, 288, 34, true, [0.62, 0.12, 0.2]); D.line(cx - 210, 300, cx + 210, 300, 0.8, GD);
+  y = 330; mid("“" + d.test + "” testində " + d.n + " sualdan " + d.full + " suala düzgün cavab verərək", y, 15, false, NV);
+  mid(d.pc + "% nəticə göstərmişdir.", y + 26, 19, true, NV);
+  D.text(96, 470, d.date, 13, true, NV); D.line(90, 478, 270, 478, 0.8, NV); D.text(96, 494, "Tarix", 10.5, false, PDFC.mute);
+  if (d.by) { var nm = pdfClean(d.by), z = 13; D.text(PW - 270 + 6, 470, nm, z, true, NV); }
+  D.line(PW - 270, 478, PW - 90, 478, 0.8, NV); D.text(PW - 264, 494, "Tarix müəllimi", 10.5, false, PDFC.mute);
+  return pdfBuild(D, "Sertifikat — " + d.nm);
+}
+function certGo() {
+  var s = S.sum, c = certSet(BK), t = new Date();
+  pdfSave("Sertifikat-" + pdfName(S.nm, "sagird") + ".pdf", certPDF({ nm: S.nm, test: S.test.name, n: S.items.length, full: s.full, pc: s.pc, date: p2(t.getDate()) + "." + p2(t.getMonth() + 1) + "." + t.getFullYear(), by: c.nm }));
+  toast("Sertifikat yükləndi");
+}
+
+/* ----- inkişaf qrafiki (şagird və panel) ----- */
+var AY = ["yan", "fev", "mar", "apr", "may", "iyn", "iyl", "avq", "sen", "okt", "noy", "dek"];
+function dshort(t) { var d = new Date(t); return d.getDate() + " " + AY[d.getMonth()]; }
+function progSVG(rows) {   // rows: köhnədən yeniyə
+  var a = rows.slice(-12), n = a.length, W0 = window.innerWidth < 600 ? 350 : 640, H = window.innerWidth < 600 ? 230 : 250, L = 40, R = 18, T = 26, B = 40, pw = W0 - L - R, ph = H - T - B;
+  function X(i) { return n === 1 ? L + pw / 2 : L + 14 + (pw - 28) * i / (n - 1); }
+  function Y(v) { return T + ph * (1 - v / 100); }
+  var s = '<svg class="pgr" viewBox="0 0 ' + W0 + " " + H + '" role="img" aria-label="Nəticələrin dəyişməsi: ' + a.map(function (r) { return (r.pc || 0) + "%"; }).join(", ") + '">', every = W0 < 400 ? Math.ceil(n / 5) : n > 7 ? 2 : 1;
+  [0, 25, 50, 75, 100].forEach(function (v) { s += '<line x1="' + L + '" x2="' + (W0 - R) + '" y1="' + Y(v) + '" y2="' + Y(v) + '" class="gl"/><text x="' + (L - 8) + '" y="' + (Y(v) + 4) + '" class="gt" text-anchor="end">' + v + "</text>"; });
+  if (n > 1) s += '<path class="ga" d="M' + X(0) + " " + Y(0) + a.map(function (r, i) { return "L" + X(i).toFixed(1) + " " + Y(r.pc || 0).toFixed(1); }).join("") + "L" + X(n - 1) + " " + Y(0) + 'Z"/><path class="gp" d="' + a.map(function (r, i) { return (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(r.pc || 0).toFixed(1); }).join("") + '"/>';
+  a.forEach(function (r, i) {
+    var x = X(i).toFixed(1), y = Y(r.pc || 0);
+    s += "<g><title>" + esc((r.tn || "Test") + " · " + fdate(r.t) + " · " + (r.pc || 0) + "%") + '</title><circle cx="' + x + '" cy="' + y.toFixed(1) + '" r="16" fill="transparent"/><circle cx="' + x + '" cy="' + y.toFixed(1) + '" r="5.5" class="gc"/></g>';
+    if (n <= (W0 < 400 ? 6 : 8) || i === n - 1 || i % 2 === (n - 1) % 2) s += '<text x="' + x + '" y="' + (y - 12).toFixed(1) + '" class="gv" text-anchor="middle">' + (r.pc || 0) + "%</text>";
+    if ((n - 1 - i) % every === 0) s += '<text x="' + x + '" y="' + (H - 14) + '" class="gt" text-anchor="middle">' + dshort(r.t) + "</text>";
+  });
+  return s + "</svg>";
+}
+function progPDF(name, em, rows, tp) {   // valideyn üçün bir vərəq
+  var D = pdfDoc({ title: "Şagirdin inkişafı", foot: "Hazırladı: Rüstəmov Kərəm 0515640101" }), a = rows.slice(-12), n = a.length, i, bw, x0 = D.ml + 26, w = D.cw - 26, h = 130, y0, v;
+  D.begin("Şagirdin inkişafı: " + name, (em ? em + " · " : "") + "Tarix: " + fdate(Date.now()));
+  var av = Math.round(rows.reduce(function (s, r) { return s + (r.pc || 0); }, 0) / Math.max(1, rows.length));
+  D.kv([["Yazılan sınaq", String(rows.length)], ["Orta nəticə", av + "%"], ["Birinci nəticə", (rows[0].pc || 0) + "%"], ["Son nəticə", (rows[rows.length - 1].pc || 0) + "%"]]);
+  D.h2("Nəticələr (son " + n + ")"); D.need(h + 34); y0 = D.y + 12;
+  [0, 50, 100].forEach(function (g) { v = y0 + h * (1 - g / 100); D.line(x0, v, x0 + w, v, 0.5, PDFC.grid); D.text(D.ml, v + 3, String(g), 8, false, PDFC.mute); });
+  bw = Math.min(34, w / n * 0.6);
+  for (i = 0; i < n; i++) {
+    var cx = x0 + w * (i + 0.5) / n, p = a[i].pc || 0, bh = Math.max(1, h * p / 100), t = p + "%", d = dshort(a[i].t);
+    D.rect(cx - bw / 2, y0 + h - bh, bw, bh, PDFC.acc); D.text(cx - pdfW(t, 8.5, true) / 2, y0 + h - bh - 4, t, 8.5, true, PDFC.ink); D.text(cx - pdfW(pdfClean(d), 8, false) / 2, y0 + h + 12, pdfClean(d), 8, false, PDFC.mute);
+  }
+  D.y = y0 + h + 28;
+  pdfTable(D, { head: ["Test", "Tarix", "Bal", "Nəticə"], rows: rows.slice().reverse().slice(0, 40).map(function (r) { return [r.tn || "Test", fdate(r.t), fmtN(r.sc || 0) + " / " + fmtN(r.mx || 0), (r.pc || 0) + "%"]; }), fit: 1, expand: 1 });
+  if (tp && tp.length) { D.y += 10; D.h2("Mövzular (zəifdən güclüyə)"); pdfTable(D, { head: ["Mövzu", "Sual sayı", "Düzgün"], rows: tp.map(function (g) { return [g.n, String(g.c), g.pc + "%"]; }), fit: 1, expand: 1 }); }
+  return D.finish("Şagirdin inkişafı — " + name);
+}
+function meKey(r) { return r.em || (r.nm || "").toLocaleLowerCase("az"); }
+var ME = "";
+function meRows() { return getRes().filter(function (r) { return meKey(r); }).sort(function (a, b) { return a.t - b.t; }); }
+function viewMe() {
+  kset(2);
+  var all = meRows(), ks = {}, u = getUser(), h = '<a class="back" href="#/">' + ico("back", 18) + "Ana səhifə</a>" + phead("chart", "Nəticələrim", "Bu cihazda yazdığın sınaqlar və zəif mövzuların.");
+  all.forEach(function (r) { ks[meKey(r)] = r.nm; });
+  var K = Object.keys(ks);
+  if (!K.length) return render(h + '<div class="card empty"><p>Hələ sınaq yazmamısan. Birini yaz, nəticən burada qrafikdə görünəcək.</p><a class="btn primary" href="#/tests">Testlərə keç</a></div>');
+  if (!ks[ME]) ME = ks[u.em] ? u.em : meKey(all[all.length - 1]);
+  if (K.length > 1) h += '<div class="mechips">' + K.map(function (k) { return '<button class="mech' + (k === ME ? " on" : "") + '" data-act="mewho" data-k="' + esc(k) + '">' + esc(ks[k]) + "</button>"; }).join("") + "</div>";
+  var rows = all.filter(function (r) { return meKey(r) === ME; }), av = Math.round(rows.reduce(function (s, r) { return s + (r.pc || 0); }, 0) / rows.length), best = Math.max.apply(null, rows.map(function (r) { return r.pc || 0; })), tp = qdTopics(rows, function (id) { return QI[id]; });
+  h += '<section class="card xcard"><h2>' + esc(ks[ME]) + '</h2><div class="rs-row"><div class="rs"><b>' + rows.length + '</b><span>sınaq</span></div><div class="rs"><b>' + av + '%</b><span>orta</span></div><div class="rs g"><b>' + best + "%</b><span>ən yaxşı</span></div></div>" + progSVG(rows) + "</section>";
+  if (tp.length) h += '<section class="card xcard"><h2>Mövzular üzrə</h2><p class="meta">Ən zəif mövzu yuxarıdadır.</p>' + tpBars(tp) + "</section>";
+  h += '<section class="card xcard"><h2>Bütün sınaqlar</h2><div class="mel">' + rows.slice().reverse().map(function (r) { return '<div><span><b>' + esc(r.tn || "Test") + '</b><span class="meta">' + fdate(r.t, true) + '</span></span><b class="pill ' + (r.pc >= 70 ? "good" : r.pc >= 40 ? "mid" : "badp") + '">' + (r.pc || 0) + "%</b></div>"; }).join("") + "</div></section>" +
+    '<button class="btn primary" data-act="mepdf">' + ico("print", 20) + "Valideyn üçün PDF yüklə</button>";
+  render(h);
+}
+
+/* ----- günün sualı: hər gün üçün hamıda eyni sual ----- */
+function dayNo() { var d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000); }
+function gsPool() {
+  var hid = {}, now = Date.now();
+  BK.tests.forEach(function (t) { if (t.pub === false || accOf(t) === "code" || accOf(t) === "group" || (t.from && t.from > now)) (t.items || []).forEach(function (i) { if (i.q) hid[i.q] = 1; }); });   // bağlı testin sualı açılmasın
+  return BK.qs.filter(function (q) { return q.type === "mc" && !q.multi && !q.sv && !q.arch && !hid[q.id] && !/<img|<table/i.test(q.q + q.opts.map(function (o) { return o.h; }).join("")) && !/Mətn \(/.test(q.q) && plain(q.q).length < 420; });
+}
+function hsh(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+function gsQ() { var a = gsPool(); if (!a.length) return null; a.sort(function (x, y) { return hsh(x.id) - hsh(y.id); }); return a[dayNo() % a.length]; }
+function gsGet() { var g = lsGet("tarix_gsual_v1", null); return g && typeof g === "object" ? g : { d: 0, run: 0 }; }
+function gsHTML() {
+  var q = gsQ(); if (!q) return "";
+  var g = gsGet(), done = g.d === dayNo() && g.id === q.id, run = done ? g.run : g.d === dayNo() - 1 ? g.run : 0;
+  var h = '<section class="card gsq k1" id="gsq"><div class="gsh"><span class="sec-ic">' + ico("zap", 24) + '</span><span><b>Günün sualı</b><span class="meta">' + dshort(Date.now()) + (run > 1 ? " · " + run + " gün ardıcıl" : "") + '</span></span></div><div class="qtx rtc">' + fmtQ(q.q) + '</div><div class="gso">';
+  q.opts.forEach(function (o, i) {
+    var c = done ? (o.k ? " ok" : g.a === i ? " bad" : " dim") : "";
+    h += '<button class="gsa' + c + '" data-act="gsa" data-i="' + i + '"' + (done ? " disabled" : "") + '><i>' + L.charAt(i) + '</i><span class="rtc">' + o.h + "</span></button>";
+  });
+  return h + "</div>" + (done ? '<p class="gsr ' + (q.opts[g.a] && q.opts[g.a].k ? "ok" : "bad") + '"><b>' + (q.opts[g.a] && q.opts[g.a].k ? "Düzdür!" : "Səhvdir.") + "</b> Yeni sual sabah açılacaq.</p>" + izHTML(q) : "") + "</section>";
+}
+function gsPick(i) {
+  var q = gsQ(), g = gsGet(); if (!q || !q.opts[i] || (g.d === dayNo() && g.id === q.id)) return;
+  lsSet("tarix_gsual_v1", { d: dayNo(), id: q.id, a: i, run: g.d === dayNo() ? g.run : g.d === dayNo() - 1 ? (g.run || 0) + 1 : 1 });
+  var e = $("gsq"); if (e) e.outerHTML = gsHTML();
+}
+
+/* ----- həftənin ən yaxşıları (panel hesablayır, müəllim yayımlayır) ----- */
+function topClean(t) {
+  if (!t || typeof t !== "object" || !Array.isArray(t.r) || !(+t.t > 0)) return null;
+  var r = t.r.slice(0, 5).filter(function (x) { return Array.isArray(x) && x[0]; }).map(function (x) { return [String(x[0]).slice(0, 40), clampI(x[1], 0, 100, 0), String(x[2] || "").slice(0, 60)]; });
+  return r.length ? { t: +t.t, w: String(t.w || "").slice(0, 40), r: r } : null;
+}
+function topList(t) { return '<ol class="topl">' + t.r.map(function (x, i) { return '<li class="m' + (i + 1) + '"><i>' + (i + 1) + "</i><span><b>" + esc(x[0]) + '</b><span class="meta">' + esc(x[2]) + "</span></span><b>" + x[1] + "%</b></li>"; }).join("") + "</ol>"; }
+function topHTML() {
+  var t = topClean(BK.settings.top); if (!t || Date.now() - t.t > 14 * 86400000) return "";
+  return '<section class="card topc k3"><div class="gsh"><span class="sec-ic">' + ico("chart", 24) + '</span><span><b>Həftənin ən yaxşıları</b><span class="meta">' + esc(t.w) + "</span></span></div>" + topList(t) + "</section>";
+}
+
+/* ----- xəritə oyunu ----- */
+var MP = { w: "Avropa və Yaxın Şərq", a: "Asiya", z: "Azərbaycan şəhərləri" }, M = null;
+function viewMap(k) {
+  kset(0); M = null;
+  if (!MP[k]) {
+    var b = lsGet("tarix_map_v1", {}) || {}, i = 0, h = '<a class="back" href="#/">' + ico("back", 18) + "Ana səhifə</a>" + phead("eye", "Xəritə oyunu", "Hadisəni oxu, yerini xəritədə tap.");
+    Object.keys(MP).forEach(function (x) { h += '<a class="card sec k' + [2, 1, 3][i++] + '" href="#/map/' + x + '"><span class="sec-ic">' + ico("eye", 26) + '</span><span class="sec-b"><b>' + MP[x] + '</b><span class="meta">' + GEO[x].q.length + " hadisə · bir oyunda 10 sual" + (b[x] != null ? " · ən yaxşı: " + b[x] + "/10" : "") + '</span></span><span class="chev">' + ico("chev", 20) + "</span></a>"; });
+    return render(h);
+  }
+  M = { k: k, L: shuffle(GEO[k].q).slice(0, 10), i: 0, sc: 0, tr: 0, z: 0 }; mapPaint();
+}
+function mapPaint() {
+  var g = GEO[M.k], z = M.k === "z", q = M.L[M.i], s = '<svg viewBox="0 0 1000 ' + g.h + '" class="' + (z ? "mz" : "mw") + '" role="group" aria-label="Xəritə">';
+  g.c.forEach(function (c, i) { s += '<path class="mc" d="' + c[1] + '"' + (z ? "" : ' data-act="mappk" data-n="' + esc(c[0]) + '"') + "/>"; });
+  if (z) {
+    s += '<path class="mlk" d="' + g.lk + '"/><path class="mrv" d="' + g.rv + '"/>';
+    g.p.forEach(function (p) { s += '<g class="mpt" data-act="mappk" data-n="' + esc(p[0]) + '"><circle cx="' + p[1] + '" cy="' + p[2] + '" r="40" fill="transparent"/><circle class="d" cx="' + p[1] + '" cy="' + p[2] + '" r="13"/></g>'; });
+  }
+  render('<div class="mapv"><a class="back" href="#/map">' + ico("back", 18) + 'Xəritələr</a><div class="card mapq"><div class="meta">' + (M.i + 1) + " / " + M.L.length + " · düzgün: " + M.sc + '</div><h1 id="mapt">' + esc(q[1]) + '</h1><p id="mapm" class="meta" aria-live="polite">' + (z ? "Şəhərin nöqtəsinə toxun." : "Ölkəyə toxun.") + '</p></div><div class="mapb" id="mapb">' + s + '<g id="mapl"></g></svg></div><div class="mapf"><button class="btn sm2" data-act="mapz">Böyüt / kiçilt</button><button class="btn primary sm2" id="mapn" data-act="mapn" hidden>Növbəti</button></div></div>');
+  mapZoom();
+}
+function mapZoom() { var b = $("mapb"); if (!b) return; b.classList.toggle("zz", !!M.z); if (M.z) { b.scrollLeft = (b.scrollWidth - b.clientWidth) / 2; b.scrollTop = 0; } }
+function mapEl(n) { return [].filter.call($("mapb").querySelectorAll("[data-n]"), function (e) { return e.getAttribute("data-n") === n; })[0]; }
+function mapLab(n, cls) {
+  var e = mapEl(n), b, x, y; if (!e) return;
+  if (M.k === "z") { var p = GEO.z.p.filter(function (q) { return q[0] === n; })[0]; x = p[1]; y = p[2] - 26; }
+  else { b = e.getBBox(); x = Math.max(90, Math.min(910, b.x + b.width / 2)); y = Math.max(40, Math.min(GEO[M.k].h - 20, b.y + b.height / 2)); if (n === "Rusiya" && M.k === "w") { x = 720; y = 150; } }
+  $("mapl").innerHTML += '<text x="' + x + '" y="' + y + '" class="mpl ' + cls + '" text-anchor="middle">' + esc(n) + "</text>";
+}
+function mapPick(n) {
+  if (!M || M.ok) return;
+  var q = M.L[M.i], e = mapEl(n);
+  if (n === q[0]) { M.ok = 1; if (!M.tr) M.sc++; e.classList.add("ok"); $("mapl").innerHTML = ""; mapLab(n, "ok"); $("mapm").innerHTML = '<b class="tok">Düzdür: ' + esc(n) + "</b>"; }
+  else {
+    M.tr++; e.classList.add("bad"); $("mapl").innerHTML = ""; mapLab(n, "bad");
+    if (M.tr > 1) { M.ok = 1; mapEl(q[0]).classList.add("ok"); mapLab(q[0], "ok"); $("mapm").innerHTML = '<b class="tbad">Düzgün cavab: ' + esc(q[0]) + "</b>"; }
+    else $("mapm").innerHTML = '<b class="tbad">Bura ' + esc(n || "başqa yer") + "</b>. Bir cəhdin də var.";
+  }
+  if (M.ok) { $("mapn").hidden = false; $("mapn").textContent = M.i + 1 < M.L.length ? "Növbəti" : "Nəticə"; $("mapn").focus({ preventScroll: true }); }
+}
+function mapNext() {
+  M.i++; M.tr = 0; M.ok = 0;
+  if (M.i < M.L.length) return mapPaint();
+  var b = lsGet("tarix_map_v1", {}) || {}, k = M.k, sc = M.sc; b[k] = Math.max(b[k] || 0, sc); lsSet("tarix_map_v1", b);
+  render('<div class="res"><h1>Xəritə oyunu</h1><p class="muted">' + MP[k] + "</p>" + ring(sc * 10, sc + " / 10", "ilk cəhddən") + '</div><button class="btn primary" data-act="mapre" data-k="' + k + '">Yenidən oyna</button><a class="btn" href="#/map">Başqa xəritə</a>'); M = null;
+}
+
+/* ----- termin kartları ----- */
+var KD = null, KS = [["az", "Azərbaycan tarixi terminləri"], ["world", "Ümumi tarix terminləri"], ["dt", "Tarixlər: hadisə → il"]];
+function kdSet(k) { return k === "dt" ? BK.events.map(function (e) { return [e[1], yr(e[0])]; }) : TERMS.filter(function (t) { return t[2] === k; }); }
+function viewCards(k) {
+  kset(4); KD = null;
+  var kn = lsGet("tarix_kart_v1", {}) || {};
+  if (!KS.some(function (x) { return x[0] === k; })) {
+    var h = '<a class="back" href="#/">' + ico("back", 18) + "Ana səhifə</a>" + phead("book", "Termin kartları", "Kartı çevir, bildiyini ayır, qalanını təkrar et.");
+    KS.forEach(function (x, i) { var a = kdSet(x[0]), d = a.filter(function (t) { return kn[t[0]]; }).length; if (a.length) h += '<a class="card sec k' + [3, 2, 5][i] + '" href="#/cards/' + x[0] + '"><span class="sec-ic">' + ico("book", 26) + '</span><span class="sec-b"><b>' + x[1] + '</b><span class="meta">' + a.length + " kart · " + d + ' bilinir</span><span class="meter"><i style="width:' + pctOf(d, a.length) + '%"></i></span></span><span class="chev">' + ico("chev", 20) + "</span></a>"; });
+    return render(h);
+  }
+  var all = kdSet(k), L = shuffle(all.filter(function (t) { return !kn[t[0]]; }));
+  KD = { k: k, L: L, n: all.length, t: KS.filter(function (x) { return x[0] === k; })[0][1] }; kdPaint();
+}
+function kdPaint() {
+  var c = KD.L[0], h = '<a class="back" href="#/cards">' + ico("back", 18) + "Kartlar</a>";
+  if (!c) return render(h + '<div class="card empty"><h2>Hamısını bilirsən!</h2><p>' + esc(KD.t) + ": " + KD.n + ' kart.</p><button class="btn primary" data-act="kdre">Yenidən başla</button></div>');
+  render(h + '<p class="meta kdn">' + esc(KD.t) + " · qaldı: " + KD.L.length + " / " + KD.n + '</p><button class="kard" id="kard" data-act="kdf" aria-label="Kartı çevir"><span class="kin"><span class="kf"><b>' + esc(c[0]) + '</b><small>toxun, çevrilsin</small></span><span class="kb"><b>' + esc(c[1]) + '</b></span></span></button><div class="kda" id="kda" hidden><button class="btn" data-act="kdno">Təkrar et</button><button class="btn primary" data-act="kdok">Bilirəm</button></div>');
+}
+function kdGo(ok) { var c = KD.L.shift(); if (ok) { var kn = lsGet("tarix_kart_v1", {}) || {}; kn[c[0]] = 1; lsSet("tarix_kart_v1", kn); } else KD.L.splice(Math.min(KD.L.length, 4), 0, c); kdPaint(); }
+
+/* ----- telefon tətbiqi ----- */
+var APP = { ev: null };
+window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); APP.ev = e; if ($("appc")) $("appc").outerHTML = appHTML(); else if ($("appw")) $("appw").innerHTML = appHTML(); });
+function appStand() { return (window.matchMedia && matchMedia("(display-mode:standalone)").matches) || navigator.standalone === true; }
+function appIOS() { return /iPhone|iPad|iPod/.test(navigator.userAgent); }
+function appHTML() {
+  if (appStand() || lsGet("tarix_appx", 0) || !(APP.ev || appIOS())) return "";
+  return '<section class="card appc" id="appc"><img src="icon-192.png" width="52" height="52" alt=""><span><b>Tarix telefonunda tətbiq kimi</b><span class="meta">' + (APP.ev ? "Ekrana ikona qoyulur, zəif internetdə də açılır." : "Safari-də «Paylaş» → «Ana ekrana əlavə et» seç.") + "</span></span>" + (APP.ev ? '<button class="btn primary sm2" data-act="appgo">Quraşdır</button>' : "") + '<button class="appx" data-act="appx" aria-label="Bağla">' + ico("x", 18) + "</button></section>";
+}
+function swStart() { if ("serviceWorker" in navigator && location.protocol === "https:" && window.top === window) navigator.serviceWorker.register("sw.js").catch(function () {}); }
+
+function extraClick(a, t) {
+  switch (a) {
+    case "cert": if (S && S.sum && certOk()) certGo(); return true;
+    case "mewho": ME = t.getAttribute("data-k"); viewMe(); return true;
+    case "mepdf": { var r = meRows().filter(function (x) { return meKey(x) === ME; }); if (r.length) { pdfSave("Inkisaf-" + pdfName(r[r.length - 1].nm, "sagird") + ".pdf", progPDF(r[r.length - 1].nm, r[r.length - 1].em, r, qdTopics(r, function (id) { return QI[id]; }))); toast("PDF yükləndi"); } return true; }
+    case "gsa": gsPick(+t.getAttribute("data-i")); return true;
+    case "mappk": mapPick(t.getAttribute("data-n")); return true;
+    case "mapn": if (M && M.ok) mapNext(); return true;
+    case "mapz": if (M) { M.z = !M.z; mapZoom(); } return true;
+    case "mapre": viewMap(t.getAttribute("data-k")); return true;
+    case "kdf": t.classList.toggle("fl"); $("kda").hidden = false; return true;
+    case "kdok": if (KD) kdGo(1); return true;
+    case "kdno": if (KD) kdGo(0); return true;
+    case "kdre": { var kn = lsGet("tarix_kart_v1", {}) || {}; kdSet(KD.k).forEach(function (x) { delete kn[x[0]]; }); lsSet("tarix_kart_v1", kn); viewCards(KD.k); return true; }
+    case "appx": lsSet("tarix_appx", 1); if ($("appc")) $("appc").remove(); return true;
+    case "appgo": if (APP.ev) { APP.ev.prompt(); APP.ev = null; if ($("appc")) $("appc").remove(); } return true;
+  }
+  return false;
+}
+
+/* ===== termin kartları: [termin, izah, bölmə] ===== */
+var TERMS = [
+["Tiyul", "Dövlət xidməti müqabilində müvəqqəti və şərti verilən torpaq sahəsi (Səfəvi və xanlıqlar dövrü)", "az"],
+["Soyurqal", "XIV əsrin sonundan yayılan, irsi keçən və vergi toxunulmazlığı olan iri torpaq bağışı", "az"],
+["İqta", "Hərbi və ya dövlət xidmətinə görə verilən şərti torpaq mülkiyyəti", "az"],
+["Mülk", "Alınıb-satıla və miras qala bilən xüsusi torpaq mülkiyyəti", "az"],
+["Divan torpaqları", "Dövlətə məxsus olan torpaqlar", "az"],
+["Xalisə", "Hökmdara və onun ailəsinə məxsus torpaqlar (Səfəvilərdə: xassə)", "az"],
+["Vəqf", "Məscid və digər dini-xeyriyyə müəssisələrinə bağışlanan torpaq və əmlak", "az"],
+["Malcəhət", "Kəndlinin məhsulun bir hissəsi ilə ödədiyi əsas torpaq vergisi", "az"],
+["Cizyə", "Xilafətdə qeyri-müsəlman kişilərdən alınan can vergisi", "az"],
+["Xərac", "Xilafətdə torpaqdan alınan vergi", "az"],
+["Tamğa", "Monqol dövründə sənətkarlıq və ticarətdən alınan vergi", "az"],
+["Rəiyyət", "Torpaqdan istifadəyə görə vergi və mükəlləfiyyət daşıyan kəndlilər", "az"],
+["Rəncbər", "Torpağı olmayan, bəyin təsərrüfatında işləyən kəndli", "az"],
+["Maaf", "Hərbi xidmətə görə vergidən azad edilmiş xanlıq əhalisi", "az"],
+["Bəylərbəyi", "Səfəvi dövlətində bəylərbəyiliyi (vilayəti) idarə edən hakim", "az"],
+["Bəylərbəyilik", "Səfəvi dövlətində iri inzibati ərazi vahidi", "az"],
+["Atabəy", "Səlcuqlularda şahzadənin tərbiyəçisi; sonralar yarımmüstəqil hakim", "az"],
+["Qızılbaşlar", "Səfəvilərin əsas dayağı olan, qırmızı 12 zolaqlı papaq geyən türk tayfaları", "az"],
+["Komendant idarə üsulu", "Çarizmin ləğv etdiyi xanlıqların yerində rus zabitlərinin başçılığı ilə yaratdığı hərbi idarəçilik", "az"],
+["İltizam sistemi", "Dövlət gəlirini toplamaq hüququnun pulla ayrı-ayrı şəxslərə icarəyə verilməsi", "az"],
+["Rəhdar", "Xanlıqlarda malların daşınmasına görə alınan daxili gömrük rüsumu", "az"],
+["Qubernator", "Çar Rusiyasında quberniyaya başçılıq edən məmur", "az"],
+["Milli Şura", "1918-ci il mayın 27-də yaradılan və ertəsi gün müstəqilliyi elan edən ali siyasi orqan", "az"],
+["İstiqlal Bəyannaməsi", "1918-ci il mayın 28-də Tiflisdə qəbul edilən, Azərbaycanın müstəqilliyini elan edən sənəd", "az"],
+["Bakı XKS", "1918-ci ilin aprelində yaranan, S. Şaumyanın başçılıq etdiyi Bakı Xalq Komissarları Soveti", "az"],
+["De-fakto tanınma", "Dövlətin faktiki olaraq tanınması. AXC-ni 1920-ci il yanvarın 11-də Paris konfransında tanıdılar", "az"],
+["Müsadirə", "Əmlakın dövlət tərəfindən əvəzsiz alınması", "az"],
+["Kollektivləşmə", "Fərdi kəndli təsərrüfatlarının kolxozlarda birləşdirilməsi siyasəti", "az"],
+["Qolçomaq", "Sovet dövründə varlı kəndliyə verilən ad; sinif kimi ləğv edilmişdi", "az"],
+["Repressiya", "Dövlətin insanları kütləvi həbs, sürgün və güllələnmə ilə cəzalandırması", "az"],
+["Deportasiya", "Əhalinin yaşadığı yerdən zorla köçürülməsi (məs. 1948–1953-cü illərdə Ermənistandan azərbaycanlılar)", "az"],
+["Məşrutə", "Hökmdarın hakimiyyətini konstitusiya ilə məhdudlaşdıran quruluş", "az"],
+["Əncümən", "Məşrutə inqilabı dövründə xalqın seçdiyi yerli idarə orqanı", "az"],
+["Mücahid", "Məşrutə inqilabında silahlı xalq dəstəsinin üzvü", "az"],
+["Mütləqiyyət", "Bütün hakimiyyətin bir hökmdarın əlində cəmləşdiyi idarə forması", "world"],
+["Respublika", "Dövlət başçısının müəyyən müddətə seçildiyi idarə forması", "world"],
+["Konstitusiyalı monarxiya", "Hökmdarın hakimiyyətinin konstitusiya və parlamentlə məhdudlaşdığı quruluş", "world"],
+["Fironluq", "Qədim Misirdə hökmdarın (fironun) qeyri-məhdud hakimiyyəti", "world"],
+["Ziqqurat", "Qədim Mesopotamiyada pilləli qüllə-məbəd", "world"],
+["Polis", "Qədim Yunanıstanda şəhər-dövlət", "world"],
+["Demokratiya", "“Xalq hakimiyyəti”; Afinada vətəndaşların idarəçilikdə iştirak etdiyi quruluş", "world"],
+["Senat", "Qədim Romada ali dövlət şurası", "world"],
+["Konsul", "Roma respublikasında bir illiyə seçilən iki ali məmurdan hər biri", "world"],
+["Plebeylər", "Qədim Romada azad, lakin əvvəllər siyasi hüquqları məhdud olan əhali", "world"],
+["Xilafət", "Xəlifənin başçılıq etdiyi müsəlman dövləti", "world"],
+["Vassal", "Senyordan torpaq alıb ona xidmət etməyə borclu olan feodal", "world"],
+["Səlib yürüşləri", "XI–XIII əsrlərdə Avropa feodallarının Şərqə hərbi yürüşləri", "world"],
+["Yeniçəri", "Osmanlı dövlətində sultana tabe olan daimi piyada ordusu", "world"],
+["Tənzimat", "1839-cu ildən Osmanlıda keçirilən islahatlar dövrü", "world"],
+["Kapitulyasiya", "1) təslim olma; 2) Osmanlıda xarici tacirlərə verilən imtiyazlar", "world"],
+["Manufaktura", "Əl əməyinə və iş bölgüsünə əsaslanan iri istehsal müəssisəsi", "world"],
+["Sənaye çevrilişi", "Əl əməyindən maşınlı istehsala, manufakturadan fabrikə keçid", "world"],
+["Protektorat", "Dövlətin xarici siyasətini daha güclü dövlətin idarə etdiyi asılılıq forması", "world"],
+["Dominion", "Britaniya imperiyasında daxili işlərində müstəqil olan ölkə (ilk: Kanada, 1867)", "world"],
+["Metropoliya", "Müstəmləkələri olan dövlət", "world"],
+["Syoqun", "Yaponiyada 1867-ci ilə qədər ölkəni faktiki idarə edən hərbi hakim", "world"],
+["Antanta", "İngiltərə, Fransa və Rusiyanın hərbi-siyasi ittifaqı (1907-ci ildə tam formalaşıb)", "world"],
+["Üçlər İttifaqı", "Almaniya, Avstriya-Macarıstan və İtaliyanın 1882-ci ildə yaranan hərbi bloku", "world"],
+["Separat sülh", "Müttəfiqlərdən ayrıca, təkbaşına bağlanan sülh (məs. Brest-Litovsk, 1918)", "world"],
+["Təzminat", "Məğlub dövlətin qalib tərəfə ödədiyi pul (kontribusiya)", "world"],
+["Anneksiya", "Başqa dövlətin ərazisinin zorla birləşdirilməsi", "world"],
+["Anşlüs", "1938-ci ildə Avstriyanın Almaniyaya birləşdirilməsi", "world"],
+["Faşizm", "1922-ci ildə İtaliyada hakimiyyətə gələn, diktaturaya əsaslanan siyasi cərəyan", "world"],
+["Totalitar rejim", "Dövlətin cəmiyyətin bütün sahələrinə tam nəzarət etdiyi rejim", "world"],
+["Yeni xətt", "F. Ruzveltin 1933-cü ildən böhrana qarşı ABŞ-da apardığı islahatlar", "world"],
+["Soyuq müharibə", "1940-cı illərin sonundan 1991-ci ilə qədər ABŞ və SSRİ bloklarının qarşıdurması", "world"]
+];
+
 /* ===== 5. MÜƏLLİM PANELİ: çərçivə, panel səhifəsi, sual bankı ===== */
 var PA = {}, PI = {}, PC = {}, ED = null;
 var PF = { t: "", q: "", cat: "", type: "", lv: "", lvb: "", st: "act", sort: "new", compact: false, n: 20, open: false };
 var SC = {};
-var PSIDE = [["", "home", "Panel"], ["bank", "bank", "Sual bankı"], ["tests", "file", "Testlər"], ["cats", "folder", "Kateqoriyalar"], ["results", "chart", "Nəticələr"], ["settings", "gear", "Yayımla və ayarlar"]];
+var PSIDE = [["", "home", "Panel"], ["bank", "bank", "Sual bankı"], ["tests", "file", "Testlər"], ["cats", "folder", "Kateqoriyalar"], ["results", "chart", "Nəticələr"], ["students", "users", "Şagirdlər"], ["settings", "gear", "Yayımla və ayarlar"]];
 
 function pset(h) { $("pmain").innerHTML = h; }
 function pHead(title, actions, back) {
@@ -3311,6 +3723,7 @@ function goPanel(parts) {
   else if (a === "test") pTestEditor(b === "new" ? null : b);
   else if (a === "cats") pCats();
   else if (a === "results") pRes(b ? decodeURIComponent(b) : "", (parts[2] || "").split("?")[0]);
+  else if (a === "students") pStud((location.hash.split("?")[0].split("/")[3]) || "");
   else if (a === "settings") pSettings();
   else pHome();
 }
@@ -3571,7 +3984,9 @@ function pEditor(id, qp) {
     '<section class="step"><h3><i class="sn">3</i>Sualı yazın</h3><p class="hint">Yalnız sualı yazın, cavab variantlarını yox. Cədvəl, şəkil, xəritə və qrafik əlavə edə bilərsiniz.</p><div id="rq"></div></section>' +
     '<section class="step"><h3><i class="sn">4</i><span id="s3t"></span></h3><p class="hint" id="s3h"></p><div id="s3"></div></section>' +
     '<section class="step"><h3><i class="sn">5</i>Bal parametrləri</h3><div id="s6"></div></section>' +
-    '<section class="step"><h3><i class="sn">6</i>Rəy bildir <small>isteğe bağlı</small></h3><label class="fl ok">Düzgün cavab verildikdə</label><div id="rfo"></div><label class="fl bad">Səhv cavab verildikdə</label><div id="rfb"></div></section></div>' +
+    '<section class="step"><h3><i class="sn">6</i>Rəy bildir <small>isteğe bağlı</small></h3><label class="fl ok">Düzgün cavab verildikdə</label><div id="rfo"></div><label class="fl bad">Səhv cavab verildikdə</label><div id="rfb"></div></section>' +
+    '<section class="step"><h3><i class="sn">7</i>Mövzu və izah <small>isteğe bağlı</small></h3><label class="fl" for="etp">Mövzu</label><input class="pin" id="etp" list="etpl" maxlength="80" value="' + esc(tpOf(d)) + '" placeholder="Məs.: Azərbaycan Xalq Cümhuriyyəti"><datalist id="etpl">' + tpAll().map(function (x) { return '<option value="' + esc(x) + '">'; }).join("") + '</datalist><p class="hint">Sınağın sonunda şagird hər mövzu üzrə faizini, sən isə sinfin zəif mövzularını görürsən.</p>' +
+    '<label class="fl" for="eiz">Cavabın izahı</label><textarea class="pin" id="eiz" rows="3" maxlength="600" placeholder="Niyə məhz bu cavab düzgündür? 1–2 cümlə.">' + esc(izOf(d)) + '</textarea></section></div>' +
     '<div id="eprev" class="eprev" hidden></div>' +
     '<div class="ebar"><button class="pbtn primary big" data-p="esave">' + ico("save", 18) + "Yadda saxla</button>" + (src ? "" : '<button class="pbtn" data-p="esave2">Saxla və yeni sual</button>') +
     '<label class="tgl"><input type="checkbox" data-p="eprev"><span class="tk"></span>Önizləmə</label><span class="pspace"></span><button class="pbtn" data-p="ecancel">Ləğv et</button></div>');
@@ -3584,6 +3999,7 @@ function pEditor(id, qp) {
 function syncDraft() {
   var d = ED.d, R = ED.r;
   d.q = R.q.get(); d.fbOk = R.fo.get(); d.fbBad = R.fb.get();
+  if ($("etp")) { d.tp = $("etp").value.replace(/\s+/g, " ").trim(); d.iz = $("eiz").value.trim(); }
   if (d.type === "mc") R.o.forEach(function (r, i) { if (d.opts[i]) d.opts[i].h = r.get(); });
   if (d.type === "order") R.it.forEach(function (r, i) { if (i < d.items.length) d.items[i] = r.get(); });
   if (d.type === "match") R.pl.forEach(function (r, i) { if (d.pairs[i]) d.pairs[i].l = r.get(); });
@@ -3737,6 +4153,7 @@ function refreshPreview() {
 /* yoxla və yadda saxla */
 function finalizeQ(d) {
   var err = [], q = { id: d.id, type: d.type, q: cleanHTML(d.q), rnd: d.type === "mc" ? !!d.rnd : false, fbOk: cleanHTML(d.fbOk), fbBad: cleanHTML(d.fbBad), cat: d.cat, pts: 1, added: d.added, mod: d.mod, arch: d.arch ? 1 : 0 };
+  xCopy(d, q);
   if (!hasContent(q.q)) err.push("Sualın mətnini yazın.");
   var sv = d.type === "mc" && !!d.sv;
   if (d.type === "mc") {
@@ -4360,7 +4777,7 @@ function pSettings() {
   pset(pHead("Yayımla və ayarlar") + pubCard() + cloudCard() +
     '<div class="pcard"><h3>Sayt ünvanı və başlıq</h3><label class="fl">Saytın ünvanı</label><input class="pin" data-p="sset" data-k="site" value="' + esc(s.site || "") + '" placeholder="' + esc(hereBase() || "https://adiniz.github.io/sayt-adi/") + '" inputmode="url" autocomplete="off"><div id="sitehint">' + siteHint() + '</div>' +
     '<label class="fl">Şagird səhifəsinin başlığı</label><input class="pin" data-p="sset" data-k="heading" value="' + esc(s.heading || "") + '" placeholder="Mövzu testləri" maxlength="80"></div>' +
-    promoCard() +
+    promoCard() + certCard() +
     '<div class="pcard"><h3>Ehtiyat nüsxə</h3><p>Bütün sual, test və kateqoriyalarınızı bir faylda saxlayın. Brauzerin yaddaşı silinərsə, bu fayldan bərpa edə bilərsiniz.</p><div class="qa2"><button class="pbtn" data-p="bkdl">' + ico("download", 18) + 'Ehtiyat nüsxəni yüklə</button><label class="pbtn">' + ico("upload", 18) + 'Fayldan bərpa et<input type="file" accept=".json,.js,application/json,text/javascript" data-p="impfile" hidden></label></div>' +
     '<p class="hint">Bərpa üçün ehtiyat nüsxə (.json) və ya əvvəl yüklədiyiniz <b>data.js</b> faylı da uyğundur.</p></div>' +
     '<div class="pcard"><h3>Sual paketi əlavə et</h3><p>Hazır sual paketini (.json) <b>mövcud suallara toxunmadan</b> banka əlavə edir. Heç bir sual silinmir. Paket köhnə sualları arxivə köçürməyi də təklif edə bilər — bunu əvvəlcə sizdən soruşacaq.</p><div class="qa2"><label class="pbtn primary">' + ico("upload", 18) + 'Paket faylını seç<input type="file" accept=".json,application/json" data-p="pkfile" hidden></label></div></div>' +
@@ -4413,6 +4830,7 @@ function sanQ(q, def) {
   if (!q || typeof q !== "object" || !TYPES[q.type]) return null;
   var sv = q.type === "mc" && !!q.sv, pt = num(q.pts, 1), o = { id: String(q.id || uid("q")).slice(0, 60), type: q.type, q: cleanHTML(q.q), fbOk: cleanHTML(q.fbOk), fbBad: cleanHTML(q.fbBad), cat: String(q.cat || def), pts: sv ? 0 : pt > 0 ? pt : 1, added: +q.added || Date.now(), mod: +q.mod || 0, arch: q.arch ? 1 : 0, rnd: false };
   if (!hasContent(o.q)) return null;
+  xCopy(q, o);
   if (lvOf(q)) o.lv = lvOf(q);
   if (q.type === "mc") {
     if (!Array.isArray(q.opts)) return null;
@@ -4485,7 +4903,7 @@ function sanitizeBank(b) {
       if (n) o.adj[String(rid).slice(0, 60)] = z;
     });
   }
-  if (b.settings && typeof b.settings === "object") { o.settings.heading = String(b.settings.heading || "").slice(0, 80); o.settings.site = String(b.settings.site || "").slice(0, 200); if (gsOk(b.settings.cloud)) o.settings.cloud = b.settings.cloud; if (b.settings.promo) o.settings.promo = prClean(b.settings.promo); }
+  if (b.settings && typeof b.settings === "object") { o.settings.heading = String(b.settings.heading || "").slice(0, 80); o.settings.site = String(b.settings.site || "").slice(0, 200); if (gsOk(b.settings.cloud)) o.settings.cloud = b.settings.cloud; if (b.settings.promo) o.settings.promo = prClean(b.settings.promo); var tpw = topClean(b.settings.top); if (tpw) o.settings.top = tpw; if (b.settings.cert) o.settings.cert = certSet(b); }
   return o;
 }
 PC.impfile = function (t) {
@@ -4880,7 +5298,7 @@ function cloudFetchResults(force, tid) {
       CR.st = "ok"; CR.msg = ""; if (tid) CR.dt[tid] = Date.now();
     } else { CR.st = "err"; CR.msg = cerrText(r); }
     resInv();
-    if (inRes()) resRefresh();
+    if (inRes()) resRefresh(); else if (inStud()) stRefresh();
   });
 }
 function resAll() {
@@ -5814,6 +6232,7 @@ function rStats(t, g) {
   qs.forEach(function (z) { (z.pc >= 70 ? easy : z.pc >= 40 ? mid : hard).push(z.x.lb); });
   if (qs.length) h += '<div class="pcard rwide"><h3>' + ico("chart", 20) + "Suallar üzrə orta nəticə</h3>" + rBars(qs.map(function (z) { return { lb: z.x.lb.replace("S", ""), top: z.pc + "%", v: z.pc, cls: z.pc >= 70 ? "easy" : z.pc >= 40 ? "mid" : "hard", tip: z.x.lb + ": " + z.pc + "% (" + z.c + " cavab)" }; }), { max: 100, label: "Suallar üzrə orta nəticə" }) +
     '<ul class="rleg"><li><i class="easy"></i><b>Asan</b> (70% və yuxarı): ' + (easy.join(", ") || "—") + '</li><li><i class="mid"></i><b>Orta</b> (40–69%): ' + (mid.join(", ") || "—") + '</li><li><i class="hard"></i><b>Çətin</b> (40%-dən aşağı): ' + (hard.join(", ") || "—") + "</li></ul></div>";
+  h += weakCard(qs);
   var dq = dqs.filter(function (z) { return z.x.id === RS.dq; })[0] || dqs[0], di = dqs.indexOf(dq);
   h += '<div class="pcard rwide"><h3>' + ico("list", 20) + "Cavabların bölgüsü</h3>" +
     '<div class="rpick"><label class="inl"><select class="psel rqsel" data-p="rdq" aria-label="Sual">' + dqs.map(function (z) { return '<option value="' + esc(z.x.id) + '"' + (z === dq ? " selected" : "") + ">" + esc(z.x.lb + ". " + qSnip(z.x.q, 70)) + "</option>"; }).join("") + "</select></label>" +
@@ -5939,6 +6358,83 @@ PA.cdelun = function () {
   }, true);
 };
 
+/* ===== 7f. MÜƏLLİM PANELİ: şagirdlər (inkişaf), həftənin ən yaxşıları, zəif mövzular, sertifikat ayarı ===== */
+var ST = { f: "", key: "" };
+function inStud() { return /^#\/panel\/students/.test(location.hash); }
+function xCopy(a, b) { if (a.tp != null) b.tp = String(a.tp).replace(/\s+/g, " ").trim().slice(0, 80); if (a.iz != null) b.iz = String(a.iz).trim().slice(0, 600); return b; }
+function tpAll() { var m = {}, o = TOPL.slice(); o.forEach(function (x) { m[x] = 1; }); W.qs.forEach(function (q) { if (q.tp && !m[q.tp]) { m[q.tp] = 1; o.push(q.tp); } }); return o; }
+function stAll() {
+  var m = {};
+  resC().forEach(function (r) { var k = meKey(r); if (!k) return; var s = m[k] || (m[k] = { k: k, nm: r.nm, em: r.em || "", rows: [] }); s.rows.push(r); });
+  return Object.keys(m).map(function (k) { var s = m[k]; s.rows.sort(function (a, b) { return a.t - b.t; }); s.av = rAvg(s.rows); s.last = s.rows[s.rows.length - 1]; s.d = s.rows.length > 1 ? (s.last.pc || 0) - (s.rows[s.rows.length - 2].pc || 0) : null; return s; });
+}
+function shortNm(n) { var p = String(n || "").trim().split(/\s+/); return p[0] + (p[1] ? " " + p[1].charAt(0).toLocaleUpperCase("az") + "." : ""); }
+function weekTop() {
+  var e = Date.now(), from = e - 7 * 86400000, L = [];
+  stAll().forEach(function (s) {
+    var b = null; s.rows.forEach(function (r) { if (r.t >= from && !r.pend && (r.n == null || r.n >= 10) && (!b || (r.pc || 0) > (b.pc || 0))) b = r; });
+    if (b && b.pc > 0) L.push([shortNm(s.nm), b.pc, b.tn || "Test", b.t]);
+  });
+  L.sort(function (a, b) { return b[1] - a[1] || a[3] - b[3]; });
+  return L.length ? { t: e, w: dshort(from) + " – " + dshort(e), r: L.slice(0, 5).map(function (x) { return x.slice(0, 3); }) } : null;
+}
+function pStud(key) { ST.key = key ? decodeURIComponent(key) : ""; resInv(); stPaint(); if (cloudOn()) cloudFetchResults(false, stNeed()); }
+function stNeed() {   // bir şagirdin mövzuları üçün sınaqların təfərrüatı bir-bir yüklənir
+  if (!ST.key || CR.st === "err") return "";
+  var s = stAll().filter(function (x) { return x.k === ST.key; })[0], id = "";
+  if (s) s.rows.forEach(function (r) { if (!id && !r.qd && r.tid && !CR.dt[r.tid]) id = r.tid; });
+  return id;
+}
+function stRefresh() { var a = document.activeElement; if (a && a.id === "stf") stList(); else stPaint(); var n = stNeed(); if (n) cloudFetchResults(false, n); }
+function stPaint() {
+  if (ST.key) return stOne();
+  var t = weekTop(), cur = topClean(W.settings.top), h = pHead("Şagirdlər", cloudOn() ? '<button class="pbtn" data-p="strf">' + ico("refresh", 18) + "Yenilə</button>" : "") + resInfo();
+  h += '<div class="pcard"><h3>' + ico("chart", 20) + " Həftənin ən yaxşıları</h3><p>Son 7 gündə ən yüksək nəticə göstərən 5 şagird. Saytda yalnız ad və soyadın ilk hərfi görünür.</p>" +
+    (t ? topList(t) : '<p class="meta">Son 7 gündə nəticə yoxdur.</p>') + '<div class="qa2">' + (t ? '<button class="pbtn primary" data-p="topset">Saytda göstər</button>' : "") + (cur ? '<button class="pbtn" data-p="topoff">Saytdan götür</button>' : "") + "</div>" +
+    (cur ? '<p class="hint">Saytdakı siyahı: ' + esc(cur.w) + ". 14 gündən sonra özü gizlənir.</p>" : "") + '<p class="hint">Şagirdlərə «Yayımla» basandan sonra görünür.</p></div>';
+  h += '<div class="pcard"><h3>' + ico("users", 20) + ' Şagirdin inkişafı</h3><input class="pin" id="stf" data-p="stf" value="' + esc(ST.f) + '" placeholder="Ad və ya Gmail ilə axtar" aria-label="Şagird axtar"><div id="stl"></div></div>';
+  pset(h); stList();
+}
+function stList() {
+  var e = $("stl"); if (!e) return;
+  var f = ST.f.trim().toLocaleLowerCase("az"), a = stAll().filter(function (s) { return !f || (s.nm + " " + s.em).toLocaleLowerCase("az").indexOf(f) >= 0; }).sort(function (x, y) { return x.nm.localeCompare(y.nm, "az"); });
+  e.innerHTML = a.length ? '<div class="stw">' + a.slice(0, 300).map(function (s) {
+    return '<a href="#/panel/students/' + encodeURIComponent(s.k) + '"><span class="stn"><b>' + esc(s.nm) + '</b><span class="meta">' + esc(s.em || "Gmail yoxdur") + " · " + s.rows.length + ' sınaq</span></span><span class="stv"><b>' + s.av + '%</b><small>orta</small></span><span class="stv"><b>' + (s.last.pc || 0) + "%</b><small>son</small></span>" +
+      '<span class="std ' + (s.d == null || !s.d ? "" : s.d > 0 ? "up" : "dn") + '">' + (s.d == null ? "—" : s.d > 0 ? "▲ " + s.d : s.d < 0 ? "▼ " + -s.d : "0") + "</span></a>";
+  }).join("") + "</div>" : '<p class="meta" style="margin-top:14px">' + (f ? "Tapılmadı." : "Hələ nəticə yoxdur.") + "</p>";
+}
+function stFind() { return stAll().filter(function (x) { return x.k === ST.key; })[0]; }
+function stOne() {
+  var s = stFind(), bk = ["#/panel/students", "Şagirdlər"];
+  if (!s) return pset(pHead("Şagird", "", bk) + '<div class="pempty"><p>' + (CR.st === "load" ? "Nəticələr yüklənir…" : "Bu şagirdin nəticəsi tapılmadı.") + "</p></div>");
+  var tp = qdTopics(s.rows, qById), h = pHead(esc(s.nm), '<button class="pbtn primary" data-p="stpdf">' + ico("download", 18) + "Valideyn üçün PDF</button>", bk) + (s.em ? '<p class="meta" style="margin:-6px 0 14px">' + esc(s.em) + "</p>" : "");
+  h += '<div class="pcard"><h3>İnkişaf qrafiki</h3><p class="meta">' + s.rows.length + " sınaq · orta " + s.av + "%" + (s.rows.length > 12 ? " · son 12 nəticə göstərilir" : "") + "</p>" + progSVG(s.rows) + "</div>";
+  h += '<div class="pcard"><h3>Mövzular üzrə</h3>' + (tp.length ? '<p class="meta">Ən zəif mövzu yuxarıdadır.</p>' + tpBars(tp) : '<p class="meta">' + (CR.st === "load" ? "Yüklənir…" : "Bu nəticələrin sual-sual təfərrüatı yoxdur.") + "</p>") + "</div>";
+  h += '<div class="pcard"><h3>Bütün sınaqlar</h3><div class="stw">' + s.rows.slice().reverse().map(function (r) { return '<a href="#/panel/results/' + encodeURIComponent(r.tid || "_") + "/sheet?r=" + encodeURIComponent(r.id) + '"><span class="stn"><b>' + esc(r.tn || "Test") + '</b><span class="meta">' + fdate(r.t, true) + '</span></span><span class="stv"><b>' + (r.pc || 0) + "%</b><small>" + fmtN(r.sc || 0) + " / " + fmtN(r.mx || 0) + "</small></span></a>"; }).join("") + "</div></div>";
+  pset(h);
+}
+PI.stf = function (t) { ST.f = t.value; stList(); };
+PA.strf = function () { CR.at = 0; resInv(); cloudFetchResults(true, stNeed()); stPaint(); };
+PA.stpdf = function () { var s = stFind(); if (!s) return; pdfSave("Inkisaf-" + pdfName(s.nm, "sagird") + ".pdf", progPDF(s.nm, s.em, s.rows, qdTopics(s.rows, qById))); toast("PDF yükləndi"); };
+PA.topset = function () { var t = weekTop(); if (!t) return; W.settings.top = t; wSave(); stPaint(); toast("Əlavə olundu. İndi «Yayımla» basın"); };
+PA.topoff = function () { delete W.settings.top; wSave(); stPaint(); toast("Götürüldü. İndi «Yayımla» basın"); };
+
+function weakCard(qs) {
+  var L = []; qs.forEach(function (z) { if (z.x.q) L.push([tpOf(z.x.q), z.pc / 100, z.c]); });
+  var g = tpGroup(L); if (!g.length) return "";
+  return '<div class="pcard rwide"><h3>' + ico("warn", 20) + 'Sinfin mövzuları (zəifdən güclüyə)</h3><p class="meta">Yuxarıdakı mövzuları təkrar izah etməyə dəyər.</p>' + tpBars(g, "cavab") + "</div>";
+}
+function certCard() {
+  var c = certSet(W);
+  return '<div class="pcard" id="certcard"><h3>Sertifikat</h3><p>Sınaqda yüksək nəticə göstərən şagird sonda adı yazılmış PDF sertifikat yükləyə bilir.</p><label class="ck"><input type="checkbox" data-p="certon"' + (c.off ? "" : " checked") + '> Sertifikat verilsin</label>' +
+    '<label class="fl" for="certm">Ən az neçə faiz</label><input class="pin" id="certm" type="number" min="1" max="100" data-p="cert" data-k="min" value="' + c.min + '" style="max-width:120px"><label class="fl" for="certn">Müəllimin adı (sertifikatda)</label><input class="pin" id="certn" data-p="cert" data-k="nm" value="' + esc(c.nm) + '" maxlength="60">' +
+    '<div class="qa2" style="margin-top:12px"><button class="pbtn" data-p="certt">' + ico("eye", 18) + 'Nümunəni yüklə</button></div><p class="hint">Dəyişiklik şagirdlərə «Yayımla» basandan sonra keçir.</p></div>';
+}
+function certPut(k, v) { var c = certSet(W); c[k] = v; W.settings.cert = certSet({ settings: { cert: c } }); wSave(); }
+PC.certon = function (t) { certPut("off", t.checked ? 0 : 1); };
+PC.cert = function (t) { certPut(t.getAttribute("data-k"), t.value); if (t.getAttribute("data-k") === "min") t.value = certSet(W).min; };
+PA.certt = function () { var d = new Date(), c = certSet(W); pdfSave("Sertifikat-numune.pdf", certPDF({ nm: "Nümunə Şagird", test: "Sınaq 1", n: 50, full: 46, pc: 92, date: p2(d.getDate()) + "." + p2(d.getMonth() + 1) + "." + d.getFullYear(), by: c.nm })); };
+
 /* ===== 8. YÖNLƏNDİRMƏ və BAŞLATMA ===== */
 var inPanel = false;
 function go() {
@@ -5947,7 +6443,7 @@ function go() {
     if (!confirm("Dəyişikliklər saxlanılmayıb. Çıxmaq istəyirsiniz?")) { ED.stay = 1; location.hash = ED.hash; return; }
   }
   if (ED && location.hash !== ED.hash) ED = null;
-  clearTimer(); S = null; G = null; root = app; kset(null);
+  clearTimer(); S = null; G = null; M = null; root = app; kset(null);
   if ($("modal") && !$("modal").hidden) { $("modal").hidden = true; $("modal").innerHTML = ""; }
   var p = location.hash.replace(/^#\/?/, "").split("/"), a = p[0] || "", b = p[1] || "";
   if (a === "panel") { inPanel = true; return goPanel(p.slice(1)); }
@@ -5963,6 +6459,9 @@ function go() {
   if (a === "t" && b) { setNav("tests"); return viewTestIntro(b); }
   if (a === "mistakes") { setNav("mist"); return viewMistakes(); }
   if (a === "timeline") { setNav("time"); return viewTimeline(); }
+  if (a === "me") { setNav("home"); return viewMe(); }
+  if (a === "map") { setNav("home"); return viewMap(b); }
+  if (a === "cards") { setNav("home"); return viewCards(b); }
   if (a === "game1" || a === "game2") { setNav("time"); return gameIntro(a); }
   setNav("home"); viewHome();
 }
@@ -5971,7 +6470,7 @@ function studentClick(e) {
   var t = e.target.closest("[data-act]");
   if (!t) return;
   var a = t.getAttribute("data-act");
-  if (prClick(a, t)) return;
+  if (prClick(a, t) || extraClick(a, t)) return;
   if (S && S.items && quizClick(a, t)) return;
   switch (a) {
     case "startm": startMist(); break;
@@ -6031,8 +6530,7 @@ document.addEventListener("keydown", function (e) {
 });
 bindPanel();
 window.addEventListener("hashchange", go);
-pubStart();
-go();
+pubCache(function () { pubStart(); go(); swStart(); });
 window.addEventListener("online", function () { if (cloudUrl()) flushOutbox(); if (PUB.st === "fail") pubFetch(); });
 /* səhifə uzun müddət açıq qalıbsa, geri qayıdanda yenilik yoxlanılır */
 document.addEventListener("visibilitychange", function () { if (!document.hidden && PUB.st !== "load" && Date.now() - PUB.at > 300000) pubFetch(); });
