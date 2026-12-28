@@ -1506,9 +1506,15 @@ body:has(.qcard) .bgfx *{animation-play-state:paused}
 .ath{display:flex;align-items:center;gap:10px;text-align:center}.ath>div{flex:1;min-width:0}.ath h1{font-size:24px;margin:0}.ath p{min-height:0}.ibtn2{flex:none;width:48px;height:48px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--aci);cursor:pointer;display:grid;place-items:center}
 .ate{position:relative;display:flex;gap:7px;overflow-x:auto;padding:2px 0 8px;margin:0 0 8px}.ate button{flex:none;min-height:42px;padding:6px 14px;border:1.5px solid var(--line);border-radius:21px;background:#fff;color:var(--ink);font:inherit;font-weight:600;cursor:pointer}.ate .on{background:var(--acb);border-color:var(--acb);color:#fff}
 .atn{display:flex;align-items:center;gap:10px;min-height:46px;padding:8px 14px;margin:0 0 10px;border-radius:12px;background:#fff;border:1px solid var(--line)}.atn i{width:22px;height:22px;border-radius:6px;border:1px solid #8a7a62}.atn b{font-size:18px}.atn span{color:var(--muted)}
-.atb{height:min(64vh,620px);touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}.atb svg{width:100%;height:100%}.atb path{stroke:#7a6a55;stroke-width:1;vector-effect:non-scaling-stroke}.atb path.on{stroke:#14213a;stroke-width:3}
+.atb{height:min(64vh,620px);touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}.atb svg{width:100%;height:100%}.atb{background:#d1dbdd!important;border-color:#8c99a3!important}.atb path{vector-effect:non-scaling-stroke;stroke-linejoin:round}#atf path{stroke-width:1}#atf .ol{stroke:#111;stroke-width:.9}#atf path.on{fill:#ffe600!important}#ata path{fill:none;stroke:#111;stroke-width:.9}.atb .sea{fill:#fff;stroke:#111;stroke-width:.8}
 .atb text{fill:#1d1a14;font-weight:700;paint-order:stroke;stroke:rgba(255,255,255,.85);stroke-linejoin:round;pointer-events:none}
 .atz{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.atw{position:relative}.atpm{position:absolute;right:10px;top:10px;display:grid;gap:8px}.atpm button{width:46px;height:46px;border:1.5px solid #a9c8dc;border-radius:12px;background:#fff;color:#14213a;font:700 24px/1 inherit;font-size:24px;cursor:pointer}.atf{line-height:1.5}
+
+.atab{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}.atab button{min-height:48px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}.atab .on{background:var(--acb);border-color:var(--acb);color:#fff}
+.aty{display:flex;align-items:center;gap:12px;margin:0 0 12px;padding:8px 14px 8px 8px;border-radius:14px;background:#fff;border:1px solid var(--line)}.aty input{flex:1;min-width:0;height:36px;accent-color:var(--acb);cursor:pointer}.atpl{flex:none;width:48px;height:48px;border:0;border-radius:12px;background:var(--acb);color:#fff;display:grid;place-items:center;cursor:pointer}
+.atmd{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.atlg{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 0;padding:10px 14px;border-radius:12px;background:#fff}.atlg span{display:inline-flex;align-items:center;gap:8px}.atlg i{width:18px;height:18px;border-radius:4px;border:1px solid #111}
+#ats{line-height:1.4}
+@media(min-width:1000px){.atv .atw{width:min(1240px,94vw);margin-left:calc(50% - min(620px,47vw))}.atb{height:min(74vh,760px)}}
 
 </style>
 </head>
@@ -3101,7 +3107,7 @@ function viewHome() {
     '<a class="card tile k3" href="#/mistakes"><span class="sec-ic">' + ico("repeat", 22) + '</span><span><b>Səhvlərim</b><span class="meta">' + m + " sual</span></span></a>" +
     '<a class="card tile k5" href="#/timeline"><span class="sec-ic">' + ico("clock", 22) + '</span><span><b>Xronologiya</b><span class="meta">lent və oyunlar</span></span></a>' +
     '<a class="card tile k0" href="#/map"><span class="sec-ic">' + ico("eye", 22) + '</span><span><b>Xəritə oyunu</b><span class="meta">hadisəni xəritədə tap</span></span></a>' +
-    '<a class="card tile k1" href="#/atlas"><span class="sec-ic">' + ico("clock", 22) + '</span><span><b>Tarixi xəritələr</b><span class="meta">e.ə. 500-dən bu günə</span></span></a>' +
+    '<a class="card tile k1" href="#/atlas"><span class="sec-ic">' + ico("clock", 22) + '</span><span><b>Tarixi xəritələr</b><span class="meta">e.ə. 500 – 2025, il-il</span></span></a>' +
     '<a class="card tile k4" href="#/cards"><span class="sec-ic">' + ico("book", 22) + '</span><span><b>Termin kartları</b><span class="meta">' + TERMS.length + ' termin və tarixlər</span></span></a>' +
     '<a class="card tile k2" href="#/me"><span class="sec-ic">' + ico("chart", 22) + '</span><span><b>Nəticələrim</b><span class="meta">inkişaf qrafiki</span></span></a></div>';
   if (lsGet("tarix_teacher", 0)) h += '<p class="foot"><a href="#/panel">Müəllim paneli</a></p>';
@@ -3744,69 +3750,111 @@ var TERMS = [
 ];
 
 /* ===== 4d. TARİXİ XƏRİTƏLƏR: dövr seçilir, dövlətə toxunanda adı çıxır (məlumat atlas.js faylındadır) ===== */
-var AT = { i: 17, v: null, sel: "", ld: 0 };
-var ATV = [["eu", "Avropa"], ["qa", "Qafqaz və Yaxın Şərq"], ["as_", "Asiya"], ["am", "Amerika"], ["wo", "Dünya"]];
-var ATP = ["#e9b872", "#9cc5a1", "#d9a5b3", "#a9b8e0", "#e3d27a", "#c0a6d9", "#8fc7c9", "#e8a48c", "#b7cf86", "#cdb79a", "#93b6d8", "#dcb0d8"];
-var ATC = { "Osmanlı imperiyası": "#7fb685", "Rusiya imperiyası": "#b9a2d6", "SSRİ": "#e08a80", "Sovet Rusiyası": "#e08a80", "Böyük Britaniya": "#eaa3ab", "Fransa": "#8fb3e6", "Səfəvi dövləti": "#e2a54c", "Azərbaycan xanlıqları": "#58b6b0", "Azərbaycan Xalq Cümhuriyyəti": "#58b6b0", "Azərbaycan": "#58b6b0", "Şirvanşahlar": "#58b6b0", "Albaniya": "#58b6b0", "Atropatena": "#e2a54c", "Ağqoyunlu dövləti": "#e2a54c", "Qacarlar dövləti (İran)": "#d9b56a", "Roma imperiyası": "#dd8f86", "İspaniya": "#ecd06f", "Almaniya imperiyası": "#a3a9b8", "Almaniya": "#a3a9b8", "Çin": "#e6c65c", "ABŞ": "#86c0d8" };
-function atCol(n, c) { return !n || n === "Başqa dövlətlər" ? "#ece5d4" : ATC[n] || ATP[c || 0]; }
+var AT = { m: 0, y: 1946, i: 17, md: "c", v: null, sel: "", t: false, ld: 0, tm: 0 };
+var ATV = [["wo", "Dünya"], ["eu", "Avropa"], ["qa", "Qafqaz və Yaxın Şərq"], ["as_", "Asiya"], ["af", "Afrika"], ["am", "Amerika"]];
+var ATP = ["#e4572e", "#4a90d9", "#e78ac3", "#8c9cf0", "#f2c230", "#2bb3a3", "#f39a3d", "#8f98a8", "#7cc04b", "#c08a5a", "#4fa877", "#e08a78", "#f7dc7c", "#a978cf"], ATG = "#d1dbdd";
+var ATN = { 1946: "Soyuq müharibənin başlanğıcı", 1947: "Hindistan və Pakistanın yaranması", 1948: "Koreyanın bölünməsi", 1949: "NATO yaradıldı, Almaniya bölündü, ÇXR elan edildi", 1950: "Koreya müharibəsi başladı", 1953: "Koreya müharibəsi başa çatdı", 1954: "Vyetnam bölündü", 1955: "Varşava Müqaviləsi Təşkilatı yaradıldı", 1956: "Süveyş böhranı, Macarıstan üsyanı", 1960: "“Afrika ili”: 17 ölkə müstəqil oldu", 1961: "Berlin divarı tikildi", 1962: "Karib böhranı", 1968: "“Praqa baharı”", 1975: "Helsinki müşavirəsi, Vyetnam müharibəsinin sonu", 1976: "Vyetnam birləşdi", 1979: "İranda inqilab, sovet qoşunları Əfqanıstanda", 1985: "SSRİ-də “yenidənqurma”", 1989: "Berlin divarı söküldü", 1990: "Almaniya birləşdi", 1991: "SSRİ dağıldı, Azərbaycan müstəqilliyini bərpa etdi", 1993: "Çexoslovakiya bölündü", 2006: "Serbiya və Monteneqro ayrıldı", 2011: "Cənubi Sudan yarandı", 2020: "44 günlük Vətən müharibəsi", 2023: "Azərbaycan suverenliyini tam bərpa etdi" };
 function viewAtlas(b) {
-  kset(1);
-  var n = parseInt(b, 10);
-  if (!window.ATLAS) {
+  kset(1); atStop();
+  if (!window.ATLAS || !ATLAS.n) {
     render('<a class="back" href="#/">' + ico("back", 18) + 'Ana səhifə</a><div class="loading" role="status"><span class="spin" aria-hidden="true"></span><p id="atm">Xəritələr yüklənir…</p></div>');
     if (AT.ld) return; AT.ld = 1;
-    var s = document.createElement("script"); s.src = "atlas.js";
-    s.onload = function () { AT.ld = 0; if (/^#\/atlas/.test(location.hash)) viewAtlas(b); };
-    s.onerror = function () { AT.ld = 0; s.remove(); var e = $("atm"); if (e) e.textContent = "Xəritələr yüklənmədi. İnterneti yoxlayıb səhifəni yeniləyin."; };
+    var s = document.createElement("script"); s.src = "atlas.js?v=2";
+    s.onload = function () { AT.ld = 0; if (/^#\/atlas/.test(location.hash)) { if (window.ATLAS && ATLAS.n) viewAtlas(b); else atErr(); } };
+    s.onerror = function () { AT.ld = 0; s.remove(); atErr(); };
     document.head.appendChild(s); return;
   }
-  if (n >= 0 && n < ATLAS.e.length) AT.i = n;
-  if (!AT.v) AT.v = ATLAS.v.qa.slice();
-  render('<div class="mapv atv"><a class="back" href="#/">' + ico("back", 18) + 'Ana səhifə</a><div class="card mapq ath"><button class="ibtn2" data-act="atgo" data-d="-1" aria-label="Əvvəlki dövr">' + ico("back", 22) + '</button><div><h1 id="att"></h1><p class="meta" id="ats"></p></div><button class="ibtn2" data-act="atgo" data-d="1" aria-label="Növbəti dövr">' + ico("chev", 22) + "</button></div>" +
-    '<div class="ate" id="ate">' + ATLAS.e.map(function (e, i) { return '<button data-act="atset" data-i="' + i + '">' + esc(e.y) + "</button>"; }).join("") + '</div><div class="atn" id="atn" aria-live="polite"></div>' +
-    '<div class="atw"><div class="mapb atb" id="atb"></div><div class="atpm"><button data-act="atzm" data-z="0.6" aria-label="Böyüt">+</button><button data-act="atzm" data-z="1.7" aria-label="Kiçilt">−</button></div></div><div class="atz">' + ATV.map(function (v) { return '<button class="mech" data-act="atv" data-k="' + v[0] + '">' + v[1] + "</button>"; }).join("") + '</div>' +
-    '<p class="meta atf">Sərhədlər təxminidir. Barmaqla sürüşdür, iki barmaqla böyüt. Mənbə: <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">Historical basemaps</a> (A. Ourednik, GPL-3.0), Natural Earth; Qafqaz və Azərbaycan hissəsi düzəldilib.</p></div>');
-  atPaint(); atBind();
+  var n = parseInt(b, 10);
+  if (n >= 1946 && n <= 2025) { AT.m = 0; AT.y = n; } else if (b && n >= 0 && n < ATLAS.e.length) { AT.m = 1; AT.i = n; }
+  if (!AT.v) AT.v = ATLAS.v.wo.slice();
+  render('<div class="mapv atv"><a class="back" href="#/">' + ico("back", 18) + 'Ana səhifə</a><div class="atab" role="tablist"><button role="tab" data-act="attab" data-m="0">1946–2025</button><button role="tab" data-act="attab" data-m="1">E.ə. 500 – 1945</button></div>' +
+    '<div class="card mapq ath"><button class="ibtn2" data-act="atgo" data-d="-1" aria-label="Geri">' + ico("back", 22) + '</button><div><h1 id="att"></h1><p class="meta" id="ats"></p></div><button class="ibtn2" data-act="atgo" data-d="1" aria-label="İrəli">' + ico("chev", 22) + "</button></div>" +
+    '<div id="atc"></div><div class="atn" id="atn" aria-live="polite"></div>' +
+    '<div class="atw"><div class="mapb atb" id="atb"><svg id="atg" preserveAspectRatio="xMidYMid slice" role="group" aria-label="Tarixi xəritə"><g id="atf"></g><g id="ata"></g><path class="sea" d="' + ATLAS.sea + '" fill-rule="evenodd"/><g id="atl"></g></svg></div><div class="atpm"><button data-act="atzm" data-z="0.6" aria-label="Böyüt">+</button><button data-act="atzm" data-z="1.7" aria-label="Kiçilt">−</button></div></div>' +
+    '<div id="atlg"></div><div class="atz">' + ATV.map(function (v) { return '<button class="mech" data-act="atv" data-k="' + v[0] + '">' + v[1] + "</button>"; }).join("") + '</div><p class="meta atf" id="atfn"></p></div>');
+  atDraw(); atBind();
 }
+function atErr() { var e = $("atm"); if (e) e.textContent = "Xəritələr yüklənmədi. İnterneti yoxlayıb səhifəni yeniləyin."; }
+function atAt(u) { var t = u[4], i = t.length - 1; while (i > 0 && t[i][0] > AT.y) i--; return t[i]; }
+function atBl(u) { var n = u[5]; return n[1] && AT.y >= 1955 && AT.y <= n[1] ? 2 : n[0] && AT.y >= n[0] ? 1 : 0; }
+/* dövr növü dəyişəndə çəkilir */
+function atDraw() {
+  [].forEach.call(document.querySelectorAll(".atab button"), function (b) { var on = +b.getAttribute("data-m") === AT.m; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
+  AT.sel = ""; AT.t = false;
+  if (AT.m) {
+    $("atc").innerHTML = '<div class="ate" id="ate">' + ATLAS.e.map(function (e, i) { return '<button data-act="atset" data-i="' + i + '">' + esc(e.y) + "</button>"; }).join("") + "</div>";
+    $("ata").innerHTML = ""; $("atlg").innerHTML = "";
+    $("atfn").innerHTML = 'Sərhədlər təxminidir. Mənbə: <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">Historical basemaps</a> (A. Ourednik, GPL-3.0), Natural Earth; Qafqaz, Türkiyə və İran hissəsi düzəldilib.';
+  } else {
+    $("atc").innerHTML = '<div class="aty"><button class="atpl" id="atpl" data-act="atplay" aria-label="Oynat">' + atPl() + '</button><input type="range" id="atr" min="1946" max="2025" value="' + AT.y + '" aria-label="İl"></div><div class="atmd">' + [["c", "Rəngli"], ["b", "NATO və Varşava bloku"], ["g", "Boz"]].map(function (x) { return '<button class="mech" data-act="atmd" data-k="' + x[0] + '">' + x[1] + "</button>"; }).join("") + "</div>";
+    $("atf").innerHTML = ATLAS.n.u.map(function (u, i) { return '<path d="' + u[0] + '" data-u="' + i + '"/>'; }).join("");
+    $("ata").innerHTML = ATLAS.n.a.map(function (a) { return '<path d="' + a[2] + '"/>'; }).join("");
+    $("atfn").innerHTML = "Hər ilin sonuna olan vəziyyət göstərilir. Xəritə: Natural Earth.";
+    $("atr").addEventListener("input", function () { atStop(); AT.y = +this.value; atPaint(); });
+  }
+  atPaint();
+}
+function atPl() { return '<svg width="20" height="20" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true">' + (AT.tm ? '<path d="M2 1h3.5v12H2zM8.5 1H12v12H8.5z"/>' : '<path d="M3 1l10 6-10 6z"/>') + "</svg>"; }
+function atStop() { if (AT.tm) { clearInterval(AT.tm); AT.tm = 0; if ($("atpl")) $("atpl").innerHTML = atPl(); } }
 function atPaint() {
-  var e = ATLAS.e[AT.i];
-  $("att").textContent = /^\d/.test(e.y) && e.y.length < 5 ? e.y + "-" + ordSuf(+e.y) + " il" : e.y + (/^E\.ə/.test(e.y) ? "-" + ordSuf(+e.y.replace(/\D/g, "")) + " il" : ""); $("ats").textContent = e.s;
-  [].forEach.call($("ate").children, function (b, i) { b.classList.toggle("on", i === AT.i); if (i === AT.i) { var p = $("ate"); p.scrollLeft = b.offsetLeft - (p.clientWidth - b.offsetWidth) / 2; } });
-  $("atb").innerHTML = '<svg id="atg" preserveAspectRatio="xMidYMid slice" role="group" aria-label="Tarixi xəritə"><g>' + e.e.map(function (x) { return '<path d="' + x[1] + '" fill="' + atCol(x[0], x[5]) + '" data-n="' + esc(x[0]) + '"/>'; }).join("") + '</g><g id="atl"></g></svg>';
-  if (AT.sel && !e.e.some(function (x) { return x[0] === AT.sel; })) AT.sel = "";
+  var P;
+  if (AT.m) {
+    var e = ATLAS.e[AT.i];
+    $("att").textContent = /^\d/.test(e.y) && e.y.length < 5 ? e.y + "-" + ordSuf(+e.y) + " il" : e.y + (/^E\.ə/.test(e.y) ? "-" + ordSuf(+e.y.replace(/\D/g, "")) + " il" : ""); $("ats").textContent = e.s;
+    [].forEach.call($("ate").children, function (b, i) { b.classList.toggle("on", i === AT.i); if (i === AT.i) { var p = $("ate"); p.scrollLeft = b.offsetLeft - (p.clientWidth - b.offsetWidth) / 2; } });
+    $("atf").innerHTML = e.e.map(function (x) { return '<path class="ol" d="' + x[1] + '" fill="' + ATP[x[5]] + '" data-n="' + esc(x[0]) + '"/>'; }).join("");
+    AT.L = e.e.map(function (x) { return [x[0], x[2], x[3], x[4]]; });
+    if (AT.sel && !e.e.some(function (x) { return x[0] === AT.sel; })) AT.sel = "";
+  } else {
+    var N = ATLAS.n, ch = {}, G = [], best = {}; P = $("atf").children;
+    N.u.forEach(function (u, i) {
+      var t = atAt(u); G.push(t);
+      if (AT.y > 1946 && t[0] === AT.y && u[3] > 4) ch[t[1]] = Math.max(ch[t[1]] || 0, t[1] === "Azərbaycan" ? 1e6 : u[3]);
+      P[i].setAttribute("data-n", t[1]); P[i].style.fill = P[i].style.stroke = AT.md === "g" ? ATG : AT.md === "b" ? [ATG, "#4a90d9", "#e4572e"][atBl(u)] : ATP[N.c[t[2]]];
+      if (!best[t[1]] || u[3] > best[t[1]][3]) best[t[1]] = [t[1], u[1], u[2], u[3]];
+    });
+    AT.L = Object.keys(best).map(function (k) { return best[k]; });
+    P = $("ata").children; N.a.forEach(function (a, i) { P[i].style.display = G[a[0]][1] === G[a[1]][1] ? "none" : ""; });
+    ch = Object.keys(ch).sort(function (p, q) { return ch[q] - ch[p]; }); $("att").textContent = AT.y + "-" + ordSuf(AT.y) + " il";
+    $("ats").innerHTML = (ATN[AT.y] ? "<b>" + ATN[AT.y] + "</b>" : "") + (ch.length ? (ATN[AT.y] ? "<br>" : "") + "Bu il dəyişən: " + esc(ch.slice(0, 7).join(", ")) + (ch.length > 7 ? " və daha " + (ch.length - 7) : "") : ATN[AT.y] ? "" : "Xəritədə dəyişiklik olmayıb");
+    $("atr").value = AT.y; [].forEach.call(document.querySelectorAll(".atmd button"), function (b) { b.classList.toggle("on", b.getAttribute("data-k") === AT.md); });
+    $("atlg").innerHTML = AT.md === "b" ? '<p class="atlg"><span><i style="background:#4a90d9"></i>NATO (1949-dan)</span><span><i style="background:#e4572e"></i>Varşava Müqaviləsi Təşkilatı (1955–1991)</span><span><i style="background:' + ATG + '"></i>bloklara daxil deyil</span></p>' : "";
+    if (AT.sel && !best[AT.sel]) AT.sel = "";
+  }
   atName(); atView();
 }
 function ordSuf(n) {   // il üçün şəkilçi: 1914-cü, 1920-ci, 1783-cü
-  var a = n % 10, b = n % 100, c = n % 1000;
+  var a = n % 10, b = n % 100;
   if (a) return { 1: "ci", 2: "ci", 3: "cü", 4: "cü", 5: "ci", 6: "cı", 7: "ci", 8: "ci", 9: "cu" }[a];
   if (b) return { 10: "cu", 20: "ci", 30: "cu", 40: "cı", 50: "ci", 60: "cı", 70: "ci", 80: "ci", 90: "cı" }[b];
-  return c || n ? (n % 1000 ? "cü" : "ci") : "";
+  return n % 1000 ? "cü" : "ci";
 }
 function atName() {
-  $("atn").innerHTML = AT.sel ? '<i style="background:' + atCol(AT.sel, (ATLAS.e[AT.i].e.filter(function (x) { return x[0] === AT.sel; })[0] || [])[5]) + '"></i><b>' + esc(AT.sel) + "</b>" : AT.sel === "" && AT.t ? "<span>Kiçik dövlətlər və tayfalar</span>" : "<span>Dövlətə toxun, adı burada yazılacaq.</span>";
-  [].forEach.call($("atg").querySelectorAll("path"), function (p) { p.classList.toggle("on", !!AT.sel && p.getAttribute("data-n") === AT.sel); });
+  var c = "";
+  [].forEach.call($("atf").children, function (p) { var on = !!AT.sel && p.getAttribute("data-n") === AT.sel; p.classList.toggle("on", on); if (on && !c) c = AT.m ? p.getAttribute("fill") : p.style.fill; });
+  $("atn").innerHTML = AT.sel ? '<i style="background:' + c + '"></i><b>' + esc(AT.sel) + "</b>" : AT.t ? "<span>Kiçik dövlətlər və tayfalar</span>" : "<span>Dövlətə toxun, adı burada yazılacaq.</span>";
 }
 function atView() {
-  var g = $("atg"), b = $("atb"), v = AT.v, r = b.clientWidth / Math.max(1, b.clientHeight); if (!g) return;
-  var w = Math.max(v[2], v[3] * r); w = Math.max(90, Math.min(w, ATLAS.w)); var h = w / r, cx = v[0] + v[2] / 2, cy = v[1] + v[3] / 2;
+  var g = $("atg"), b = $("atb"), v = AT.v, r; if (!g) return; r = b.clientWidth / Math.max(1, b.clientHeight);
+  var w = Math.max(v[2], v[3] * r); w = Math.max(260, Math.min(w, ATLAS.w)); var h = w / r, cx = v[0] + v[2] / 2, cy = v[1] + v[3] / 2;
   if (h > ATLAS.h) { h = ATLAS.h; w = h * r; }
   cx = Math.max(w / 2, Math.min(ATLAS.w - w / 2, cx)); cy = Math.max(h / 2, Math.min(ATLAS.h - h / 2, cy));
   AT.v = [cx - w / 2, cy - h / 2, w, h]; g.setAttribute("viewBox", AT.v.map(function (x) { return x.toFixed(1); }).join(" "));
-  var u = w / b.clientWidth, f = 13.5 * u, L = [], s = "";
-  ATLAS.e[AT.i].e.slice().sort(function (p, q) { return q[4] - p[4]; }).forEach(function (x) {
-    if (!x[0] || x[0] === "Başqa dövlətlər" || x[2] < AT.v[0] || x[2] > AT.v[0] + w || x[3] < AT.v[1] || x[3] > AT.v[1] + h) return;
-    var t = x[0].length > 16 ? atSplit(x[0]) : [x[0]], tw = Math.max.apply(null, t.map(function (y) { return y.length; })) * f * 0.56, th = t.length * f * 1.1, big = x[4] / u > 11;
-    if (!big || tw > x[4] * 5) return;
-    var R = [x[2] - tw / 2, x[3] - th / 2, tw, th];
-    if (L.some(function (q) { return R[0] < q[0] + q[2] && q[0] < R[0] + R[2] && R[1] < q[1] + q[3] && q[1] < R[1] + R[3]; })) return;
-    L.push(R); s += '<text text-anchor="middle" font-size="' + f.toFixed(1) + '" stroke-width="' + (3 * u).toFixed(1) + '">' + t.map(function (y, i) { return '<tspan x="' + x[2] + '" y="' + (x[3] - th / 2 + f * (0.92 + i * 1.1)).toFixed(1) + '">' + esc(y) + "</tspan>"; }).join("") + "</text>";
+  var u = w / b.clientWidth, f = (b.clientWidth < 600 ? 12 : 13) * u, Q = [], s = "";
+  AT.L.slice().sort(function (p, q) { return q[3] - p[3]; }).forEach(function (x) {
+    if (x[1] < AT.v[0] || x[1] > AT.v[0] + w || x[2] < AT.v[1] || x[2] > AT.v[1] + h) return;
+    var nm = x[0].replace(/ \((?!AFR|ADR|KXDR|Çin\)).*\)$/, ""), t = nm.length > 14 ? atSplit(nm) : [nm], tw = Math.max.apply(null, t.map(function (y) { return y.length; })) * f * 0.56, th = t.length * f * 1.1;
+    if (x[3] / u < 9 || tw > x[3] * 5) return;
+    var R = [x[1] - tw / 2, x[2] - th / 2, tw, th];
+    if (Q.some(function (q) { return R[0] < q[0] + q[2] && q[0] < R[0] + R[2] && R[1] < q[1] + q[3] && q[1] < R[1] + R[3]; })) return;
+    Q.push(R); s += '<text text-anchor="middle" font-size="' + f.toFixed(1) + '" stroke-width="' + (2.6 * u).toFixed(1) + '">' + t.map(function (y, i) { return '<tspan x="' + x[1] + '" y="' + (x[2] - th / 2 + f * (0.92 + i * 1.1)).toFixed(1) + '">' + esc(y) + "</tspan>"; }).join("") + "</text>";
   });
   $("atl").innerHTML = s;
 }
 function atSplit(s) { var w = s.split(" "), a = "", b = "", i; for (i = 0; i < w.length; i++) if (!b && (a + " " + w[i]).length <= Math.ceil(s.length / 2) + 2) a += (a ? " " : "") + w[i]; else b += (b ? " " : "") + w[i]; return b ? [a || b, a ? b : ""].filter(Boolean) : [a]; }
 function atZoom(z, px, py) {
   var b = $("atb").getBoundingClientRect(), v = AT.v, fx = px == null ? 0.5 : (px - b.left) / b.width, fy = py == null ? 0.5 : (py - b.top) / b.height, w = v[2] * z, h = v[3] * z;
-  if (w < 90) { w = 90; h = v[3] * 90 / v[2]; }
+  if (w < 260) { w = 260; h = v[3] * 260 / v[2]; }
   AT.v = [v[0] + (v[2] - w) * fx, v[1] + (v[3] - h) * fy, w, h]; atView();
 }
 function atBind() {
@@ -3827,13 +3875,26 @@ function atBind() {
   }
   function up(e) {
     if (!P[e.pointerId]) return; delete P[e.pointerId];
-    if (e.type === "pointerup" && mv < 8 && !ks().length) { var t = document.elementFromPoint(e.clientX, e.clientY); if (t && b.contains(t)) { AT.t = t.tagName === "path"; AT.sel = AT.t ? t.getAttribute("data-n") : ""; atName(); } }
+    if (e.type === "pointerup" && mv < 8 && !ks().length) { var t = document.elementFromPoint(e.clientX, e.clientY); if (t && b.contains(t)) { AT.sel = t.getAttribute("data-n") || ""; AT.t = !AT.sel && !t.classList.contains("sea"); atName(); } }
   }
   window.addEventListener("pointermove", move); window.addEventListener("pointerup", up); window.addEventListener("pointercancel", up);
   b.addEventListener("wheel", function (e) { e.preventDefault(); atZoom(e.deltaY < 0 ? 0.8 : 1.25, e.clientX, e.clientY); }, { passive: false });
 }
 function atClick(a, t) {
-  if (a === "atgo" || a === "atset") { var i = a === "atset" ? +t.getAttribute("data-i") : AT.i + (+t.getAttribute("data-d")); if (i >= 0 && i < ATLAS.e.length) { AT.i = i; atPaint(); } return true; }
+  if (a === "attab") { atStop(); AT.m = +t.getAttribute("data-m"); atDraw(); return true; }
+  if (a === "atset") { AT.i = +t.getAttribute("data-i"); atPaint(); return true; }
+  if (a === "atgo") {
+    var d = +t.getAttribute("data-d"); atStop();
+    if (AT.m) { if (ATLAS.e[AT.i + d]) { AT.i += d; atPaint(); } } else if (AT.y + d >= 1946 && AT.y + d <= 2025) { AT.y += d; atPaint(); }
+    return true;
+  }
+  if (a === "atmd") { AT.md = t.getAttribute("data-k"); atPaint(); return true; }
+  if (a === "atplay") {
+    if (AT.tm) { atStop(); return true; }
+    if (AT.y >= 2025) AT.y = 1945;
+    AT.tm = setInterval(function () { if (!$("atr") || AT.y >= 2025) return atStop(); AT.y++; atPaint(); if (AT.y >= 2025) atStop(); }, 900);
+    $("atpl").innerHTML = atPl(); return true;
+  }
   if (a === "atv") { AT.v = ATLAS.v[t.getAttribute("data-k")].slice(); atView(); return true; }
   if (a === "atzm") { atZoom(+t.getAttribute("data-z")); return true; }
   return false;
