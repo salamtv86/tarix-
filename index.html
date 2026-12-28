@@ -1419,6 +1419,23 @@ body:has(.qcard) .bgfx *{animation-play-state:paused}
 @media(prefers-reduced-motion:reduce){.bgfx *,.shp use{animation:none!important}.bgfx .shp{left:12%}}
 @media(min-width:900px){.pr-old:after{background:linear-gradient(90deg,rgba(26,14,4,.82) 0,rgba(26,14,4,.45) 42%,rgba(26,14,4,0) 66%)}}
 
+/* «Cavabların baxışı»: cavab xanaları */
+.rchip2{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #cdd6e4;border-radius:10px;padding:3px 6px 3px 14px;min-height:44px;font-size:16px;max-width:100%;overflow-wrap:anywhere}
+.rchip2 small{color:var(--muted);font-weight:600;font-size:13.5px;white-space:nowrap}
+.anb{border:0;background:none;width:36px;height:36px;border-radius:9px;display:grid;place-items:center;color:var(--muted);cursor:pointer;flex:none}
+.anb:hover{background:var(--blue-soft);color:var(--blue)}.anb.del:hover{background:#fdecec;color:#b3261e}
+.rchip2.add{border-style:dashed;color:var(--blue);font:inherit;font-weight:700;padding:3px 16px 3px 12px;cursor:pointer}
+.rchip2.add:hover{background:var(--blue-soft)}
+.rchip2.ed{padding:5px 6px;border-color:var(--blue);flex-wrap:wrap}.rchip2.ed .pin{width:220px;max-width:100%;margin:0}
+.rtags{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap}
+.rsw{position:relative;cursor:pointer}.rsw input{position:absolute;opacity:0;width:1px;height:1px}
+.rsw i{flex:none;width:46px;height:26px;border-radius:20px;background:#b9c3d2;position:relative;transition:background .2s}
+.rsw i:after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.rsw input:checked+i{background:#0f9d6b}.rsw input:checked+i:after{transform:translateX(20px)}
+.rsw input:focus-visible+i{outline:3px solid var(--blue);outline-offset:2px}
+#panel .ph .rsubt{color:#dbe6f8}
+@media print{.ph{background:none;box-shadow:none;padding:0}#panel .ph h1,#panel .ph .rsubt{color:#000}}
+
 </style>
 </head>
 <body class="m-student">
@@ -5011,7 +5028,9 @@ function resPaint() {
   $("rsub").innerHTML = rsubHTML(t, g);
   $("rhead").innerHTML = rheadHTML(t, g);
   $("rtool").innerHTML = rtoolHTML();
+  var foc = document.activeElement && document.activeElement.id === "anin";   // nəticələr yenilənəndə yazılan cavab itməsin
   $("rbody").innerHTML = fn(t, g);
+  if (foc && RS.ae) anFocus();
 }
 PC.rdr = function (t) { RS.dr = t.value; RS.page = 0; RS.sel = {}; resPaint(); };
 PC.rd1 = function (t) { RS.d1 = t.value; RS.page = 0; resPaint(); };
@@ -5668,22 +5687,22 @@ function xSheet(id, keys) {
 /* ----- Cavabların baxışı ----- */
 function rAnswers(t, g) {
   var rows = rDated(g.id), h = rnote();
-  if (!g.rows.length) return h + '<div class="pempty">' + ico("list", 30) + "<p>Hələ bu testin nəticəsi yoxdur.</p></div>";
   var qo = qOrder(g.id);
-  if (!qo.length) return h + resHint(g, rows);
+  if (!qo.length) return h + (g.rows.length ? resHint(g, rows) : '<div class="pempty">' + ico("list", 30) + "<p>Bu testdə sabit sual yoxdur (suallar təsadüfi seçilir). Suallar ilk nəticədən sonra burada görünəcək.</p></div>");
   var list = RS.aonly ? qo.filter(function (x) { return x.q && (x.q.type === "short" || x.q.type === "essay"); }) : qo;
-  var tog = '<label class="ck rtog"><input type="checkbox" data-p="raonly"' + (RS.aonly ? " checked" : "") + "><span>Yalnız yazılı cavablı (qısa və açıq) suallar</span></label>";
+  var tog = '<label class="ck rtog rsw"><span>Yalnız yazılı cavablı suallar</span><input type="checkbox" role="switch" data-p="raonly"' + (RS.aonly ? " checked" : "") + "><i></i></label>";
   if (!list.length) return h + '<div class="rpick">' + tog + '</div><div class="pempty sm"><p>Bu testdə yazılı cavablı sual yoxdur.</p></div>';
   var cur = list[0], i = 0; list.forEach(function (x, k) { if (x.id === RS.qid) { cur = x; i = k; } });
   var q = cur.q;
   h += '<div class="rpick"><label class="inl"><select class="psel rqsel" data-p="rwq" aria-label="Sual">' + list.map(function (x) { return '<option value="' + esc(x.id) + '"' + (x.id === cur.id ? " selected" : "") + ">" + esc(x.lb + ". " + qSnip(x.q, 70)) + "</option>"; }).join("") + "</select></label>" +
     navBtn(i > 0 ? rurl("answers", "?q=" + encodeURIComponent(list[i - 1].id)) : "", true, "Əvvəlki sual") + navBtn(i < list.length - 1 ? rurl("answers", "?q=" + encodeURIComponent(list[i + 1].id)) : "", false, "Növbəti sual") + tog + "</div>";
-  h += '<div class="pcard"><div class="rct"><h3>' + ico("file", 20) + esc(cur.lb) + ". " + (q ? esc(typeName(q)) : "Sual silinib") + "</h3>" + (q ? catTag(q) : "") + "</div>" +
-    (q ? '<div class="qtx rtc">' + fmtQ(q.q) + '</div><p class="meta" style="margin:10px 0 6px"><b>' + (q.sv ? "Sorğu sualı (düzgün cavab yoxdur)" : q.type === "essay" ? "Nümunə cavab" : "Düzgün cavab") + ':</b></p>' + (q.type === "essay" ? '<p class="meta">' + (q.ref ? esc(q.ref) : "Nümunə cavab yazılmayıb.") + "</p>" : q.sv ? "" : q.type === "short" ? '<div class="rchips">' + (q.answers || []).map(function (a) { return '<span class="rchip">' + esc(a) + "<small>" + fmtN(ptsOf(q)) + " b.</small></span>"; }).join("") + "</div>" + (q.cs ? '<p class="meta">Böyük/kiçik hərf fərqləndirilir.</p>' : "") : '<div class="rqa">' + ansHTML(qdInst(q), correctAns(q), true) + "</div>") +
+  h += '<div class="pcard"><div class="rct"><h3>' + ico("file", 20) + esc(cur.lb) + ". " + (q ? esc(typeName(q)) : "Sual silinib") + "</h3>" + (q ? '<span class="rtags">' + lvTag(q) + catTag(q) + "</span>" : "") + "</div>" +
+    (q ? '<div class="qtx rtc">' + fmtQ(q.q) + '</div><p class="meta" style="margin:10px 0 6px"><b>' + (q.sv ? "Sorğu sualı (düzgün cavab yoxdur)" : q.type === "essay" ? "Nümunə cavab" : q.type === "short" ? "Qəbul edilən cavablar" : "Düzgün cavab") + ':</b></p>' + (q.type === "essay" ? '<p class="meta">' + (q.ref ? esc(q.ref) : "Nümunə cavab yazılmayıb.") + "</p>" : q.sv ? "" : q.type === "short" ? anChips(q) + (q.cs ? '<p class="meta">Böyük/kiçik hərf fərqləndirilir.</p>' : "") : '<div class="rqa">' + ansHTML(qdInst(q), correctAns(q), true) + "</div>") +
       '<p style="margin:10px 0 0"><a class="plink" href="#/panel/q/' + esc(q.id) + '">Sualı redaktə et →</a></p>' : '<p class="meta">Bu sual sual bankından silinib.</p>') + "</div>";
   var got = rows.filter(function (r) { return qdMap(r)[cur.id]; });
   var allOpen = !!RS.open.__all;
   h += '<div class="pcard"><div class="rct"><h3>' + ico("users", 20) + "Cavablar <em>(" + got.length + ')</em></h3><div class="rcta"><button class="pbtn sm" data-p="rexp" data-v="' + (allOpen ? "0" : "1") + '">' + (allOpen ? "Hamısını yığ" : "Hamısını aç") + "</button></div></div>";
+  if (!g.rows.length) return h + '<div class="pinfo">' + ico("info", 20) + "<div>Bu suala hələ cavab verən yoxdur. Şagirdlər testi yazandan sonra cavabları burada görünəcək.</div></div></div>";
   if (!got.length) return h + '<div class="pempty sm"><p>Seçilmiş tarix aralığında bu suala cavab verən yoxdur.</p></div></div>';
   h += '<div class="rql">';
   got.forEach(function (r) {
@@ -5701,6 +5720,37 @@ function correctAns(q) {   // sualın düzgün cavabı ansHTML üçün
 }
 PC.rwq = function (t) { location.hash = rurl("answers", "?q=" + encodeURIComponent(t.value)); };
 PC.raonly = function (t) { RS.aonly = t.checked; RS.qid = ""; resPaint(); };
+
+/* qısa cavablı sual: qəbul edilən cavablar yerindəcə dəyişir, silinir, əlavə olunur */
+function anChips(q) {
+  var e = RS.ae && RS.ae.q === q.id ? RS.ae.i : null, L = q.answers || [], p = "<small>(" + fmtN(ptsOf(q)) + " bal)</small>";
+  function ed(v) { return '<span class="rchip2 ed"><input class="pin" id="anin" value="' + esc(v) + '" maxlength="200" aria-label="Qəbul edilən cavab" autocomplete="off"><button class="pbtn sm primary" data-p="ansok">Saxla</button><button class="pbtn sm" data-p="anx">Ləğv et</button></span>'; }
+  return '<div class="rchips">' + L.map(function (a, i) {
+    return e === i ? ed(RS.ae.v == null ? a : RS.ae.v) : '<span class="rchip2"><b>' + esc(a) + "</b>" + p + '<button class="anb" data-p="aned" data-id="' + esc(q.id) + '" data-i="' + i + '" aria-label="«' + esc(a) + '» cavabını dəyiş" title="Dəyiş">' + ico("edit", 18) + '</button><button class="anb del" data-p="andel" data-id="' + esc(q.id) + '" data-i="' + i + '" aria-label="«' + esc(a) + '» cavabını sil" title="Sil">' + ico("trash", 18) + "</button></span>";
+  }).join("") + (e === -1 ? ed(RS.ae.v || "") : '<button class="rchip2 add" data-p="aned" data-id="' + esc(q.id) + '" data-i="-1">' + ico("plus", 18) + "Cavab əlavə et</button>") + "</div>" +
+    '<p class="meta" style="margin:10px 0 0">Dəyişiklik sonrakı şagirdlərə aiddir və «Yayımla» basandan sonra işləyir. Artıq verilmiş cavabın balını aşağıda, şagirdin adını açıb dəyişin.</p>';
+}
+function anFocus() { var x = $("anin"); if (x) { x.focus(); x.setSelectionRange(x.value.length, x.value.length); } }
+function anSaved(q, msg) { RS.ae = null; delete SC[q.id]; q.mod = Date.now(); wSave(); resPaint(); toast(msg); }
+PA.aned = function (t) { RS.ae = { q: t.getAttribute("data-id"), i: +t.getAttribute("data-i") }; resPaint(); anFocus(); };
+PA.anx = function () { RS.ae = null; resPaint(); };
+PA.andel = function (t) {
+  var q = qById(t.getAttribute("data-id")), i = +t.getAttribute("data-i"); if (!q || !q.answers || q.answers[i] == null) return;
+  if (q.answers.length < 2) return toast("Ən azı bir düzgün cavab qalmalıdır");
+  var a = q.answers[i]; q.answers = q.answers.filter(function (x, k) { return k !== i; }); anSaved(q, "«" + a + "» silindi");
+};
+PA.ansok = function () {
+  var e = RS.ae, q = e && qById(e.q), v = $("anin") ? $("anin").value.replace(/\s+/g, " ").trim() : ""; if (!q) return;
+  if (!v) { toast("Cavabı yazın"); return anFocus(); }
+  if ((q.answers || []).some(function (a, k) { return k !== e.i && a === v; })) { toast("Bu cavab artıq var"); return anFocus(); }
+  var L = (q.answers || []).slice(); if (e.i < 0) L.push(v); else L[e.i] = v;
+  q.answers = L; anSaved(q, "Cavab yadda saxlanıldı");
+};
+document.addEventListener("input", function (e) { if (e.target && e.target.id === "anin" && RS.ae) RS.ae.v = e.target.value; });
+document.addEventListener("keydown", function (e) {
+  if (!e.target || e.target.id !== "anin") return;
+  if (e.key === "Enter") { e.preventDefault(); PA.ansok(); } else if (e.key === "Escape") PA.anx();
+});
 
 /* ----- Statistika ----- */
 function rBars(vals, o) {
