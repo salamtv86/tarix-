@@ -1436,6 +1436,17 @@ body:has(.qcard) .bgfx *{animation-play-state:paused}
 #panel .ph .rsubt{color:#dbe6f8}
 @media print{.ph{background:none;box-shadow:none;padding:0}#panel .ph h1,#panel .ph .rsubt{color:#000}}
 
+/* suala cavab verənlər: düz/səhv nişanı, Gmail, seçim düymələri */
+.raf{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.rafb{border:1px solid #cdd6e4;background:#fff;border-radius:999px;padding:8px 14px;min-height:40px;font:inherit;font-size:15px;font-weight:650;color:var(--ink,#12294a);cursor:pointer}
+.rafb b{margin-left:3px}.rafb.ok b{color:#0b7a50}.rafb.bad b{color:#b3261e}.rafb:disabled{opacity:.5;cursor:default}
+.rafb.on{background:#12294a;border-color:#12294a;color:#fff}.rafb.ok.on{background:#0b7a50;border-color:#0b7a50}.rafb.bad.on{background:#b3261e;border-color:#b3261e}.rafb.on b{color:#fff}
+.rqi{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:15px;background:#e8ecf3;color:#44536b}
+.rqa2.ok .rqi{background:#d9f2e6;color:#0b7a50}.rqa2.bad .rqi{background:#fde4e2;color:#b3261e}.rqa2.mid .rqi{background:#fdeecb;color:#7a5200}
+.rqe{display:block;color:var(--muted);font-size:14px;overflow:hidden;text-overflow:ellipsis}
+.rqw{display:block;overflow:hidden;text-overflow:ellipsis}
+.rqa2 .rqt{white-space:normal}.rqa2 .rqe,.rqa2 .rqw{white-space:normal;overflow-wrap:anywhere}@media(max-width:600px){.rqa2 .rqm{display:none}}
+
 </style>
 </head>
 <body class="m-student">
@@ -5704,14 +5715,28 @@ function rAnswers(t, g) {
   h += '<div class="pcard"><div class="rct"><h3>' + ico("users", 20) + "Cavablar <em>(" + got.length + ')</em></h3><div class="rcta"><button class="pbtn sm" data-p="rexp" data-v="' + (allOpen ? "0" : "1") + '">' + (allOpen ? "Hamısını yığ" : "Hamısını aç") + "</button></div></div>";
   if (!g.rows.length) return h + '<div class="pinfo">' + ico("info", 20) + "<div>Bu suala hələ cavab verən yoxdur. Şagirdlər testi yazandan sonra cavabları burada görünəcək.</div></div></div>";
   if (!got.length) return h + '<div class="pempty sm"><p>Seçilmiş tarix aralığında bu suala cavab verən yoxdur.</p></div></div>';
+  var F = RS.af || "all", N = { all: got.length, ok: 0, bad: 0, mid: 0 };
+  got.forEach(function (r) { var k = ansSt(qdMap(r)[cur.id], q); if (k) N[k]++; });
+  if (N[F] === 0) F = "all";
+  if (N.ok + N.bad + N.mid) h += '<div class="raf" role="group" aria-label="Cavablara görə seçim">' + [["all", "Hamısı"], ["ok", "Düz yazanlar"], ["bad", "Səhv yazanlar"], ["mid", "Yarımçıq / yoxlanılır"]].filter(function (x) { return x[0] !== "mid" || N.mid; }).map(function (x) {
+    return '<button class="rafb ' + x[0] + (F === x[0] ? " on" : "") + '" data-p="raf" data-v="' + x[0] + '" aria-pressed="' + (F === x[0]) + '"' + (N[x[0]] ? "" : " disabled") + ">" + x[1] + " <b>" + N[x[0]] + "</b></button>"; }).join("") + "</div>";
+  if (F !== "all") got = got.filter(function (r) { return ansSt(qdMap(r)[cur.id], q) === F; });
   h += '<div class="rql">';
   got.forEach(function (r) {
     var e = qdMap(r)[cur.id], key = "a:" + r.id + ":" + cur.id, open = allOpen || RS.open[key];
-    h += '<div class="rq' + (open ? " open" : "") + '"><button class="rqh" data-p="rqtog" data-k="' + esc(key) + '"><span class="rqt"><b>' + esc(r.nm || "—") + "</b>" + (q && (q.type === "short" || q.type === "essay") && !open ? ' <span class="meta">— ' + esc(cut(String(e[2] == null ? "" : e[2]) || "(boş)", 50)) + "</span>" : "") + '</span><span class="rqm">' + ico("clock", 14) + fdur(e[3]) + "′</span>" + ptsHTML(e) + '<span class="rqv">' + ico("chev", 18) + "</span></button>" +
+    h += '<div class="rq rqa2 ' + ansSt(e, q) + (open ? " open" : "") + '"><button class="rqh" data-p="rqtog" data-k="' + esc(key) + '"><span class="rqi" title="' + ({ ok: "Düz", bad: "Səhv", mid: "Yarımçıq və ya yoxlanılır" }[ansSt(e, q)] || "") + '">' + ({ ok: "✓", bad: "✕", mid: "…" }[ansSt(e, q)] || "–") + '</span><span class="rqt"><b>' + esc(r.nm || "—") + "</b>" + (r.em ? '<small class="rqe">' + esc(r.em) + "</small>" : "") + (q && (q.type === "short" || q.type === "essay") && !open ? '<span class="meta rqw">' + esc(cut(String(e[2] == null ? "" : e[2]) || "(boş)", 50)) + "</span>" : "") + '</span><span class="rqm">' + ico("clock", 14) + fdur(e[3]) + "′</span>" + ptsHTML(e) + '<span class="rqv">' + ico("chev", 18) + "</span></button>" +
       (open ? '<div class="rqb">' + qdBody(r, e, q) + "</div>" : "") + "</div>";
   });
   return h + "</div></div>";
 }
+/* bir cavabın vəziyyəti: ok = tam bal, bad = 0 bal, mid = qismən və ya müəllim yoxlayır, boş = sorğu */
+function ansSt(e, q) {
+  if (!e || (q && isSurvey(q))) return "";
+  if (essayPend(e)) return "mid";
+  var g = gotPts(e), mx = e[4] == null ? 1 : e[4];
+  return mx > 0 && g >= mx ? "ok" : g > 0 ? "mid" : "bad";
+}
+PA.raf = function (t) { RS.af = t.getAttribute("data-v"); resPaint(); };
 function correctAns(q) {   // sualın düzgün cavabı ansHTML üçün
   if (q.type === "mc") return q.opts.map(function (o, i) { return o.k ? i : -1; }).filter(function (i) { return i >= 0; });
   if (q.type === "tf") return !!q.tfAns;
